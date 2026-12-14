@@ -41,7 +41,6 @@ pub struct Callbacks {
     pub warning: root::JS::WarningReporter,
     pub roots: Vec<(root::JSTraceDataOp, *mut c_void)>,
     pub gc: Option<(root::JSGCCallback, *mut c_void)>,
-    pub rejection: Option<(root::JS::PromiseRejectionTrackerCallback, *mut c_void)>,
     pub job_queue: Option<*mut root::JS::JobQueue>,
     pub env_preparer: glue::InvokeScriptPreparerHook,
 }
@@ -165,15 +164,6 @@ pub unsafe extern "C" fn SetWarningReporter(
     reporter: root::JS::WarningReporter,
 ) -> root::JS::WarningReporter {
     std::mem::replace(&mut unsafe { from_raw(cx) }.callbacks.warning, reporter)
-}
-
-#[unsafe(export_name = "_ZN2JS34SetPromiseRejectionTrackerCallbackEP9JSContextPFvS1_bNS_6HandleIP8JSObjectEENS_29PromiseRejectionHandlingStateEPvES7_")]
-pub unsafe extern "C" fn SetPromiseRejectionTrackerCallback(
-    cx: *mut root::JSContext,
-    callback: root::JS::PromiseRejectionTrackerCallback,
-    data: *mut c_void,
-) {
-    unsafe { from_raw(cx) }.callbacks.rejection = Some((callback, data));
 }
 
 #[unsafe(export_name = "_Z33RegisterScriptEnvironmentPreparerP9JSContextPFvN2JS6HandleIP8JSObjectEERN2js25ScriptEnvironmentPreparer7ClosureEE")]

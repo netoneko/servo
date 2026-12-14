@@ -533,15 +533,6 @@ pub unsafe extern "C" fn SetPromiseUserInputEventHandlingState(
     true
 }
 
-#[unsafe(export_name = "_Z22JS_SetNativeStackQuotaP9JSContextmmm")]
-pub unsafe extern "C" fn JS_SetNativeStackQuota(
-    _cx: *mut root::JSContext,
-    _a: root::JS::NativeStackSize,
-    _b: root::JS::NativeStackSize,
-    _c: root::JS::NativeStackSize,
-) {
-}
-
 #[unsafe(export_name = "_ZN2JS19SetNativeStackQuotaEPN2js15FrontendContextEm")]
 pub unsafe extern "C" fn SetNativeStackQuota(_fc: *mut root::JS::FrontendContext, _s: root::JS::NativeStackSize) {}
 

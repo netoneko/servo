@@ -15,12 +15,17 @@ GENERATED = HERE.parent / "mozjs_sys_boa" / "src" / "generated"
 
 
 def implemented():
-    names = set()
+    names, where = set(), {}
     for p in SRC.rglob("*.rs"):
         if p.name.startswith("stubs_"):
             continue
         text = p.read_text()
-        names.update(re.findall(r'export_name\s*=\s*"([^"]+)"', text))
+        for sym in re.findall(r'export_name\s*=\s*"([^"]+)"', text):
+            # Two definitions of one symbol pass `cargo check` and fail only at link time.
+            if sym in where:
+                raise SystemExit(f"gen_stubs: {sym} is exported by both {where[sym]} and {p.name}")
+            where[sym] = p.name
+            names.add(sym)
         for m in re.finditer(r"#\[(?:unsafe\()?no_mangle\)?\]\s*pub\s+(?:unsafe\s+)?extern\s+\"C\"\s+fn\s+(\w+)", text):
             names.add(m.group(1))
     return names
