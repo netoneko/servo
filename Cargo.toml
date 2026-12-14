@@ -8,6 +8,8 @@ members = [
     "ports/servoshell",
     "tests/capi",
     "tests/unit/*",
+    # STAGE(akuma)
+    "third_party/mozjs_sys_boa",
 ]
 default-members = ["ports/servoshell"]
 exclude = [".cargo", "support/crown"]
@@ -474,6 +476,9 @@ codegen-units = 1
 # For html5ever:
 #
 # html5ever = { path = "../html5ever/html5ever" }
+
+# STAGE(akuma): SpiderMonkey replaced by Boa (third_party/mozjs_sys_boa).
+mozjs_sys = { path = "third_party/mozjs_sys_boa" }
 # markup5ever = { path = "../html5ever/markup5ever" }
 # tendril = { path = "../html5ever/tendril" }
 # web_atoms = { path = "../html5ever/web_atoms" }

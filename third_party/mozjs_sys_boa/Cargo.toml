@@ -1,0 +1,32 @@
+# STAGE(akuma): mozjs_sys without SpiderMonkey. The bindgen output of mozjs_sys
+# 153.8.0-0 (src/generated/, from servo/mozjs's prebuilt archive) is kept as is,
+# so mozjs and Servo's generated bindings compile unchanged. Nothing here defines
+# the C++ functions it declares: third_party/mozjs_boa does, in Rust on Boa, and
+# the final binary links it.
+# AI-generated with Claude Opus 5.5 (Anthropic). MPL-2.0, as mozjs_sys.
+[package]
+name = "mozjs_sys"
+description = "mozjs_sys's bindings, without SpiderMonkey."
+version = "153.8.0-0"
+authors = ["Mozilla", "The Servo Project Developers"]
+license = "MPL-2.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "mozjs_sys"
+doctest = false
+
+[features]
+debugmozjs = []
+profilemozjs = []
+jit = []
+jitspew = []
+libz-sys = []
+libz-rs = []
+intl = []
+crown = []
+oom_with_hook = []
+
+[dependencies]
+libc = "0.2"
