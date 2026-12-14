@@ -13,6 +13,7 @@
 
 #![allow(non_snake_case, dead_code)]
 
+pub mod buffers;
 pub mod conv;
 pub mod exc;
 pub mod func;
