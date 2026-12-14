@@ -728,3 +728,9 @@ pub unsafe extern "C" fn GetPropertyKeys(
 pub fn window_proxy_class() -> *const root::JSClass {
     WINDOW_PROXY_CLASS.with(Cell::get)
 }
+
+/// A window is a global with a window proxy.
+#[unsafe(export_name = "_ZN2js6detail12IsWindowSlowEP8JSObject")]
+pub unsafe extern "C" fn IsWindowSlow(o: *mut root::JSObject) -> bool {
+    WINDOW_PROXIES.with_borrow(|m| m.contains_key(&(o as usize)))
+}
