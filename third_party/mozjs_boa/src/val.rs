@@ -70,7 +70,7 @@ thread_local! {
 pub static PLAIN_CLASS: root::JSClass = class(c"Object");
 pub static FUNCTION_CLASS: root::JSClass = class(c"Function");
 
-const fn class(name: &'static std::ffi::CStr) -> root::JSClass {
+pub(crate) const fn class(name: &'static std::ffi::CStr) -> root::JSClass {
     root::JSClass {
         name: name.as_ptr(),
         flags: 0,

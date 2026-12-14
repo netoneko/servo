@@ -49,6 +49,15 @@ impl HostHooks for Hooks {
         }
         JsObject::from_proto_and_data(Some(proto), Native::new(clasp)).upcast()
     }
+
+    fn promise_rejection_tracker(
+        &self,
+        promise: &JsObject<boa_engine::builtins::promise::Promise>,
+        operation: boa_engine::builtins::promise::OperationType,
+        _context: &mut boa_engine::Context,
+    ) {
+        crate::jobs::track(&promise.clone().upcast(), operation);
+    }
 }
 
 /// The realm the current context is in.

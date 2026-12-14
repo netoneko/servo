@@ -314,122 +314,106 @@ pub unsafe extern "C" fn s78(_: *mut mozjs_sys::jsapi::JSStructuredCloneData, _:
 pub unsafe extern "C" fn s79(_: *const u8, _: usize, _: *mut mozjs_sys::jsapi::JSStructuredCloneData) -> bool {
     crate::missing("WriteBytesToJSStructuredCloneData")
 }
-#[unsafe(export_name = "JS_DequeueNextMicroTask")]
-pub unsafe extern "C" fn s80(_: *mut mozjs_sys::jsapi::JSContext, _: mozjs_sys::jsapi::JS::MutableHandle<mozjs_sys::jsapi::JS::GenericMicroTask>)  {
-    crate::missing("JS_DequeueNextMicroTask")
-}
-#[unsafe(export_name = "JS_GetPromiseResult")]
-pub unsafe extern "C" fn s81(_: mozjs_sys::jsapi::JS::HandleObject, _: mozjs_sys::jsapi::JS::MutableHandleValue)  {
-    crate::missing("JS_GetPromiseResult")
-}
 #[unsafe(export_name = "JS_GetModulePrivate")]
-pub unsafe extern "C" fn s82(_: *mut mozjs_sys::jsapi::JSObject, _: mozjs_sys::jsapi::JS::MutableHandleValue)  {
+pub unsafe extern "C" fn s80(_: *mut mozjs_sys::jsapi::JSObject, _: mozjs_sys::jsapi::JS::MutableHandleValue)  {
     crate::missing("JS_GetModulePrivate")
 }
 #[unsafe(export_name = "JS_GetScriptedCallerPrivate")]
-pub unsafe extern "C" fn s83(_: *mut mozjs_sys::jsapi::JSContext, _: mozjs_sys::jsapi::JS::MutableHandleValue)  {
+pub unsafe extern "C" fn s81(_: *mut mozjs_sys::jsapi::JSContext, _: mozjs_sys::jsapi::JS::MutableHandleValue)  {
     crate::missing("JS_GetScriptedCallerPrivate")
 }
 #[unsafe(export_name = "JS_GetNaNValue")]
-pub unsafe extern "C" fn s84(_: *mut mozjs_sys::jsapi::JSContext, _: *mut mozjs_sys::jsapi::JS::Value)  {
+pub unsafe extern "C" fn s82(_: *mut mozjs_sys::jsapi::JSContext, _: *mut mozjs_sys::jsapi::JS::Value)  {
     crate::missing("JS_GetNaNValue")
 }
 #[unsafe(export_name = "JS_GetPositiveInfinityValue")]
-pub unsafe extern "C" fn s85(_: *mut mozjs_sys::jsapi::JSContext, _: *mut mozjs_sys::jsapi::JS::Value)  {
+pub unsafe extern "C" fn s83(_: *mut mozjs_sys::jsapi::JSContext, _: *mut mozjs_sys::jsapi::JS::Value)  {
     crate::missing("JS_GetPositiveInfinityValue")
 }
 #[unsafe(export_name = "JS_GetEmptyStringValue")]
-pub unsafe extern "C" fn s86(_: *mut mozjs_sys::jsapi::JSContext, _: *mut mozjs_sys::jsapi::JS::Value)  {
+pub unsafe extern "C" fn s84(_: *mut mozjs_sys::jsapi::JSContext, _: *mut mozjs_sys::jsapi::JS::Value)  {
     crate::missing("JS_GetEmptyStringValue")
 }
 #[unsafe(export_name = "JS_GetRegExpFlags")]
-pub unsafe extern "C" fn s87(_: *mut mozjs_sys::jsapi::JSContext, _: mozjs_sys::jsapi::JS::HandleObject, _: *mut mozjs_sys::jsapi::JS::RegExpFlags)  {
+pub unsafe extern "C" fn s85(_: *mut mozjs_sys::jsapi::JSContext, _: mozjs_sys::jsapi::JS::HandleObject, _: *mut mozjs_sys::jsapi::JS::RegExpFlags)  {
     crate::missing("JS_GetRegExpFlags")
 }
 #[unsafe(export_name = "JS_ForgetStringLinearness")]
-pub unsafe extern "C" fn s88(_: *mut mozjs_sys::jsapi::JSLinearString) -> *mut mozjs_sys::jsapi::JSString {
+pub unsafe extern "C" fn s86(_: *mut mozjs_sys::jsapi::JSLinearString) -> *mut mozjs_sys::jsapi::JSString {
     crate::missing("JS_ForgetStringLinearness")
 }
-#[unsafe(export_name = "CreateJobQueue")]
-pub unsafe extern "C" fn s89(_: *const mozjs_sys::glue::JobQueueTraps) -> *mut mozjs_sys::glue::RustJobQueue {
-    crate::missing("CreateJobQueue")
-}
-#[unsafe(export_name = "DeleteJobQueue")]
-pub unsafe extern "C" fn s90(_: *mut mozjs_sys::glue::RustJobQueue)  {
-    crate::missing("DeleteJobQueue")
-}
 #[unsafe(export_name = "CreateJSExternalStringCallbacks")]
-pub unsafe extern "C" fn s91(_: *const mozjs_sys::glue::JSExternalStringCallbacksTraps, _: *mut ::std::os::raw::c_void) -> *mut mozjs_sys::jsapi::JSExternalStringCallbacks {
+pub unsafe extern "C" fn s87(_: *const mozjs_sys::glue::JSExternalStringCallbacksTraps, _: *mut ::std::os::raw::c_void) -> *mut mozjs_sys::jsapi::JSExternalStringCallbacks {
     crate::missing("CreateJSExternalStringCallbacks")
 }
 #[unsafe(export_name = "DeleteJSExternalStringCallbacks")]
-pub unsafe extern "C" fn s92(_: *mut mozjs_sys::jsapi::JSExternalStringCallbacks)  {
+pub unsafe extern "C" fn s88(_: *mut mozjs_sys::jsapi::JSExternalStringCallbacks)  {
     crate::missing("DeleteJSExternalStringCallbacks")
 }
 #[unsafe(export_name = "DispatchToEventLoop")]
-pub unsafe extern "C" fn s93(_: *mut ::std::os::raw::c_void, _: *mut u64) -> bool {
+pub unsafe extern "C" fn s89(_: *mut ::std::os::raw::c_void, _: *mut u64) -> bool {
     crate::missing("DispatchToEventLoop")
 }
 #[unsafe(export_name = "DispatchableRun")]
-pub unsafe extern "C" fn s94(_: *mut mozjs_sys::jsapi::JSContext, _: *mut mozjs_sys::glue::DispatchablePointer, _: mozjs_sys::jsapi::JS::Dispatchable_MaybeShuttingDown)  {
+pub unsafe extern "C" fn s90(_: *mut mozjs_sys::jsapi::JSContext, _: *mut mozjs_sys::glue::DispatchablePointer, _: mozjs_sys::jsapi::JS::Dispatchable_MaybeShuttingDown)  {
     crate::missing("DispatchableRun")
 }
 #[unsafe(export_name = "StreamConsumerConsumeChunk")]
-pub unsafe extern "C" fn s95(_: *mut mozjs_sys::jsapi::JS::StreamConsumer, _: *const u8, _: usize) -> bool {
+pub unsafe extern "C" fn s91(_: *mut mozjs_sys::jsapi::JS::StreamConsumer, _: *const u8, _: usize) -> bool {
     crate::missing("StreamConsumerConsumeChunk")
 }
 #[unsafe(export_name = "StreamConsumerStreamEnd")]
-pub unsafe extern "C" fn s96(_: *mut mozjs_sys::jsapi::JS::StreamConsumer)  {
+pub unsafe extern "C" fn s92(_: *mut mozjs_sys::jsapi::JS::StreamConsumer)  {
     crate::missing("StreamConsumerStreamEnd")
 }
 #[unsafe(export_name = "StreamConsumerStreamError")]
-pub unsafe extern "C" fn s97(_: *mut mozjs_sys::jsapi::JS::StreamConsumer, _: usize)  {
+pub unsafe extern "C" fn s93(_: *mut mozjs_sys::jsapi::JS::StreamConsumer, _: usize)  {
     crate::missing("StreamConsumerStreamError")
 }
 #[unsafe(export_name = "StreamConsumerNoteResponseURLs")]
-pub unsafe extern "C" fn s98(_: *mut mozjs_sys::jsapi::JS::StreamConsumer, _: *const ::std::os::raw::c_char, _: *const ::std::os::raw::c_char)  {
+pub unsafe extern "C" fn s94(_: *mut mozjs_sys::jsapi::JS::StreamConsumer, _: *const ::std::os::raw::c_char, _: *const ::std::os::raw::c_char)  {
     crate::missing("StreamConsumerNoteResponseURLs")
 }
 #[unsafe(export_name = "DescribeScriptedCaller")]
-pub unsafe extern "C" fn s99(_: *mut mozjs_sys::jsapi::JSContext, _: mozjs_sys::glue::StringCallback, _: *mut ::std::os::raw::c_void, _: *mut u32, _: *mut u32) -> bool {
+pub unsafe extern "C" fn s95(_: *mut mozjs_sys::jsapi::JSContext, _: mozjs_sys::glue::StringCallback, _: *mut ::std::os::raw::c_void, _: *mut u32, _: *mut u32) -> bool {
     crate::missing("DescribeScriptedCaller")
 }
 #[unsafe(export_name = "PendingExceptionStackInfo")]
-pub unsafe extern "C" fn s100(_: *mut mozjs_sys::jsapi::JSContext, _: mozjs_sys::glue::StringCallback, _: *mut ::std::os::raw::c_void, _: *mut ::std::os::raw::c_void, _: *mut u32, _: *mut u32, _: mozjs_sys::jsapi::JS::MutableHandleValue) -> bool {
+pub unsafe extern "C" fn s96(_: *mut mozjs_sys::jsapi::JSContext, _: mozjs_sys::glue::StringCallback, _: *mut ::std::os::raw::c_void, _: *mut ::std::os::raw::c_void, _: *mut u32, _: *mut u32, _: mozjs_sys::jsapi::JS::MutableHandleValue) -> bool {
     crate::missing("PendingExceptionStackInfo")
 }
 #[unsafe(export_name = "SetDataPropertyDescriptor")]
-pub unsafe extern "C" fn s101(_: mozjs_sys::jsapi::JS::MutableHandle<mozjs_sys::jsapi::JS::PropertyDescriptor>, _: mozjs_sys::jsapi::JS::HandleValue, _: u32)  {
+pub unsafe extern "C" fn s97(_: mozjs_sys::jsapi::JS::MutableHandle<mozjs_sys::jsapi::JS::PropertyDescriptor>, _: mozjs_sys::jsapi::JS::HandleValue, _: u32)  {
     crate::missing("SetDataPropertyDescriptor")
 }
 #[unsafe(export_name = "SetAccessorPropertyDescriptor")]
-pub unsafe extern "C" fn s102(_: mozjs_sys::jsapi::JS::MutableHandle<mozjs_sys::jsapi::JS::PropertyDescriptor>, _: mozjs_sys::jsapi::JS::HandleObject, _: mozjs_sys::jsapi::JS::HandleObject, _: u32)  {
+pub unsafe extern "C" fn s98(_: mozjs_sys::jsapi::JS::MutableHandle<mozjs_sys::jsapi::JS::PropertyDescriptor>, _: mozjs_sys::jsapi::JS::HandleObject, _: mozjs_sys::jsapi::JS::HandleObject, _: u32)  {
     crate::missing("SetAccessorPropertyDescriptor")
 }
 #[unsafe(export_name = "DumpJSStack")]
-pub unsafe extern "C" fn s103(_: *mut mozjs_sys::jsapi::JSContext, _: bool, _: bool, _: bool)  {
+pub unsafe extern "C" fn s99(_: *mut mozjs_sys::jsapi::JSContext, _: bool, _: bool, _: bool)  {
     crate::missing("DumpJSStack")
 }
 #[unsafe(export_name = "StackGCVectorValueLength")]
-pub unsafe extern "C" fn s104(_: mozjs_sys::jsapi::JS::Handle<
+pub unsafe extern "C" fn s100(_: mozjs_sys::jsapi::JS::Handle<
                 mozjs_sys::jsapi::JS::StackGCVector<mozjs_sys::jsapi::JS::Value, mozjs_sys::jsapi::js::TempAllocPolicy>,
             >) -> u32 {
     crate::missing("StackGCVectorValueLength")
 }
 #[unsafe(export_name = "StackGCVectorStringLength")]
-pub unsafe extern "C" fn s105(_: mozjs_sys::jsapi::JS::Handle<
+pub unsafe extern "C" fn s101(_: mozjs_sys::jsapi::JS::Handle<
                 mozjs_sys::jsapi::JS::StackGCVector<*mut mozjs_sys::jsapi::JSString, mozjs_sys::jsapi::js::TempAllocPolicy>,
             >) -> u32 {
     crate::missing("StackGCVectorStringLength")
 }
 #[unsafe(export_name = "StackGCVectorValueAtIndex")]
-pub unsafe extern "C" fn s106(_: mozjs_sys::jsapi::JS::Handle<
+pub unsafe extern "C" fn s102(_: mozjs_sys::jsapi::JS::Handle<
                 mozjs_sys::jsapi::JS::StackGCVector<mozjs_sys::jsapi::JS::Value, mozjs_sys::jsapi::js::TempAllocPolicy>,
             >, _: u32) -> *const mozjs_sys::jsapi::JS::Value {
     crate::missing("StackGCVectorValueAtIndex")
 }
 #[unsafe(export_name = "StackGCVectorStringAtIndex")]
-pub unsafe extern "C" fn s107(_: mozjs_sys::jsapi::JS::Handle<
+pub unsafe extern "C" fn s103(_: mozjs_sys::jsapi::JS::Handle<
                 mozjs_sys::jsapi::JS::StackGCVector<*mut mozjs_sys::jsapi::JSString, mozjs_sys::jsapi::js::TempAllocPolicy>,
             >, _: u32) -> *const *mut mozjs_sys::jsapi::JSString {
     crate::missing("StackGCVectorStringAtIndex")

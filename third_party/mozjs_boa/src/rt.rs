@@ -75,7 +75,10 @@ pub unsafe extern "C" fn JS_NewContext(
     _maxbytes: u32,
     _parent: *mut root::JSRuntime,
 ) -> *mut root::JSContext {
-    let boa = match Context::builder().host_hooks(Rc::new(Hooks)).build() {
+    let boa = match Context::builder()
+        .host_hooks(Rc::new(Hooks))
+        .job_executor(Rc::new(crate::jobs::Executor))
+        .build() {
         Ok(c) => c,
         Err(_) => return std::ptr::null_mut(),
     };

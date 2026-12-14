@@ -16,6 +16,7 @@
 pub mod conv;
 pub mod exc;
 pub mod func;
+pub mod jobs;
 pub mod obj;
 pub mod prop;
 pub mod realm;
