@@ -3,7 +3,8 @@
 # function or static that the bindgen output declares, exported under the
 # declared symbol so the bindings link. A stub aborts naming the function;
 # symbols defined by hand under src/ (an `export_name`/`no_mangle` item) are
-# skipped, so rerun this after implementing one.
+# skipped, so rerun this after implementing one. Names in inert.txt get a
+# stub that does nothing instead.
 # AI-generated with Claude Opus 5.5 (Anthropic). MPL-2.0.
 import pathlib
 import re
@@ -65,6 +66,18 @@ def extern_items(text):
             j = k + 1
 
 
+def inert():
+    out = {}
+    for line in (HERE / "inert.txt").read_text().splitlines():
+        line = line.split("#", 1)[0].split()
+        if line:
+            out[line[0]] = line[1:] == ["true"]
+    return out
+
+
+INERT = inert()
+
+
 def stub(n, sym, name, kind, decl):
     if kind == "fn":
         m = re.match(r"pub fn \w+\s*\((.*)\)\s*(->\s*.*)?$", decl, re.S)
@@ -87,12 +100,14 @@ def stub(n, sym, name, kind, decl):
                 continue
             types.append(p.split(":", 1)[1].strip())
         sig = ", ".join(f"_: {t}" for t in types)
-        if ret == "-> !":
-            ret = "-> !"
+        if name in INERT and ret != "-> !":
+            body = "true" if INERT[name] else ("unsafe { ::core::mem::zeroed() }" if ret else "")
+        else:
+            body = f'crate::missing("{name}")'
         return (
             f'#[unsafe(export_name = "{sym}")]\n'
             f"pub unsafe extern \"C\" fn s{n}({sig}) {ret} {{\n"
-            f'    crate::missing("{name}")\n}}\n'
+            f"    {body}\n}}\n"
         )
     ty = decl.split(":", 1)[1].strip()
     return (

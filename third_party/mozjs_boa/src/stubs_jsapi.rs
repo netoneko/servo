@@ -70,7 +70,7 @@ pub unsafe extern "C" fn s26(_: *const root::js::gc::TenuredCell) -> bool {
 }
 #[unsafe(export_name = "_ZN2js2gc29PerformIncrementalReadBarrierEN2JS9GCCellPtrE")]
 pub unsafe extern "C" fn s27(_: root::JS::GCCellPtr)  {
-    crate::missing("PerformIncrementalReadBarrier")
+    
 }
 #[unsafe(export_name = "_ZN2js2gc23GetProfilerMemoryCountsEv")]
 pub unsafe extern "C" fn s28() -> root::js::gc::ProfilerMemoryCounts {
@@ -78,47 +78,47 @@ pub unsafe extern "C" fn s28() -> root::js::gc::ProfilerMemoryCounts {
 }
 #[unsafe(export_name = "_ZN2js2gc17TraceExternalEdgeEP8JSTracerPPN2JS6BigIntEPKc")]
 pub unsafe extern "C" fn s29(_: *mut root::JSTracer, _: *mut *mut root::JS::BigInt, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceExternalEdge")
+    
 }
 #[unsafe(export_name = "_ZN2js2gc17TraceExternalEdgeEP8JSTracerPPN2JS6SymbolEPKc")]
 pub unsafe extern "C" fn s30(_: *mut root::JSTracer, _: *mut *mut root::JS::Symbol, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceExternalEdge1")
+    
 }
 #[unsafe(export_name = "_ZN2js2gc17TraceExternalEdgeEP8JSTracerPP6JSAtomPKc")]
 pub unsafe extern "C" fn s31(_: *mut root::JSTracer, _: *mut *mut root::JSAtom, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceExternalEdge2")
+    
 }
 #[unsafe(export_name = "_ZN2js2gc17TraceExternalEdgeEP8JSTracerPP10JSFunctionPKc")]
 pub unsafe extern "C" fn s32(_: *mut root::JSTracer, _: *mut *mut root::JSFunction, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceExternalEdge3")
+    
 }
 #[unsafe(export_name = "_ZN2js2gc17TraceExternalEdgeEP8JSTracerPP14JSLinearStringPKc")]
 pub unsafe extern "C" fn s33(_: *mut root::JSTracer, _: *mut *mut root::JSLinearString, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceExternalEdge4")
+    
 }
 #[unsafe(export_name = "_ZN2js2gc17TraceExternalEdgeEP8JSTracerPP8JSObjectPKc")]
 pub unsafe extern "C" fn s34(_: *mut root::JSTracer, _: *mut *mut root::JSObject, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceExternalEdge5")
+    
 }
 #[unsafe(export_name = "_ZN2js2gc17TraceExternalEdgeEP8JSTracerPP8JSScriptPKc")]
 pub unsafe extern "C" fn s35(_: *mut root::JSTracer, _: *mut *mut root::JSScript, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceExternalEdge6")
+    
 }
 #[unsafe(export_name = "_ZN2js2gc17TraceExternalEdgeEP8JSTracerPP8JSStringPKc")]
 pub unsafe extern "C" fn s36(_: *mut root::JSTracer, _: *mut *mut root::JSString, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceExternalEdge7")
+    
 }
 #[unsafe(export_name = "_ZN2js2gc17TraceExternalEdgeEP8JSTracerPN2JS5ValueEPKc")]
 pub unsafe extern "C" fn s37(_: *mut root::JSTracer, _: *mut root::JS::Value, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceExternalEdge8")
+    
 }
 #[unsafe(export_name = "_ZN2js2gc17TraceExternalEdgeEP8JSTracerPN2JS11PropertyKeyEPKc")]
 pub unsafe extern "C" fn s38(_: *mut root::JSTracer, _: *mut root::JS::PropertyKey, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceExternalEdge9")
+    
 }
 #[unsafe(export_name = "_ZN2js2gc14TraceRealmRootEP8JSTracerPN2JS5RealmEPKc")]
 pub unsafe extern "C" fn s39(_: *mut root::JSTracer, _: *mut root::JS::Realm, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceRealmRoot")
+    
 }
 #[unsafe(export_name = "_ZN2js2gc19NewMemoryInfoObjectEP9JSContext")]
 pub unsafe extern "C" fn s40(_: *mut root::JSContext) -> *mut root::JSObject {
@@ -142,11 +142,11 @@ pub unsafe extern "C" fn s44(_: *mut root::JSContext)  {
 }
 #[unsafe(export_name = "_ZN2js26CurrentThreadCanAccessZoneEPN2JS4ZoneE")]
 pub unsafe extern "C" fn s45(_: *mut root::JS::Zone) -> bool {
-    crate::missing("CurrentThreadCanAccessZone")
+    true
 }
 #[unsafe(export_name = "_ZN2js32UnsafeTraceManuallyBarrieredEdgeEP8JSTracerPP8JSObjectPKc")]
 pub unsafe extern "C" fn s46(_: *mut root::JSTracer, _: *mut *mut root::JSObject, _: *const ::std::os::raw::c_char)  {
-    crate::missing("UnsafeTraceManuallyBarrieredEdge")
+    
 }
 #[unsafe(export_name = "_ZN2js24SetContextProfilingStackEP9JSContextP14ProfilingStack")]
 pub unsafe extern "C" fn s47(_: *mut root::JSContext, _: *mut root::ProfilingStack)  {
@@ -203,7 +203,7 @@ pub unsafe extern "C" fn s53(_: *const root::JS::Value)  {
 }
 #[unsafe(export_name = "_ZN2js15TraceValueArrayEP8JSTracermPN2JS5ValueE")]
 pub unsafe extern "C" fn s54(_: *mut root::JSTracer, _: usize, _: *mut root::JS::Value)  {
-    crate::missing("TraceValueArray")
+    
 }
 #[unsafe(export_name = "_ZN2js5UnboxEP9JSContextN2JS6HandleIP8JSObjectEENS2_13MutableHandleINS2_5ValueEEE")]
 pub unsafe extern "C" fn s55(_: *mut root::JSContext, _: root::JS::HandleObject, _: root::JS::MutableHandleValue) -> bool {
@@ -211,7 +211,7 @@ pub unsafe extern "C" fn s55(_: *mut root::JSContext, _: root::JS::HandleObject,
 }
 #[unsafe(export_name = "_ZN2js16AssertHeapIsIdleEv")]
 pub unsafe extern "C" fn s56()  {
-    crate::missing("AssertHeapIsIdle")
+    
 }
 #[unsafe(export_name = "_ZN2js14SetStackFormatEP9JSContextNS_11StackFormatE")]
 pub unsafe extern "C" fn s57(_: *mut root::JSContext, _: root::js::StackFormat)  {
@@ -389,11 +389,11 @@ pub unsafe extern "C" fn s105(_: root::JS::HandleObject) -> bool {
 }
 #[unsafe(export_name = "_ZN2js15AddRawValueRootEP9JSContextPN2JS5ValueEPKc")]
 pub unsafe extern "C" fn s106(_: *mut root::JSContext, _: *mut root::JS::Value, _: *const ::std::os::raw::c_char) -> bool {
-    crate::missing("AddRawValueRoot")
+    true
 }
 #[unsafe(export_name = "_ZN2js18RemoveRawValueRootEP9JSContextPN2JS5ValueE")]
 pub unsafe extern "C" fn s107(_: *mut root::JSContext, _: *mut root::JS::Value)  {
-    crate::missing("RemoveRawValueRoot")
+    
 }
 #[unsafe(export_name = "_ZN2js20UseInternalJobQueuesEP9JSContext")]
 pub unsafe extern "C" fn s108(_: *mut root::JSContext) -> bool {
@@ -469,11 +469,11 @@ pub unsafe extern "C" fn s125(_: *const root::JSObject) -> bool {
 }
 #[unsafe(export_name = "_ZN2js21AssertSameCompartmentEP9JSContextP8JSObject")]
 pub unsafe extern "C" fn s126(_: *mut root::JSContext, _: *mut root::JSObject)  {
-    crate::missing("AssertSameCompartment")
+    
 }
 #[unsafe(export_name = "_ZN2js21AssertSameCompartmentEP9JSContextN2JS6HandleINS2_5ValueEEE")]
 pub unsafe extern "C" fn s127(_: *mut root::JSContext, _: root::JS::HandleValue)  {
-    crate::missing("AssertSameCompartment1")
+    
 }
 #[unsafe(export_name = "_ZN2js23NotifyAnimationActivityEP8JSObject")]
 pub unsafe extern "C" fn s128(_: *mut root::JSObject)  {
@@ -545,7 +545,7 @@ pub unsafe extern "C" fn s144(_: *mut root::JSContext)  {
 }
 #[unsafe(export_name = "_ZN2js28IsObjectInContextCompartmentEP8JSObjectPK9JSContext")]
 pub unsafe extern "C" fn s145(_: *mut root::JSObject, _: *const root::JSContext) -> bool {
-    crate::missing("IsObjectInContextCompartment")
+    true
 }
 #[unsafe(export_name = "_ZN2js15GetDOMCallbacksEP9JSContext")]
 pub unsafe extern "C" fn s146(_: *mut root::JSContext) -> *const root::js::DOMCallbacks {
@@ -705,19 +705,19 @@ pub unsafe extern "C" fn s184(_: *mut ::std::os::raw::c_void) -> root::JS::Trace
 }
 #[unsafe(export_name = "_ZN2JS26IsIncrementalBarrierNeededEP9JSContext")]
 pub unsafe extern "C" fn s185(_: *mut root::JSContext) -> bool {
-    crate::missing("IsIncrementalBarrierNeeded")
+    unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_ZN2JS26IncrementalPreWriteBarrierEP8JSObject")]
 pub unsafe extern "C" fn s186(_: *mut root::JSObject)  {
-    crate::missing("IncrementalPreWriteBarrier")
+    
 }
 #[unsafe(export_name = "_ZN2JS26IncrementalPreWriteBarrierENS_9GCCellPtrE")]
 pub unsafe extern "C" fn s187(_: root::JS::GCCellPtr)  {
-    crate::missing("IncrementalPreWriteBarrier1")
+    
 }
 #[unsafe(export_name = "_ZN2JS28UnmarkGrayGCThingRecursivelyENS_9GCCellPtrE")]
 pub unsafe extern "C" fn s188(_: root::JS::GCCellPtr) -> bool {
-    crate::missing("UnmarkGrayGCThingRecursively")
+    true
 }
 #[unsafe(export_name = "_ZN2JS18GCTraceKindToAsciiENS_9TraceKindE")]
 pub unsafe extern "C" fn s189(_: root::JS::TraceKind) -> *const ::std::os::raw::c_char {
@@ -731,59 +731,59 @@ pub unsafe extern "C" fn s190(_: root::JS::TraceKind) -> usize {
 pub static mut S191: usize = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
 #[unsafe(export_name = "_ZN2JS9TraceRootEP8JSTracerPPNS_6BigIntEPKc")]
 pub unsafe extern "C" fn s192(_: *mut root::JSTracer, _: *mut *mut root::JS::BigInt, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceRoot")
+    
 }
 #[unsafe(export_name = "_ZN2JS9TraceRootEP8JSTracerPPNS_6SymbolEPKc")]
 pub unsafe extern "C" fn s193(_: *mut root::JSTracer, _: *mut *mut root::JS::Symbol, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceRoot1")
+    
 }
 #[unsafe(export_name = "_ZN2JS9TraceRootEP8JSTracerPP6JSAtomPKc")]
 pub unsafe extern "C" fn s194(_: *mut root::JSTracer, _: *mut *mut root::JSAtom, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceRoot2")
+    
 }
 #[unsafe(export_name = "_ZN2JS9TraceRootEP8JSTracerPP10JSFunctionPKc")]
 pub unsafe extern "C" fn s195(_: *mut root::JSTracer, _: *mut *mut root::JSFunction, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceRoot3")
+    
 }
 #[unsafe(export_name = "_ZN2JS9TraceRootEP8JSTracerPP14JSLinearStringPKc")]
 pub unsafe extern "C" fn s196(_: *mut root::JSTracer, _: *mut *mut root::JSLinearString, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceRoot4")
+    
 }
 #[unsafe(export_name = "_ZN2JS9TraceRootEP8JSTracerPP8JSObjectPKc")]
 pub unsafe extern "C" fn s197(_: *mut root::JSTracer, _: *mut *mut root::JSObject, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceRoot5")
+    
 }
 #[unsafe(export_name = "_ZN2JS9TraceRootEP8JSTracerPP8JSScriptPKc")]
 pub unsafe extern "C" fn s198(_: *mut root::JSTracer, _: *mut *mut root::JSScript, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceRoot6")
+    
 }
 #[unsafe(export_name = "_ZN2JS9TraceRootEP8JSTracerPP8JSStringPKc")]
 pub unsafe extern "C" fn s199(_: *mut root::JSTracer, _: *mut *mut root::JSString, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceRoot7")
+    
 }
 #[unsafe(export_name = "_ZN2JS9TraceRootEP8JSTracerPNS_5ValueEPKc")]
 pub unsafe extern "C" fn s200(_: *mut root::JSTracer, _: *mut root::JS::Value, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceRoot8")
+    
 }
 #[unsafe(export_name = "_ZN2JS9TraceRootEP8JSTracerPNS_11PropertyKeyEPKc")]
 pub unsafe extern "C" fn s201(_: *mut root::JSTracer, _: *mut root::JS::PropertyKey, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceRoot9")
+    
 }
 #[unsafe(export_name = "_ZN2JS9TraceRootEP8JSTracerPPN2js23AbstractGeneratorObjectEPKc")]
 pub unsafe extern "C" fn s202(_: *mut root::JSTracer, _: *mut *mut root::js::AbstractGeneratorObject, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceRoot10")
+    
 }
 #[unsafe(export_name = "_ZN2JS9TraceRootEP8JSTracerPPN2js10SavedFrameEPKc")]
 pub unsafe extern "C" fn s203(_: *mut root::JSTracer, _: *mut *mut root::js::SavedFrame, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceRoot11")
+    
 }
 #[unsafe(export_name = "_ZN2JS9TraceRootEP8JSTracerPN2js4wasm6AnyRefEPKc")]
 pub unsafe extern "C" fn s204(_: *mut root::JSTracer, _: *mut root::js::wasm::AnyRef, _: *const ::std::os::raw::c_char)  {
-    crate::missing("TraceRoot12")
+    
 }
 #[unsafe(export_name = "_ZN2JS13TraceChildrenEP8JSTracerNS_9GCCellPtrE")]
 pub unsafe extern "C" fn s205(_: *mut root::JSTracer, _: root::JS::GCCellPtr)  {
-    crate::missing("TraceChildren")
+    
 }
 #[unsafe(export_name = "_ZN2JS28GetProfilingCategoryPairInfoENS_21ProfilingCategoryPairE")]
 pub unsafe extern "C" fn s206(_: root::JS::ProfilingCategoryPair) -> *const root::JS::ProfilingCategoryPairInfo {
@@ -839,39 +839,39 @@ pub unsafe extern "C" fn s218(_: *mut root::JSContext)  {
 }
 #[unsafe(export_name = "_ZN2JS26HeapObjectPostWriteBarrierEPP8JSObjectS1_S1_")]
 pub unsafe extern "C" fn s219(_: *mut *mut root::JSObject, _: *mut root::JSObject, _: *mut root::JSObject)  {
-    crate::missing("HeapObjectPostWriteBarrier")
+    
 }
 #[unsafe(export_name = "_ZN2JS23HeapObjectWriteBarriersEPP8JSObjectS1_S1_")]
 pub unsafe extern "C" fn s220(_: *mut *mut root::JSObject, _: *mut root::JSObject, _: *mut root::JSObject)  {
-    crate::missing("HeapObjectWriteBarriers")
+    
 }
 #[unsafe(export_name = "_ZN2JS23HeapStringWriteBarriersEPP8JSStringS1_S1_")]
 pub unsafe extern "C" fn s221(_: *mut *mut root::JSString, _: *mut root::JSString, _: *mut root::JSString)  {
-    crate::missing("HeapStringWriteBarriers")
+    
 }
 #[unsafe(export_name = "_ZN2JS23HeapBigIntWriteBarriersEPPNS_6BigIntES1_S1_")]
 pub unsafe extern "C" fn s222(_: *mut *mut root::JS::BigInt, _: *mut root::JS::BigInt, _: *mut root::JS::BigInt)  {
-    crate::missing("HeapBigIntWriteBarriers")
+    
 }
 #[unsafe(export_name = "_ZN2JS23HeapScriptWriteBarriersEPP8JSScriptS1_S1_")]
 pub unsafe extern "C" fn s223(_: *mut *mut root::JSScript, _: *mut root::JSScript, _: *mut root::JSScript)  {
-    crate::missing("HeapScriptWriteBarriers")
+    
 }
 #[unsafe(export_name = "_ZN2JS17AddPersistentRootEPNS_14RootingContextENS_8RootKindEPN2js20PersistentRootedBaseE")]
 pub unsafe extern "C" fn s224(_: *mut root::JS::RootingContext, _: root::JS::RootKind, _: *mut root::js::PersistentRootedBase)  {
-    crate::missing("AddPersistentRoot")
+    
 }
 #[unsafe(export_name = "_ZN2JS17AddPersistentRootEP9JSRuntimeNS_8RootKindEPN2js20PersistentRootedBaseE")]
 pub unsafe extern "C" fn s225(_: *mut root::JSRuntime, _: root::JS::RootKind, _: *mut root::js::PersistentRootedBase)  {
-    crate::missing("AddPersistentRoot1")
+    
 }
 #[unsafe(export_name = "_ZN2JS25HeapValuePostWriteBarrierEPNS_5ValueERKS0_S3_")]
 pub unsafe extern "C" fn s226(_: *mut root::JS::Value, _: *const root::JS::Value, _: *const root::JS::Value)  {
-    crate::missing("HeapValuePostWriteBarrier")
+    
 }
 #[unsafe(export_name = "_ZN2JS22HeapValueWriteBarriersEPNS_5ValueERKS0_S3_")]
 pub unsafe extern "C" fn s227(_: *mut root::JS::Value, _: *const root::JS::Value, _: *const root::JS::Value)  {
-    crate::missing("HeapValueWriteBarriers")
+    
 }
 #[unsafe(export_name = "_ZN2JS15NullHandleValueE")]
 pub static mut S228: root::JS::HandleValue = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
@@ -1101,35 +1101,35 @@ pub unsafe extern "C" fn s315(_: u32) -> *const ::std::os::raw::c_char {
 }
 #[unsafe(export_name = "_ZN2JS16PrepareZoneForGCEP9JSContextPNS_4ZoneE")]
 pub unsafe extern "C" fn s316(_: *mut root::JSContext, _: *mut root::JS::Zone)  {
-    crate::missing("PrepareZoneForGC")
+    
 }
 #[unsafe(export_name = "_ZN2JS16PrepareForFullGCEP9JSContext")]
 pub unsafe extern "C" fn s317(_: *mut root::JSContext)  {
-    crate::missing("PrepareForFullGC")
+    
 }
 #[unsafe(export_name = "_ZN2JS23PrepareForIncrementalGCEP9JSContext")]
 pub unsafe extern "C" fn s318(_: *mut root::JSContext)  {
-    crate::missing("PrepareForIncrementalGC")
+    
 }
 #[unsafe(export_name = "_ZN2JS13IsGCScheduledEP9JSContext")]
 pub unsafe extern "C" fn s319(_: *mut root::JSContext) -> bool {
-    crate::missing("IsGCScheduled")
+    unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_ZN2JS13SkipZoneForGCEP9JSContextPNS_4ZoneE")]
 pub unsafe extern "C" fn s320(_: *mut root::JSContext, _: *mut root::JS::Zone)  {
-    crate::missing("SkipZoneForGC")
+    
 }
 #[unsafe(export_name = "_ZN2JS16NonIncrementalGCEP9JSContextNS_9GCOptionsENS_8GCReasonE")]
 pub unsafe extern "C" fn s321(_: *mut root::JSContext, _: root::JS::GCOptions, _: root::JS::GCReason)  {
-    crate::missing("NonIncrementalGC")
+    
 }
 #[unsafe(export_name = "_ZN2JS18StartIncrementalGCEP9JSContextNS_9GCOptionsENS_8GCReasonERKNS_11SliceBudgetE")]
 pub unsafe extern "C" fn s322(_: *mut root::JSContext, _: root::JS::GCOptions, _: root::JS::GCReason, _: *const root::JS::SliceBudget)  {
-    crate::missing("StartIncrementalGC")
+    
 }
 #[unsafe(export_name = "_ZN2JS18IncrementalGCSliceEP9JSContextNS_8GCReasonERKNS_11SliceBudgetE")]
 pub unsafe extern "C" fn s323(_: *mut root::JSContext, _: root::JS::GCReason, _: *const root::JS::SliceBudget)  {
-    crate::missing("IncrementalGCSlice")
+    
 }
 #[unsafe(export_name = "_ZN2JS30IncrementalGCHasForegroundWorkEP9JSContext")]
 pub unsafe extern "C" fn s324(_: *mut root::JSContext) -> bool {
@@ -1137,11 +1137,11 @@ pub unsafe extern "C" fn s324(_: *mut root::JSContext) -> bool {
 }
 #[unsafe(export_name = "_ZN2JS19FinishIncrementalGCEP9JSContextNS_8GCReasonE")]
 pub unsafe extern "C" fn s325(_: *mut root::JSContext, _: root::JS::GCReason)  {
-    crate::missing("FinishIncrementalGC")
+    
 }
 #[unsafe(export_name = "_ZN2JS18AbortIncrementalGCEP9JSContext")]
 pub unsafe extern "C" fn s326(_: *mut root::JSContext)  {
-    crate::missing("AbortIncrementalGC")
+    
 }
 #[unsafe(export_name = "_ZN2JS3dbg23SetDebuggerMallocSizeOfEP9JSContextPFmPKvE")]
 pub unsafe extern "C" fn s327(_: *mut root::JSContext, _: root::mozilla::MallocSizeOf)  {
@@ -1173,43 +1173,43 @@ pub unsafe extern "C" fn s333(_: *mut root::JSContext) -> root::JS::UniqueChars 
 }
 #[unsafe(export_name = "_ZN2JS30AddGCNurseryCollectionCallbackEP9JSContextPFvS1_NS_17GCNurseryProgressENS_8GCReasonEPvES4_")]
 pub unsafe extern "C" fn s334(_: *mut root::JSContext, _: root::JS::GCNurseryCollectionCallback, _: *mut ::std::os::raw::c_void) -> bool {
-    crate::missing("AddGCNurseryCollectionCallback")
+    true
 }
 #[unsafe(export_name = "_ZN2JS33RemoveGCNurseryCollectionCallbackEP9JSContextPFvS1_NS_17GCNurseryProgressENS_8GCReasonEPvES4_")]
 pub unsafe extern "C" fn s335(_: *mut root::JSContext, _: root::JS::GCNurseryCollectionCallback, _: *mut ::std::os::raw::c_void)  {
-    crate::missing("RemoveGCNurseryCollectionCallback")
+    
 }
 #[unsafe(export_name = "_ZN2JS30SetCreateGCSliceBudgetCallbackEP9JSContextPFNS_11SliceBudgetENS_8GCReasonElE")]
 pub unsafe extern "C" fn s336(_: *mut root::JSContext, _: root::JS::CreateSliceBudgetCallback)  {
-    crate::missing("SetCreateGCSliceBudgetCallback")
+    
 }
 #[unsafe(export_name = "_ZN2JS22IsIncrementalGCEnabledEP9JSContext")]
 pub unsafe extern "C" fn s337(_: *mut root::JSContext) -> bool {
-    crate::missing("IsIncrementalGCEnabled")
+    unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_ZN2JS25IsIncrementalGCInProgressEP9JSContext")]
 pub unsafe extern "C" fn s338(_: *mut root::JSContext) -> bool {
-    crate::missing("IsIncrementalGCInProgress")
+    unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_ZN2JS25IsIncrementalGCInProgressEP9JSRuntime")]
 pub unsafe extern "C" fn s339(_: *mut root::JSRuntime) -> bool {
-    crate::missing("IsIncrementalGCInProgress1")
+    unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_ZN2JS16WasIncrementalGCEP9JSRuntime")]
 pub unsafe extern "C" fn s340(_: *mut root::JSRuntime) -> bool {
-    crate::missing("WasIncrementalGC")
+    unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_ZN2JS23IsGenerationalGCEnabledEP9JSRuntime")]
 pub unsafe extern "C" fn s341(_: *mut root::JSRuntime) -> bool {
-    crate::missing("IsGenerationalGCEnabled")
+    unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_ZN2JS17SetLowMemoryStateEP9JSContextb")]
 pub unsafe extern "C" fn s342(_: *mut root::JSContext, _: bool)  {
-    crate::missing("SetLowMemoryState")
+    
 }
 #[unsafe(export_name = "_ZN2JS20NotifyGCRootsRemovedEP9JSContext")]
 pub unsafe extern "C" fn s343(_: *mut root::JSContext)  {
-    crate::missing("NotifyGCRootsRemoved")
+    
 }
 #[unsafe(export_name = "_ZN2JS16WantEagerMinorGCEP9JSRuntime")]
 pub unsafe extern "C" fn s344(_: *mut root::JSRuntime) -> root::JS::GCReason {
@@ -1221,15 +1221,15 @@ pub unsafe extern "C" fn s345(_: *mut root::JSRuntime) -> root::JS::GCReason {
 }
 #[unsafe(export_name = "_ZN2JS25MaybeRunNurseryCollectionEP9JSRuntimeNS_8GCReasonE")]
 pub unsafe extern "C" fn s346(_: *mut root::JSRuntime, _: root::JS::GCReason)  {
-    crate::missing("MaybeRunNurseryCollection")
+    
 }
 #[unsafe(export_name = "_ZN2JS20RunNurseryCollectionEP9JSRuntimeNS_8GCReasonEN7mozilla16BaseTimeDurationINS3_27TimeDurationValueCalculatorEEE")]
 pub unsafe extern "C" fn s347(_: *mut root::JSRuntime, _: root::JS::GCReason, _: root::mozilla::TimeDuration)  {
-    crate::missing("RunNurseryCollection")
+    
 }
 #[unsafe(export_name = "_ZN2JS42SetHostCleanupFinalizationRegistryCallbackEP9JSContextPFvP10JSFunctionP8JSObjectPvES6_")]
 pub unsafe extern "C" fn s348(_: *mut root::JSContext, _: root::JSHostCleanupFinalizationRegistryCallback, _: *mut ::std::os::raw::c_void)  {
-    crate::missing("SetHostCleanupFinalizationRegistryCallback")
+    
 }
 #[unsafe(export_name = "_ZN2JS21AtomsZoneIsCollectingEP9JSRuntime")]
 pub unsafe extern "C" fn s349(_: *mut root::JSRuntime) -> bool {
@@ -1365,15 +1365,15 @@ pub unsafe extern "C" fn s381(_: root::JS::LargeAllocationFailureCallback)  {
 }
 #[unsafe(export_name = "_ZN2JS22SetOutOfMemoryCallbackEP9JSContextPFvS1_PvES2_")]
 pub unsafe extern "C" fn s382(_: *mut root::JSContext, _: root::JS::OutOfMemoryCallback, _: *mut ::std::os::raw::c_void)  {
-    crate::missing("SetOutOfMemoryCallback")
+    
 }
 #[unsafe(export_name = "_ZN2JS19AddAssociatedMemoryEP8JSObjectmNS_9MemoryUseE")]
 pub unsafe extern "C" fn s383(_: *mut root::JSObject, _: usize, _: root::JS::MemoryUse)  {
-    crate::missing("AddAssociatedMemory")
+    
 }
 #[unsafe(export_name = "_ZN2JS22RemoveAssociatedMemoryEP8JSObjectmNS_9MemoryUseE")]
 pub unsafe extern "C" fn s384(_: *mut root::JSObject, _: usize, _: root::JS::MemoryUse)  {
-    crate::missing("RemoveAssociatedMemory")
+    
 }
 #[unsafe(export_name = "_ZN2JS28ToCompletePropertyDescriptorEP9JSContextNS_6HandleINS_5ValueEEENS_13MutableHandleINS_18PropertyDescriptorEEE")]
 pub unsafe extern "C" fn s385(_: *mut root::JSContext, _: root::JS::Handle<root::JS::Value>, _: root::JS::MutableHandle<root::JS::PropertyDescriptor>) -> bool {
@@ -1417,7 +1417,7 @@ pub unsafe extern "C" fn s394(_: *mut root::JS::Realm, _: *const ::std::os::raw:
 }
 #[unsafe(export_name = "_ZN2JS24SetRealmTimezoneOverrideEPNS_5RealmEPKc")]
 pub unsafe extern "C" fn s395(_: *mut root::JS::Realm, _: *const ::std::os::raw::c_char)  {
-    crate::missing("SetRealmTimezoneOverride")
+    
 }
 #[unsafe(export_name = "_ZN2JS15SetRealmNonLiveEPNS_5RealmE")]
 pub unsafe extern "C" fn s396(_: *mut root::JS::Realm)  {
@@ -1585,7 +1585,7 @@ pub unsafe extern "C" fn s436(_: *mut root::JSContext)  {
 }
 #[unsafe(export_name = "_ZN2JS21DisableWasmHugeMemoryEv")]
 pub unsafe extern "C" fn s437() -> bool {
-    crate::missing("DisableWasmHugeMemory")
+    unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_ZN2JS24IsMaybeWrappedSavedFrameEP8JSObject")]
 pub unsafe extern "C" fn s438(_: *mut root::JSObject) -> bool {
@@ -1789,7 +1789,7 @@ pub unsafe extern "C" fn s487(_: f64, _: *mut [::std::os::raw::c_char; 32usize])
 }
 #[unsafe(export_name = "_ZN2JS13ResetTimeZoneEv")]
 pub unsafe extern "C" fn s488()  {
-    crate::missing("ResetTimeZone")
+    
 }
 #[unsafe(export_name = "_ZN2JS13NewDateObjectEP9JSContextNS_11ClippedTimeE")]
 pub unsafe extern "C" fn s489(_: *mut root::JSContext, _: root::JS::ClippedTime) -> *mut root::JSObject {
@@ -2459,7 +2459,7 @@ pub unsafe extern "C" fn s660(_: *mut root::JSContext, _: root::JS::HandleObject
 }
 #[unsafe(export_name = "_ZN2JS13IsGCPoisoningEv")]
 pub unsafe extern "C" fn s661() -> bool {
-    crate::missing("IsGCPoisoning")
+    unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_ZN2JS18GetIsSecureContextEPNS_5RealmE")]
 pub unsafe extern "C" fn s662(_: *mut root::JS::Realm) -> bool {
@@ -2511,59 +2511,59 @@ pub unsafe extern "C" fn s675(_: *mut root::JSContext)  {
 }
 #[unsafe(export_name = "_Z27JS_RemoveExtraGCRootsTracerP9JSContextPFvP8JSTracerPvES3_")]
 pub unsafe extern "C" fn s676(_: *mut root::JSContext, _: root::JSTraceDataOp, _: *mut ::std::os::raw::c_void)  {
-    crate::missing("JS_RemoveExtraGCRootsTracer")
+    
 }
 #[unsafe(export_name = "_Z5JS_GCP9JSContextN2JS8GCReasonE")]
 pub unsafe extern "C" fn s677(_: *mut root::JSContext, _: root::JS::GCReason)  {
-    crate::missing("JS_GC")
+    
 }
 #[unsafe(export_name = "_Z10JS_MaybeGCP9JSContext")]
 pub unsafe extern "C" fn s678(_: *mut root::JSContext)  {
-    crate::missing("JS_MaybeGC")
+    
 }
 #[unsafe(export_name = "_Z22JS_AddFinalizeCallbackP9JSContextPFvPN2JS9GCContextE16JSFinalizeStatusPvES5_")]
 pub unsafe extern "C" fn s679(_: *mut root::JSContext, _: root::JSFinalizeCallback, _: *mut ::std::os::raw::c_void) -> bool {
-    crate::missing("JS_AddFinalizeCallback")
+    true
 }
 #[unsafe(export_name = "_Z25JS_RemoveFinalizeCallbackP9JSContextPFvPN2JS9GCContextE16JSFinalizeStatusPvE")]
 pub unsafe extern "C" fn s680(_: *mut root::JSContext, _: root::JSFinalizeCallback)  {
-    crate::missing("JS_RemoveFinalizeCallback")
+    
 }
 #[unsafe(export_name = "_Z30JS_AddWeakPointerZonesCallbackP9JSContextPFvP8JSTracerPvES3_")]
 pub unsafe extern "C" fn s681(_: *mut root::JSContext, _: root::JSWeakPointerZonesCallback, _: *mut ::std::os::raw::c_void) -> bool {
-    crate::missing("JS_AddWeakPointerZonesCallback")
+    true
 }
 #[unsafe(export_name = "_Z33JS_RemoveWeakPointerZonesCallbackP9JSContextPFvP8JSTracerPvE")]
 pub unsafe extern "C" fn s682(_: *mut root::JSContext, _: root::JSWeakPointerZonesCallback)  {
-    crate::missing("JS_RemoveWeakPointerZonesCallback")
+    
 }
 #[unsafe(export_name = "_Z36JS_AddWeakPointerCompartmentCallbackP9JSContextPFvP8JSTracerPN2JS11CompartmentEPvES6_")]
 pub unsafe extern "C" fn s683(_: *mut root::JSContext, _: root::JSWeakPointerCompartmentCallback, _: *mut ::std::os::raw::c_void) -> bool {
-    crate::missing("JS_AddWeakPointerCompartmentCallback")
+    true
 }
 #[unsafe(export_name = "_Z39JS_RemoveWeakPointerCompartmentCallbackP9JSContextPFvP8JSTracerPN2JS11CompartmentEPvE")]
 pub unsafe extern "C" fn s684(_: *mut root::JSContext, _: root::JSWeakPointerCompartmentCallback)  {
-    crate::missing("JS_RemoveWeakPointerCompartmentCallback")
+    
 }
 #[unsafe(export_name = "_Z27JS_UpdateWeakPointerAfterGCP8JSTracerPN2JS4HeapIP8JSObjectEE")]
 pub unsafe extern "C" fn s685(_: *mut root::JSTracer, _: *mut root::JS::Heap<*mut root::JSObject>) -> bool {
-    crate::missing("JS_UpdateWeakPointerAfterGC")
+    unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_Z38JS_UpdateWeakPointerAfterGCUnbarrieredP8JSTracerPP8JSObject")]
 pub unsafe extern "C" fn s686(_: *mut root::JSTracer, _: *mut *mut root::JSObject) -> bool {
-    crate::missing("JS_UpdateWeakPointerAfterGCUnbarriered")
+    unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_Z19JS_ResetGCParameterP9JSContext12JSGCParamKey")]
 pub unsafe extern "C" fn s687(_: *mut root::JSContext, _: root::JSGCParamKey)  {
-    crate::missing("JS_ResetGCParameter")
+    
 }
 #[unsafe(export_name = "_Z17JS_GetGCParameterP9JSContext12JSGCParamKey")]
 pub unsafe extern "C" fn s688(_: *mut root::JSContext, _: root::JSGCParamKey) -> u32 {
-    crate::missing("JS_GetGCParameter")
+    unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_Z40JS_SetGCParametersBasedOnAvailableMemoryP9JSContextj")]
 pub unsafe extern "C" fn s689(_: *mut root::JSContext, _: u32)  {
-    crate::missing("JS_SetGCParametersBasedOnAvailableMemory")
+    
 }
 #[unsafe(export_name = "_Z26JS_NewExternalStringLatin1P9JSContextPKhmPK25JSExternalStringCallbacks")]
 pub unsafe extern "C" fn s690(_: *mut root::JSContext, _: *const root::JS::Latin1Char, _: usize, _: *const root::JSExternalStringCallbacks) -> *mut root::JSString {
@@ -2599,23 +2599,23 @@ pub unsafe extern "C" fn s697(_: *mut root::JSContext) -> *const ::std::os::raw:
 }
 #[unsafe(export_name = "_Z25JS_TracerEnterLabelLatin1P9JSContextPKc")]
 pub unsafe extern "C" fn s698(_: *mut root::JSContext, _: *const ::std::os::raw::c_char)  {
-    crate::missing("JS_TracerEnterLabelLatin1")
+    
 }
 #[unsafe(export_name = "_Z26JS_TracerEnterLabelTwoByteP9JSContextPKDs")]
 pub unsafe extern "C" fn s699(_: *mut root::JSContext, _: *const u16)  {
-    crate::missing("JS_TracerEnterLabelTwoByte")
+    
 }
 #[unsafe(export_name = "_Z18JS_TracerIsTracingP9JSContext")]
 pub unsafe extern "C" fn s700(_: *mut root::JSContext) -> bool {
-    crate::missing("JS_TracerIsTracing")
+    unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_Z25JS_TracerLeaveLabelLatin1P9JSContextPKc")]
 pub unsafe extern "C" fn s701(_: *mut root::JSContext, _: *const ::std::os::raw::c_char)  {
-    crate::missing("JS_TracerLeaveLabelLatin1")
+    
 }
 #[unsafe(export_name = "_Z26JS_TracerLeaveLabelTwoByteP9JSContextPKDs")]
 pub unsafe extern "C" fn s702(_: *mut root::JSContext, _: *const u16)  {
-    crate::missing("JS_TracerLeaveLabelTwoByte")
+    
 }
 #[unsafe(export_name = "_Z30JS_SetErrorInterceptorCallbackP9JSRuntimeP18JSErrorInterceptor")]
 pub unsafe extern "C" fn s703(_: *mut root::JSRuntime, _: *mut root::JSErrorInterceptor)  {
@@ -2627,7 +2627,7 @@ pub unsafe extern "C" fn s704(_: *mut root::JSRuntime) -> *mut root::JSErrorInte
 }
 #[unsafe(export_name = "_Z24JS_IsThrowingOutOfMemoryP9JSContext")]
 pub unsafe extern "C" fn s705(_: *mut root::JSContext) -> bool {
-    crate::missing("JS_IsThrowingOutOfMemory")
+    unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_Z21JS_ErrorFromExceptionP9JSContextN2JS6HandleIP8JSObjectEERNS1_19BorrowedErrorReportE")]
 pub unsafe extern "C" fn s706(_: *mut root::JSContext, _: root::JS::HandleObject, _: *mut root::JS::BorrowedErrorReport) -> bool {
@@ -2683,7 +2683,7 @@ pub unsafe extern "C" fn s718(_: *mut root::JSContext)  {
 }
 #[unsafe(export_name = "_Z24JS_GlobalObjectTraceHookP8JSTracerP8JSObject")]
 pub unsafe extern "C" fn s719(_: *mut root::JSTracer, _: *mut root::JSObject)  {
-    crate::missing("JS_GlobalObjectTraceHook")
+    
 }
 #[unsafe(export_name = "_Z20JS_CheckForInterruptP9JSContext")]
 pub unsafe extern "C" fn s720(_: *mut root::JSContext) -> bool {
@@ -3003,15 +3003,15 @@ pub unsafe extern "C" fn s798(_: *mut root::JSContext, _: *mut root::JSString, _
 }
 #[unsafe(export_name = "_Z25JS_SetDestroyZoneCallbackP9JSContextPFvPN2JS9GCContextEPNS1_4ZoneEE")]
 pub unsafe extern "C" fn s799(_: *mut root::JSContext, _: root::JSDestroyZoneCallback)  {
-    crate::missing("JS_SetDestroyZoneCallback")
+    
 }
 #[unsafe(export_name = "_Z32JS_SetDestroyCompartmentCallbackP9JSContextPFvPN2JS9GCContextEPNS1_11CompartmentEE")]
 pub unsafe extern "C" fn s800(_: *mut root::JSContext, _: root::JSDestroyCompartmentCallback)  {
-    crate::missing("JS_SetDestroyCompartmentCallback")
+    
 }
 #[unsafe(export_name = "_Z44JS_SetSizeOfIncludingThisCompartmentCallbackP9JSContextPFmPFmPKvEPN2JS11CompartmentEE")]
 pub unsafe extern "C" fn s801(_: *mut root::JSContext, _: root::JSSizeOfIncludingThisCompartmentCallback)  {
-    crate::missing("JS_SetSizeOfIncludingThisCompartmentCallback")
+    
 }
 #[unsafe(export_name = "_Z24JS_SetCompartmentPrivatePN2JS11CompartmentEPv")]
 pub unsafe extern "C" fn s802(_: *mut root::JS::Compartment, _: *mut ::std::os::raw::c_void)  {
@@ -3283,7 +3283,7 @@ pub unsafe extern "C" fn s868(_: *mut root::JSContext, _: *const root::JS::Envir
 }
 #[unsafe(export_name = "_Z24JS_SetICUMemoryFunctionsPFPvPKvmEPFS_S1_S_mEPFvS1_S_E")]
 pub unsafe extern "C" fn s869(_: root::JS_ICUAllocFn, _: root::JS_ICUReallocFn, _: root::JS_ICUFreeFn) -> bool {
-    crate::missing("JS_SetICUMemoryFunctions")
+    true
 }
 #[unsafe(export_name = "_Z23JS_FrontendOnlyShutDownv")]
 pub unsafe extern "C" fn s870()  {

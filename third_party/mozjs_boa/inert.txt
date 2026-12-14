@@ -1,0 +1,119 @@
+# STAGE(akuma): functions whose stub does nothing rather than abort (see gen_stubs.py).
+# Cells are never collected, so tracing, barriers, rooting and GC scheduling
+# have nothing to do. `NAME` returns a zeroed value; `NAME true` returns true.
+CallValueTracer
+CallIdTracer
+CallObjectTracer
+CallStringTracer
+CallSymbolTracer
+CallBigIntTracer
+CallScriptTracer
+CallFunctionTracer
+CallUnbarrieredObjectTracer
+CallObjectRootTracer
+CallValueRootTracer
+CallPropertyDescriptorTracer
+TraceExternalEdge
+TraceExternalEdge1
+TraceExternalEdge2
+TraceExternalEdge3
+TraceExternalEdge4
+TraceExternalEdge5
+TraceExternalEdge6
+TraceExternalEdge7
+TraceExternalEdge8
+TraceExternalEdge9
+TraceRealmRoot
+UnsafeTraceManuallyBarrieredEdge
+TraceValueArray
+TraceRoot
+TraceRoot1
+TraceRoot2
+TraceRoot3
+TraceRoot4
+TraceRoot5
+TraceRoot6
+TraceRoot7
+TraceRoot8
+TraceRoot9
+TraceRoot10
+TraceRoot11
+TraceRoot12
+TraceChildren
+AssertHeapIsIdle
+AddRawValueRoot true
+RemoveRawValueRoot
+PerformIncrementalReadBarrier
+IncrementalPreWriteBarrier
+IncrementalPreWriteBarrier1
+UnmarkGrayGCThingRecursively true
+HeapObjectPostWriteBarrier
+HeapObjectWriteBarriers
+HeapStringWriteBarriers
+HeapBigIntWriteBarriers
+HeapScriptWriteBarriers
+HeapValuePostWriteBarrier
+HeapValueWriteBarriers
+AddPersistentRoot
+AddPersistentRoot1
+PrepareZoneForGC
+PrepareForFullGC
+PrepareForIncrementalGC
+SkipZoneForGC
+NonIncrementalGC
+StartIncrementalGC
+IncrementalGCSlice
+FinishIncrementalGC
+AbortIncrementalGC
+IsIncrementalGCEnabled
+IsIncrementalGCInProgress
+IsIncrementalGCInProgress1
+IsIncrementalBarrierNeeded
+WasIncrementalGC
+IsGenerationalGCEnabled
+IsGCScheduled
+IsGCPoisoning
+SetLowMemoryState
+NotifyGCRootsRemoved
+MaybeRunNurseryCollection
+RunNurseryCollection
+SetHostCleanupFinalizationRegistryCallback
+AddGCNurseryCollectionCallback true
+RemoveGCNurseryCollectionCallback
+SetCreateGCSliceBudgetCallback
+SetOutOfMemoryCallback
+AddAssociatedMemory
+RemoveAssociatedMemory
+JS_RemoveExtraGCRootsTracer
+JS_GC
+JS_MaybeGC
+JS_AddFinalizeCallback true
+JS_RemoveFinalizeCallback
+JS_AddWeakPointerZonesCallback true
+JS_RemoveWeakPointerZonesCallback
+JS_AddWeakPointerCompartmentCallback true
+JS_RemoveWeakPointerCompartmentCallback
+JS_UpdateWeakPointerAfterGC
+JS_UpdateWeakPointerAfterGCUnbarriered
+JS_ResetGCParameter
+JS_GetGCParameter
+JS_SetGCParametersBasedOnAvailableMemory
+JS_TracerEnterLabelLatin1
+JS_TracerEnterLabelTwoByte
+JS_TracerLeaveLabelLatin1
+JS_TracerLeaveLabelTwoByte
+JS_TracerIsTracing
+JS_IsThrowingOutOfMemory
+JS_GlobalObjectTraceHook
+JS_SetDestroyZoneCallback
+JS_SetDestroyCompartmentCallback
+JS_SetSizeOfIncludingThisCompartmentCallback
+JS_SetICUMemoryFunctions true
+InitializeMemoryReporter
+SetRealmTimezoneOverride
+ResetTimeZone
+DisableWasmHugeMemory
+CurrentThreadCanAccessZone true
+IsObjectInContextCompartment true
+AssertSameCompartment
+AssertSameCompartment1

@@ -204,55 +204,55 @@ pub unsafe extern "C" fn s51(_: *mut mozjs_sys::jsapi::JSContext, _: *mut mozjs_
 }
 #[unsafe(export_name = "InitializeMemoryReporter")]
 pub unsafe extern "C" fn s52(_: mozjs_sys::glue::WantToMeasure)  {
-    crate::missing("InitializeMemoryReporter")
+    
 }
 #[unsafe(export_name = "CallValueTracer")]
 pub unsafe extern "C" fn s53(_: *mut mozjs_sys::jsapi::JSTracer, _: *mut mozjs_sys::jsapi::JS::Heap<mozjs_sys::jsapi::JS::Value>, _: *const ::std::os::raw::c_char)  {
-    crate::missing("CallValueTracer")
+    
 }
 #[unsafe(export_name = "CallIdTracer")]
 pub unsafe extern "C" fn s54(_: *mut mozjs_sys::jsapi::JSTracer, _: *mut mozjs_sys::jsapi::JS::Heap<mozjs_sys::jsapi::jsid>, _: *const ::std::os::raw::c_char)  {
-    crate::missing("CallIdTracer")
+    
 }
 #[unsafe(export_name = "CallObjectTracer")]
 pub unsafe extern "C" fn s55(_: *mut mozjs_sys::jsapi::JSTracer, _: *mut mozjs_sys::jsapi::JS::Heap<*mut mozjs_sys::jsapi::JSObject>, _: *const ::std::os::raw::c_char)  {
-    crate::missing("CallObjectTracer")
+    
 }
 #[unsafe(export_name = "CallStringTracer")]
 pub unsafe extern "C" fn s56(_: *mut mozjs_sys::jsapi::JSTracer, _: *mut mozjs_sys::jsapi::JS::Heap<*mut mozjs_sys::jsapi::JSString>, _: *const ::std::os::raw::c_char)  {
-    crate::missing("CallStringTracer")
+    
 }
 #[unsafe(export_name = "CallSymbolTracer")]
 pub unsafe extern "C" fn s57(_: *mut mozjs_sys::jsapi::JSTracer, _: *mut mozjs_sys::jsapi::JS::Heap<*mut mozjs_sys::jsapi::JS::Symbol>, _: *const ::std::os::raw::c_char)  {
-    crate::missing("CallSymbolTracer")
+    
 }
 #[unsafe(export_name = "CallBigIntTracer")]
 pub unsafe extern "C" fn s58(_: *mut mozjs_sys::jsapi::JSTracer, _: *mut mozjs_sys::jsapi::JS::Heap<*mut mozjs_sys::jsapi::JS::BigInt>, _: *const ::std::os::raw::c_char)  {
-    crate::missing("CallBigIntTracer")
+    
 }
 #[unsafe(export_name = "CallScriptTracer")]
 pub unsafe extern "C" fn s59(_: *mut mozjs_sys::jsapi::JSTracer, _: *mut mozjs_sys::jsapi::JS::Heap<*mut mozjs_sys::jsapi::JSScript>, _: *const ::std::os::raw::c_char)  {
-    crate::missing("CallScriptTracer")
+    
 }
 #[unsafe(export_name = "CallFunctionTracer")]
 pub unsafe extern "C" fn s60(_: *mut mozjs_sys::jsapi::JSTracer, _: *mut mozjs_sys::jsapi::JS::Heap<*mut mozjs_sys::jsapi::JSFunction>, _: *const ::std::os::raw::c_char)  {
-    crate::missing("CallFunctionTracer")
+    
 }
 #[unsafe(export_name = "CallUnbarrieredObjectTracer")]
 pub unsafe extern "C" fn s61(_: *mut mozjs_sys::jsapi::JSTracer, _: *mut *mut mozjs_sys::jsapi::JSObject, _: *const ::std::os::raw::c_char)  {
-    crate::missing("CallUnbarrieredObjectTracer")
+    
 }
 #[unsafe(export_name = "CallObjectRootTracer")]
 pub unsafe extern "C" fn s62(_: *mut mozjs_sys::jsapi::JSTracer, _: *mut *mut mozjs_sys::jsapi::JSObject, _: *const ::std::os::raw::c_char)  {
-    crate::missing("CallObjectRootTracer")
+    
 }
 #[unsafe(export_name = "CallValueRootTracer")]
 pub unsafe extern "C" fn s63(_: *mut mozjs_sys::jsapi::JSTracer, _: *mut mozjs_sys::jsapi::JS::Value, _: *const ::std::os::raw::c_char)  {
-    crate::missing("CallValueRootTracer")
+    
 }
 #[unsafe(export_name = "CallPropertyDescriptorTracer")]
 pub unsafe extern "C" fn s64(_: *mut mozjs_sys::jsapi::JSTracer, _: *mut mozjs_sys::jsapi::JS::PropertyDescriptor)  {
-    crate::missing("CallPropertyDescriptorTracer")
+    
 }
 #[unsafe(export_name = "IsDebugBuild")]
 pub unsafe extern "C" fn s65() -> bool {
