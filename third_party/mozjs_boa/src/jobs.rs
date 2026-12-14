@@ -239,16 +239,22 @@ fn ptr(p: JsPromise) -> *mut root::JSObject {
 
 #[unsafe(export_name = "_ZN2JS16NewPromiseObjectEP9JSContextNS_6HandleIP8JSObjectEE")]
 pub unsafe extern "C" fn NewPromiseObject(_cx: *mut root::JSContext, executor: root::JS::HandleObject) -> *mut root::JSObject {
+    // Always pending with its resolving functions kept, so that ResolvePromise/RejectPromise can settle it
+    // later: Servo makes every promise with a do-nothing executor and settles it from Rust. The executor
+    // then runs as `new Promise(executor)` would run it.
     let context = &mut cx().boa;
-    let e = unsafe { *executor.ptr };
-    if e.is_null() {
-        let (p, fns) = JsPromise::new_pending(context);
-        RESOLVERS.with_borrow_mut(|r| r.insert(p.clone().into(), fns));
-        return ptr(p);
+    let (p, fns) = JsPromise::new_pending(context);
+    RESOLVERS.with_borrow_mut(|r| r.insert(p.clone().into(), fns.clone()));
+    if let Some(e) = function(unsafe { *executor.ptr }) {
+        let args = [fns.resolve.clone().into(), fns.reject.clone().into()];
+        if let Err(err) = e.call(&JsValue::undefined(), &args, context) {
+            let v = err.into_opaque(context).unwrap_or_default();
+            if fns.reject.call(&JsValue::undefined(), &[v], context).is_err() {
+                return std::ptr::null_mut();
+            }
+        }
     }
-    let ctor = context.intrinsics().constructors().promise().constructor();
-    let r = ctor.construct(&[unsafe { obj(e) }.into()], None, context);
-    ok(r).map_or(std::ptr::null_mut(), |o| obj_ptr(&o))
+    ptr(p)
 }
 
 #[unsafe(export_name = "_ZN2JS15IsPromiseObjectENS_6HandleIP8JSObjectEE")]
