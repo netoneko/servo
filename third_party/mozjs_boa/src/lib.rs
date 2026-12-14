@@ -13,9 +13,14 @@
 
 #![allow(non_snake_case, dead_code)]
 
+pub mod exc;
+pub mod func;
 pub mod obj;
+pub mod prop;
 pub mod realm;
 pub mod rt;
+pub mod script;
+pub mod str;
 pub mod val;
 
 mod stubs_glue;
