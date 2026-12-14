@@ -310,8 +310,20 @@ pub unsafe extern "C" fn LoadRequestedModules1(
     promise_out: root::JS::MutableHandle<*mut root::JSObject>,
 ) -> bool {
     let Some(m) = module_of(unsafe { *module.ptr }) else { return false };
-    HOST_DEFINED.with_borrow_mut(|h| h.insert(m.clone(), unsafe { *host_defined.ptr }));
-    let p = m.load(&mut cx().boa);
+    // The host-defined value is this graph load's state (Servo's LoadState): it belongs to the loads this call
+    // makes, and goes when the load settles, so that a later dynamic import() from these modules is treated as
+    // one (undefined host-defined, a promise payload) instead of reading a finished load's state.
+    let hd = unsafe { *host_defined.ptr };
+    HOST_DEFINED.with_borrow_mut(|h| h.insert(m.clone(), hd));
+    let context = &mut cx().boa;
+    let p = m.load(context);
+    let bits = hd.asBits_;
+    let clear = boa_engine::NativeFunction::from_copy_closure(move |_, _, _| {
+        HOST_DEFINED.with_borrow_mut(|h| h.retain(|_, v| v.asBits_ != bits));
+        Ok(JsValue::undefined())
+    })
+    .to_js_function(context.realm());
+    let _ = p.then(Some(clear.clone()), Some(clear), context);
     unsafe { *promise_out.ptr = obj_ptr(&p.into()) };
     poll();
     true
