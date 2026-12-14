@@ -9,6 +9,7 @@ members = [
     "tests/capi",
     "tests/unit/*",
     # STAGE(akuma)
+    "third_party/mozjs_boa",
     "third_party/mozjs_sys_boa",
 ]
 default-members = ["ports/servoshell"]

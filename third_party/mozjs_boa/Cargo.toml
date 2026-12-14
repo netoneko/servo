@@ -1,0 +1,17 @@
+# STAGE(akuma): SpiderMonkey's C++ API in Rust over Boa. Defines, under their C++
+# symbols, the functions third_party/mozjs_sys_boa declares; a binary links it by
+# depending on it (servoshell does). Kept apart from mozjs_sys so that changing it
+# rebuilds only this crate, not mozjs and everything above it.
+# AI-generated with Claude Opus 5.5 (Anthropic). MPL-2.0.
+[package]
+name = "mozjs_boa"
+description = "SpiderMonkey's embedding API implemented on the Boa JavaScript engine."
+version = "0.1.0"
+license = "MPL-2.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+boa_engine = { git = "https://github.com/netoneko/boa", branch = "webassembly" }
+boa_gc = { git = "https://github.com/netoneko/boa", branch = "webassembly" }
+mozjs_sys = "=153.8.0-0"

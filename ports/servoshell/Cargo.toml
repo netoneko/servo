@@ -80,6 +80,8 @@ webgpu = ["servo/webgpu"]
 webxr = ["servo/webxr"]
 
 [dependencies]
+# STAGE(akuma): the JavaScript engine, Boa behind the SpiderMonkey API.
+mozjs_boa = { path = "../../third_party/mozjs_boa" }
 accesskit = { workspace = true }
 bpaf = { workspace = true, features = ["derive"] }
 cfg-if = { workspace = true }
