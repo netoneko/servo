@@ -19,6 +19,7 @@ pub mod func;
 pub mod jobs;
 pub mod obj;
 pub mod prop;
+pub mod proxy;
 pub mod realm;
 pub mod rt;
 pub mod script;

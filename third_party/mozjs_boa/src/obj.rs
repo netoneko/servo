@@ -11,8 +11,6 @@
 //!
 //! AI-generated with Claude Opus 5.5 (Anthropic).
 
-use std::cell::RefCell;
-
 use boa_engine::{JsData, JsObject};
 use boa_gc::{Finalize, Trace};
 
@@ -27,16 +25,12 @@ use mozjs_sys::jsval::UndefinedValue;
 pub struct Native {
     #[unsafe_ignore_trace]
     pub class: *const root::JSClass,
-    /// Values here are kept alive by their cells, which are never freed.
-    #[unsafe_ignore_trace]
-    pub slots: RefCell<Vec<root::JS::Value>>,
 }
 
 impl Native {
     pub fn new(class: *const root::JSClass) -> Self {
         Self {
             class,
-            slots: RefCell::new(Vec::new()),
         }
     }
 }
@@ -79,21 +73,13 @@ pub unsafe extern "C" fn JS_NewPlainObject(_cx: *mut root::JSContext) -> *mut ro
 
 #[unsafe(export_name = "JS_GetReservedSlot")]
 pub unsafe extern "C" fn JS_GetReservedSlot(o: *mut root::JSObject, index: u32, dest: *mut root::JS::Value) {
-    let o = unsafe { obj(o) };
-    let v = o
-        .downcast_ref::<Native>()
-        .and_then(|n| n.slots.borrow().get(index as usize).copied())
-        .unwrap_or_else(UndefinedValue);
-    unsafe { *dest = v };
+    let v = unsafe { crate::val::cell(o) }.slots.borrow().get(index as usize).copied();
+    unsafe { *dest = v.unwrap_or_else(UndefinedValue) };
 }
 
 #[unsafe(export_name = "_Z18JS_SetReservedSlotP8JSObjectjRKN2JS5ValueE")]
 pub unsafe extern "C" fn JS_SetReservedSlot(o: *mut root::JSObject, index: u32, v: *const root::JS::Value) {
-    let o = unsafe { obj(o) };
-    let Some(n) = o.downcast_ref::<Native>() else {
-        crate::missing("JS_SetReservedSlot on an object without a class");
-    };
-    let mut slots = n.slots.borrow_mut();
+    let mut slots = unsafe { crate::val::cell(o) }.slots.borrow_mut();
     let i = index as usize;
     if slots.len() <= i {
         slots.resize(i + 1, UndefinedValue());

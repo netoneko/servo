@@ -22,7 +22,11 @@ use boa_engine::JsObject;
 
 use crate::obj::Native;
 use crate::rt::{cx, from_raw};
-use crate::val::{obj_ptr_with, realm_of};
+use crate::val::{obj_ptr, obj_ptr_with, realm_of};
+use boa_engine::object::host::{HostObject, HostObjectHandler, ordinary};
+use boa_engine::property::{PropertyDescriptor, PropertyKey};
+use boa_engine::JsResult;
+use std::rc::Rc;
 use mozjs_sys::jsapi as root;
 
 pub struct RealmCell {
@@ -47,6 +51,10 @@ impl HostHooks for Hooks {
         if clasp.is_null() {
             return JsObject::from_proto_and_data(Some(proto), ()).upcast();
         }
+        let ops = unsafe { (*clasp).cOps };
+        if !ops.is_null() && unsafe { (*ops).resolve.is_some() || (*ops).newEnumerate.is_some() } {
+            return HostObject::create(Some(proto), Rc::new(Resolving(clasp)));
+        }
         JsObject::from_proto_and_data(Some(proto), Native::new(clasp)).upcast()
     }
 
@@ -58,6 +66,61 @@ impl HostHooks for Hooks {
     ) {
         crate::jobs::track(&promise.clone().upcast(), operation);
     }
+}
+
+/// A global whose class resolves properties lazily: a miss on an own
+/// property runs the class's `resolve` hook (which defines it) and looks
+/// again; listing the keys first resolves every name `newEnumerate` reports.
+struct Resolving(*const root::JSClass);
+
+impl Resolving {
+    fn ops(&self) -> &root::JSClassOps {
+        unsafe { &*(*self.0).cOps }
+    }
+}
+
+impl HostObjectHandler for Resolving {
+    fn get_own_property(
+        &self,
+        o: &JsObject,
+        key: &PropertyKey,
+        context: &mut boa_engine::Context,
+    ) -> JsResult<Option<PropertyDescriptor>> {
+        let own = |o: &JsObject, c: &mut boa_engine::Context| ordinary::get_own_property(o, key, c);
+        if let Some(d) = own(o, context)? {
+            return Ok(Some(d));
+        }
+        let Some(resolve) = self.ops().resolve else { return Ok(None) };
+        let p = obj_ptr(o);
+        let id = crate::prop::id(key);
+        let mut resolved = false;
+        let cx = (crate::rt::cx() as *mut crate::rt::Cx).cast();
+        let ok = unsafe { resolve(cx, handle(&p), handle(&id), &mut resolved) };
+        if !ok {
+            return Err(crate::exc::take());
+        }
+        if resolved { own(o, context) } else { Ok(None) }
+    }
+
+    fn own_property_keys(&self, o: &JsObject, context: &mut boa_engine::Context) -> JsResult<Vec<PropertyKey>> {
+        if let Some(e) = self.ops().newEnumerate {
+            let p = obj_ptr(o);
+            let mut ids: Vec<root::jsid> = Vec::new();
+            let mh = root::JS::MutableHandleIdVector { ptr: (&raw mut ids).cast() };
+            let cx = (crate::rt::cx() as *mut crate::rt::Cx).cast();
+            if !unsafe { e(cx, handle(&p), mh, false) } {
+                return Err(crate::exc::take());
+            }
+            for id in &ids {
+                self.get_own_property(o, &crate::prop::key(id), context)?;
+            }
+        }
+        ordinary::own_property_keys(o, context)
+    }
+}
+
+fn handle<T>(p: &T) -> root::JS::Handle<T> {
+    root::JS::Handle { ptr: p, _phantom_0: std::marker::PhantomData }
 }
 
 /// The realm the current context is in.
@@ -159,4 +222,41 @@ pub unsafe extern "C" fn GetRealmPrincipals(realm: *mut root::JS::Realm) -> *mut
 #[unsafe(export_name = "_ZN2JS18SetRealmPrincipalsEPNS_5RealmEP12JSPrincipals")]
 pub unsafe extern "C" fn SetRealmPrincipals(realm: *mut root::JS::Realm, principals: *mut root::JSPrincipals) {
     unsafe { cell(realm) }.principals = principals;
+}
+
+// Boa defines the standard classes when a realm is made: nothing is lazy.
+
+#[unsafe(export_name = "_Z23JS_ResolveStandardClassP9JSContextN2JS6HandleIP8JSObjectEENS2_INS1_11PropertyKeyEEEPb")]
+pub unsafe extern "C" fn JS_ResolveStandardClass(
+    _cx: *mut root::JSContext,
+    _obj: root::JS::HandleObject,
+    _id: root::JS::HandleId,
+    resolved: *mut bool,
+) -> bool {
+    unsafe { *resolved = false };
+    true
+}
+
+#[unsafe(export_name = "_Z26JS_MayResolveStandardClassRK11JSAtomStateN2JS11PropertyKeyEP8JSObject")]
+pub unsafe extern "C" fn JS_MayResolveStandardClass(
+    _names: *const root::JSAtomState,
+    _id: root::jsid,
+    _maybe_obj: *mut root::JSObject,
+) -> bool {
+    false
+}
+
+#[unsafe(export_name = "_Z27JS_EnumerateStandardClassesP9JSContextN2JS6HandleIP8JSObjectEE")]
+pub unsafe extern "C" fn JS_EnumerateStandardClasses(_cx: *mut root::JSContext, _obj: root::JS::HandleObject) -> bool {
+    true
+}
+
+#[unsafe(export_name = "_Z30JS_NewEnumerateStandardClassesP9JSContextN2JS6HandleIP8JSObjectEENS1_13MutableHandleINS1_13StackGCVectorINS1_11PropertyKeyEN2js15TempAllocPolicyEEEEEb")]
+pub unsafe extern "C" fn JS_NewEnumerateStandardClasses(
+    _cx: *mut root::JSContext,
+    _obj: root::JS::HandleObject,
+    _properties: root::JS::MutableHandleIdVector,
+    _enumerable_only: bool,
+) -> bool {
+    true
 }

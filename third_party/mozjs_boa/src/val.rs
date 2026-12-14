@@ -36,6 +36,9 @@ use root::JS::shadow;
 pub struct ObjCell {
     header: shadow::Object,
     pub obj: JsObject,
+    /// `JS_{Get,Set}ReservedSlot`'s slots: on the cell so that any object,
+    /// host-defined or ordinary, can have them.
+    pub slots: std::cell::RefCell<Vec<root::JS::Value>>,
 }
 
 #[repr(C, align(8))]
@@ -106,6 +109,7 @@ pub fn obj_ptr_with(obj: &JsObject, clasp: *const root::JSClass, realm: *mut roo
     let cell = Box::into_raw(Box::new(ObjCell {
         header: shadow::Object { shape: shape(clasp, realm) },
         obj: obj.clone(),
+        slots: Default::default(),
     }));
     CELLS.with_borrow_mut(|c| c.objects.insert(obj.clone(), cell));
     cell.cast()
@@ -122,6 +126,14 @@ pub fn obj_ptr(obj: &JsObject) -> *mut root::JSObject {
 /// `p` came from [`obj_ptr`] (every `JSObject*` this crate hands out does).
 pub unsafe fn obj(p: *mut root::JSObject) -> JsObject {
     unsafe { (*p.cast::<ObjCell>()).obj.clone() }
+}
+
+/// The cell behind a `JSObject*`.
+///
+/// # Safety
+/// As for [`obj`].
+pub unsafe fn cell<'a>(p: *mut root::JSObject) -> &'a ObjCell {
+    unsafe { &*p.cast::<ObjCell>() }
 }
 
 /// `p`'s class, as mozjs's `get_object_class` reads it.
