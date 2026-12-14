@@ -723,3 +723,8 @@ pub unsafe extern "C" fn GetPropertyKeys(
     }
     true
 }
+
+/// The class `SetWindowProxyClass` registered.
+pub fn window_proxy_class() -> *const root::JSClass {
+    WINDOW_PROXY_CLASS.with(Cell::get)
+}
