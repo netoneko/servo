@@ -220,3 +220,28 @@ pub fn from_raw(v: &root::JS::Value) -> JsValue {
         JsValue::undefined()
     }
 }
+
+// JS::{Null,Undefined,True,False}HandleValue: handles onto constant values. A zeroed static (what
+// gen_stubs.py emits for data) is a handle with a null pointer, which mozjs's `Handle::from_raw` unwraps.
+
+const fn tagged(ty: root::JSValueType, payload: u64) -> root::JS::Value {
+    root::JS::Value { asBits_: ((0x1FFF0u64 | ty as u64) << 47) | payload }
+}
+
+static NULL_VALUE: root::JS::Value = tagged(root::JSValueType::JSVAL_TYPE_NULL, 0);
+static UNDEFINED_VALUE: root::JS::Value = tagged(root::JSValueType::JSVAL_TYPE_UNDEFINED, 0);
+static TRUE_VALUE: root::JS::Value = tagged(root::JSValueType::JSVAL_TYPE_BOOLEAN, 1);
+static FALSE_VALUE: root::JS::Value = tagged(root::JSValueType::JSVAL_TYPE_BOOLEAN, 0);
+
+const fn constant(v: &'static root::JS::Value) -> root::JS::HandleValue {
+    root::JS::Handle { ptr: v, _phantom_0: std::marker::PhantomData }
+}
+
+#[unsafe(export_name = "_ZN2JS15NullHandleValueE")]
+pub static mut NullHandleValue: root::JS::HandleValue = constant(&NULL_VALUE);
+#[unsafe(export_name = "_ZN2JS20UndefinedHandleValueE")]
+pub static mut UndefinedHandleValue: root::JS::HandleValue = constant(&UNDEFINED_VALUE);
+#[unsafe(export_name = "_ZN2JS15TrueHandleValueE")]
+pub static mut TrueHandleValue: root::JS::HandleValue = constant(&TRUE_VALUE);
+#[unsafe(export_name = "_ZN2JS16FalseHandleValueE")]
+pub static mut FalseHandleValue: root::JS::HandleValue = constant(&FALSE_VALUE);

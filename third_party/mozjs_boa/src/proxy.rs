@@ -31,12 +31,18 @@ use crate::realm::current_raw;
 use crate::rt::cx;
 use crate::val::{class, from_raw, obj, obj_ptr, obj_ptr_with, to_raw};
 
-pub static PROXY_CLASS: root::JSClass = class(c"Proxy");
+/// js::ProxyClass, the class of a proxy made with no class of its own: `JSCLASS_IS_PROXY` is what
+/// Servo's `is_dom_proxy` checks before the handler family.
+#[unsafe(export_name = "_ZN2js10ProxyClassE")]
+pub static PROXY_CLASS: root::JSClass = root::JSClass { flags: root::JSCLASS_IS_PROXY, ..class(c"Proxy") };
 
 struct Handler {
     traps: glue::ProxyTraps,
     extra: *const c_void,
+    /// A trap the handler leaves out forwards to the target (wrappers and forwarding handlers).
     wrapper: bool,
+    /// In the DOM proxy family (`IsProxyHandlerFamily`): every handler but a true wrapper.
+    dom: bool,
 }
 
 struct ProxyData {
@@ -50,7 +56,7 @@ thread_local! {
     static WINDOW_PROXIES: RefCell<HashMap<usize, *mut root::JSObject>> = RefCell::default();
 }
 
-/// The address `GetProxyHandlerFamily` names; every non-wrapper handler is in it.
+/// The address `GetProxyHandlerFamily` names; every handler but a true wrapper is in it.
 static FAMILY: u8 = 0;
 
 fn data<R>(p: *mut root::JSObject, f: impl FnOnce(&mut ProxyData) -> R) -> Option<R> {
@@ -349,12 +355,18 @@ impl HostObjectHandler for Traps {
 
 #[unsafe(export_name = "CreateProxyHandler")]
 pub unsafe extern "C" fn CreateProxyHandler(traps: *const glue::ProxyTraps, extra: *const c_void) -> *const c_void {
-    Box::into_raw(Box::new(Handler { traps: unsafe { *traps }, extra, wrapper: false })).cast()
+    Box::into_raw(Box::new(Handler { traps: unsafe { *traps }, extra, wrapper: false, dom: true })).cast()
+}
+
+/// js::ForwardingProxyHandler: a trap the handler leaves out forwards to the target, as a wrapper's does.
+#[unsafe(export_name = "CreateForwardingProxyHandler")]
+pub unsafe extern "C" fn CreateForwardingProxyHandler(traps: *const glue::ProxyTraps, extra: *const c_void) -> *const c_void {
+    Box::into_raw(Box::new(Handler { traps: unsafe { *traps }, extra, wrapper: true, dom: true })).cast()
 }
 
 #[unsafe(export_name = "CreateWrapperProxyHandler")]
 pub unsafe extern "C" fn CreateWrapperProxyHandler(traps: *const glue::ProxyTraps) -> *const c_void {
-    Box::into_raw(Box::new(Handler { traps: unsafe { *traps }, extra: std::ptr::null(), wrapper: true })).cast()
+    Box::into_raw(Box::new(Handler { traps: unsafe { *traps }, extra: std::ptr::null(), wrapper: true, dom: false })).cast()
 }
 
 fn new_proxy(handler: *const c_void, private: root::JS::Value, proto: *mut root::JSObject, clasp: *const root::JSClass) -> *mut root::JSObject {
@@ -428,7 +440,7 @@ pub unsafe extern "C" fn GetProxyHandlerFamily() -> *const c_void {
 #[unsafe(export_name = "IsProxyHandlerFamily")]
 pub unsafe extern "C" fn IsProxyHandlerFamily(o: *mut root::JSObject) -> bool {
     let h = handler_of(o);
-    !h.is_null() && !unsafe { (*h).wrapper }
+    !h.is_null() && unsafe { (*h).dom }
 }
 
 #[unsafe(export_name = "GetProxyPrivate")]
@@ -451,31 +463,50 @@ pub unsafe extern "C" fn SetProxyReservedSlot(o: *mut root::JSObject, slot: u32,
     unsafe { crate::obj::JS_SetReservedSlot(o, slot, v) }
 }
 
-/// One compartment: nothing is a cross-compartment wrapper. The window proxy
-/// is not unwrapped either; Servo unwraps it by its own handler checks.
+/// One compartment, so no cross-compartment wrappers; the only wrapper is the window proxy (a handler from
+/// `CreateWrapperProxyHandler`), whose target is its private value, the Window. Servo unwraps `this` with
+/// these before its DOM class check, so `window.addEventListener` reaches the Window.
+fn wrapper_target(o: *mut root::JSObject) -> Option<*mut root::JSObject> {
+    let h = handler_of(o);
+    if h.is_null() || unsafe { !(*h).wrapper || (*h).dom } {
+        return None;
+    }
+    data(o, |d| d.private).filter(|v| v.is_object()).map(|v| v.to_object())
+}
+
+fn unwrap(mut o: *mut root::JSObject, stop_at_window_proxy: bool) -> *mut root::JSObject {
+    while let Some(t) = wrapper_target(o) {
+        if stop_at_window_proxy && unsafe { crate::misc::IsWindowProxy(o) } {
+            break;
+        }
+        o = t;
+    }
+    o
+}
+
 #[unsafe(export_name = "IsWrapper")]
-pub unsafe extern "C" fn IsWrapper(_o: *mut root::JSObject) -> bool {
-    false
+pub unsafe extern "C" fn IsWrapper(o: *mut root::JSObject) -> bool {
+    wrapper_target(o).is_some()
 }
 
 #[unsafe(export_name = "UnwrapObjectStatic")]
 pub unsafe extern "C" fn UnwrapObjectStatic(o: *mut root::JSObject) -> *mut root::JSObject {
-    o
+    unwrap(o, true)
 }
 
 #[unsafe(export_name = "UnwrapObjectDynamic")]
-pub unsafe extern "C" fn UnwrapObjectDynamic(o: *mut root::JSObject, _cx: *mut root::JSContext, _stop: bool) -> *mut root::JSObject {
-    o
+pub unsafe extern "C" fn UnwrapObjectDynamic(o: *mut root::JSObject, _cx: *mut root::JSContext, stop: bool) -> *mut root::JSObject {
+    unwrap(o, stop)
 }
 
 #[unsafe(export_name = "UncheckedUnwrapObject")]
-pub unsafe extern "C" fn UncheckedUnwrapObject(o: *mut root::JSObject, _stop: bool) -> *mut root::JSObject {
-    o
+pub unsafe extern "C" fn UncheckedUnwrapObject(o: *mut root::JSObject, stop: bool) -> *mut root::JSObject {
+    unwrap(o, stop)
 }
 
 #[unsafe(export_name = "_ZN2js19CheckedUnwrapStaticEP8JSObject")]
 pub unsafe extern "C" fn CheckedUnwrapStatic(o: *mut root::JSObject) -> *mut root::JSObject {
-    o
+    unwrap(o, true)
 }
 
 #[unsafe(export_name = "_Z16JS_IsDeadWrapperP8JSObject")]

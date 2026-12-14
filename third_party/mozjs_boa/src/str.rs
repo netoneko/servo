@@ -249,3 +249,35 @@ pub unsafe extern "C" fn NewSymbol(_cx: *mut root::JSContext, description: root:
         None => std::ptr::null_mut(),
     }
 }
+
+/// Atoms are strings like any other here.
+#[unsafe(export_name = "_ZN4glue18AtomToLinearStringEP6JSAtom")]
+pub unsafe extern "C" fn AtomToLinearString(atom: *mut root::JSAtom) -> *mut root::JSLinearString {
+    atom.cast()
+}
+
+/// An array index: canonical decimal (no sign, no leading zero but "0") below 2^32 - 1.
+fn array_index(units: &[u16]) -> Option<u32> {
+    if units.is_empty() || units.len() > 10 || (units.len() > 1 && units[0] == u16::from(b'0')) {
+        return None;
+    }
+    let mut n: u64 = 0;
+    for &u in units {
+        let d = u.checked_sub(u16::from(b'0')).filter(|d| *d <= 9)?;
+        n = n * 10 + u64::from(d);
+    }
+    (n < u64::from(u32::MAX)).then_some(n as u32)
+}
+
+#[unsafe(export_name = "_ZN2js18StringIsArrayIndexEPK14JSLinearStringPj")]
+pub unsafe extern "C" fn StringIsArrayIndex(s: *const root::JSLinearString, indexp: *mut u32) -> bool {
+    let s = unsafe { string(s.cast_mut().cast()) };
+    let units: Vec<u16> = s.iter().collect();
+    array_index(&units).map(|i| unsafe { *indexp = i }).is_some()
+}
+
+#[unsafe(export_name = "_ZN2js18StringIsArrayIndexEPKDsjPj")]
+pub unsafe extern "C" fn StringIsArrayIndex1(s: *const u16, length: u32, indexp: *mut u32) -> bool {
+    let units = unsafe { std::slice::from_raw_parts(s, length as usize) };
+    array_index(units).map(|i| unsafe { *indexp = i }).is_some()
+}

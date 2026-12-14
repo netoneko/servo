@@ -117,3 +117,6 @@ CurrentThreadCanAccessZone true
 IsObjectInContextCompartment true
 AssertSameCompartment
 AssertSameCompartment1
+SetScriptPrivateReferenceHooks
+JS_IterateCompartments
+RuntimeHeapState

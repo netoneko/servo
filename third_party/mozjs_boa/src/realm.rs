@@ -90,12 +90,25 @@ impl HostObjectHandler for Resolving {
         if let Some(d) = own(o, context)? {
             return Ok(Some(d));
         }
+        // Boa defines the standard globals while `create_realm` runs, before the object is the realm's
+        // global: Servo's hook asserts JS_IsGlobalObject, so it is not called until the realm exists.
+        if creating() {
+            return Ok(None);
+        }
         let Some(resolve) = self.ops().resolve else { return Ok(None) };
         let p = obj_ptr(o);
+        // The hook defines the property, and Boa's [[DefineOwnProperty]] looks the key up again: without
+        // this guard that lookup re-enters the hook for the same key, unboundedly (a stack overflow).
+        let entry = (p as usize, key.clone());
+        if RESOLVING.with_borrow(|r| r.contains(&entry)) {
+            return Ok(None);
+        }
+        RESOLVING.with_borrow_mut(|r| r.push(entry.clone()));
         let id = crate::prop::id(key);
         let mut resolved = false;
         let cx = (crate::rt::cx() as *mut crate::rt::Cx).cast();
         let ok = unsafe { resolve(cx, handle(&p), handle(&id), &mut resolved) };
+        RESOLVING.with_borrow_mut(|r| r.retain(|e| *e != entry));
         if !ok {
             return Err(crate::exc::take());
         }
@@ -103,7 +116,7 @@ impl HostObjectHandler for Resolving {
     }
 
     fn own_property_keys(&self, o: &JsObject, context: &mut boa_engine::Context) -> JsResult<Vec<PropertyKey>> {
-        if let Some(e) = self.ops().newEnumerate {
+        if let Some(e) = self.ops().newEnumerate.filter(|_| !creating()) {
             let p = obj_ptr(o);
             let mut ids: Vec<root::jsid> = Vec::new();
             let mh = root::JS::MutableHandleIdVector { ptr: (&raw mut ids).cast() };
@@ -117,6 +130,16 @@ impl HostObjectHandler for Resolving {
         }
         ordinary::own_property_keys(o, context)
     }
+}
+
+thread_local! {
+    /// (object, key) pairs whose resolve hook is running.
+    static RESOLVING: std::cell::RefCell<Vec<(usize, PropertyKey)>> = const { std::cell::RefCell::new(Vec::new()) };
+}
+
+/// Inside `JS_NewGlobalObject`'s `create_realm`.
+fn creating() -> bool {
+    !NEXT_GLOBAL.with(std::cell::Cell::get).is_null()
 }
 
 fn handle<T>(p: &T) -> root::JS::Handle<T> {

@@ -247,10 +247,8 @@ pub unsafe extern "C" fn JS_ForwardGetPropertyTo(
     receiver: root::JS::Handle<root::JS::Value>,
     vp: root::JS::MutableHandleValue,
 ) -> bool {
-    // Boa's [[Get]] with a receiver is crate-private; a getter found on `o` sees
-    // `o` as `this` rather than `receiver`.
-    let _ = receiver;
-    let r = unsafe { target(o).get(key(&*id.ptr), &mut cx().boa) };
+    // A getter found on `o` (a DOM proxy's prototype) runs with `receiver` (the proxy) as `this`.
+    let r = unsafe { target(o).get_with_receiver(&key(&*id.ptr), from_raw(&*receiver.ptr), &mut cx().boa) };
     ok(r).map(|v| unsafe { *vp.ptr = to_raw(&v) }).is_some()
 }
 

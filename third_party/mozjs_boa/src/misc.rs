@@ -570,3 +570,24 @@ pub unsafe extern "C" fn CaptureCurrentStack(
     unsafe { *stack.ptr = std::ptr::null_mut() };
     true
 }
+
+/// Copy every own property of `src` onto `dst`, descriptors and all (Servo's unforgeable members).
+#[unsafe(export_name = "_Z49JS_InitializePropertiesFromCompatibleNativeObjectP9JSContextN2JS6HandleIP8JSObjectEES5_")]
+pub unsafe extern "C" fn JS_InitializePropertiesFromCompatibleNativeObject(
+    _cx: *mut root::JSContext,
+    dst: root::JS::HandleObject,
+    src: root::JS::HandleObject,
+) -> bool {
+    let (dst, src) = unsafe { (obj(*dst.ptr), obj(*src.ptr)) };
+    let context = &mut cx().boa;
+    let Some(keys) = ok(src.own_property_keys(context)) else { return false };
+    for k in keys {
+        let Some(desc) = ok(src.get_own_property_descriptor(&k, context)) else { return false };
+        if let Some(desc) = desc
+            && ok(dst.define_property_or_throw(k, desc, context)).is_none()
+        {
+            return false;
+        }
+    }
+    true
+}
