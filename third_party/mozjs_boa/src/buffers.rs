@@ -613,6 +613,10 @@ pub unsafe extern "C" fn GetArrayBufferData(p: *mut root::JSObject, shared: *mut
 #[unsafe(export_name = "_ZN2JS17DetachArrayBufferEP9JSContextNS_6HandleIP8JSObjectEE")]
 pub unsafe extern "C" fn DetachArrayBuffer(_cx: *mut root::JSContext, b: root::JS::Handle<*mut root::JSObject>) -> bool {
     let Some(b) = buffer(unsafe { *b.ptr }) else { return false };
+    // Detaching a detached buffer succeeds (Servo detaches after StealArrayBufferContents already did).
+    if b.data().is_none() {
+        return true;
+    }
     ok(b.detach(&JsValue::undefined())).is_some()
 }
 

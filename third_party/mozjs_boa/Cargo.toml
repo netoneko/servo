@@ -14,5 +14,6 @@ publish = false
 [dependencies]
 boa_engine = { git = "https://github.com/netoneko/boa", branch = "webassembly" }
 boa_gc = { git = "https://github.com/netoneko/boa", branch = "webassembly" }
+boa_webassembly = { git = "https://github.com/netoneko/boa", branch = "webassembly" }
 mozjs_sys = "=153.8.0-0"
 libc = "0.2"

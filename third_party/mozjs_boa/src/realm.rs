@@ -166,12 +166,22 @@ pub unsafe extern "C" fn JS_NewGlobalObject(
     let cx = unsafe { from_raw(cx) };
     NEXT_GLOBAL.with(|c| c.set(clasp));
     let realm = cx.boa.create_realm();
-    NEXT_GLOBAL.with(|c| c.set(std::ptr::null()));
     let Ok(realm) = realm else {
+        NEXT_GLOBAL.with(|c| c.set(std::ptr::null()));
         return std::ptr::null_mut();
     };
     let old = cx.boa.enter_realm(realm.clone());
     let global = cx.boa.global_object();
+    // Still `creating()`: the WebAssembly binding below is defined like the standard ones, without the resolve hook.
+    // The WebAssembly namespace (wasmtime-backed, memory64 on), one engine for every global in the process.
+    static WASM: std::sync::OnceLock<Option<boa_webassembly::Engine>> = std::sync::OnceLock::new();
+    let engine = WASM.get_or_init(|| boa_webassembly::Engine::new(&boa_webassembly::default_config()).ok());
+    if let Some(engine) = engine
+        && let Err(e) = boa_webassembly::register_with_engine(engine.clone(), &mut cx.boa)
+    {
+        eprintln!("mozjs_boa: WebAssembly not registered: {e}");
+    }
+    NEXT_GLOBAL.with(|c| c.set(std::ptr::null()));
     cx.boa.enter_realm(old);
     let rc = Box::into_raw(Box::new(RealmCell {
         realm,
