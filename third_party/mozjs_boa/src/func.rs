@@ -42,6 +42,9 @@ type Op = unsafe extern "C" fn(*mut root::JSContext, u32, *mut root::JS::Value) 
 struct Captures {
     #[unsafe_ignore_trace]
     op: Op,
+    /// The class's `construct` hook, when it differs from its `call` hook.
+    #[unsafe_ignore_trace]
+    construct_op: Option<Op>,
     #[unsafe_ignore_trace]
     constructor: bool,
     /// The function's own `JSObject*`, set once it exists: the callee in `vp[0]`.
@@ -71,7 +74,11 @@ fn call(this: &JsValue, args: &[JsValue], c: &Captures, _context: &mut Context) 
     let cx_ptr = (cx() as *mut crate::rt::Cx).cast();
     // `_context` is this thread's `cx().boa`: the native reaches it again
     // through the API, so it is not used across the call.
-    if unsafe { (c.op)(cx_ptr, args.len() as u32, vp.as_mut_ptr()) } {
+    let op = match (new_target.is_some(), c.construct_op) {
+        (true, Some(construct)) => construct,
+        _ => c.op,
+    };
+    if unsafe { op(cx_ptr, args.len() as u32, vp.as_mut_ptr()) } {
         Ok(from_raw(&vp[0]))
     } else {
         Err(take())
@@ -86,12 +93,33 @@ pub fn native(
     info: *const root::JSJitInfo,
     constructor: bool,
 ) -> JsObject {
+    native_with(name, nargs, op, None, info, constructor, std::ptr::null())
+}
+
+/// An object of `clasp` whose class hooks make it callable: Servo's interface
+/// objects are such, with `call` and `construct` hooks rather than a JSNative.
+pub fn class_function(clasp: *const root::JSClass, ops: &root::JSClassOps) -> JsObject {
+    let name = unsafe { std::ffi::CStr::from_ptr((*clasp).name) }.to_string_lossy();
+    let call = ops.call.or(ops.construct);
+    native_with(JsString::from(&*name), 0, call, ops.construct, std::ptr::null(), ops.construct.is_some(), clasp)
+}
+
+fn native_with(
+    name: JsString,
+    nargs: u32,
+    op: root::JSNative,
+    construct_op: root::JSNative,
+    info: *const root::JSJitInfo,
+    constructor: bool,
+    clasp: *const root::JSClass,
+) -> JsObject {
     let op = op.expect("mozjs_sys (Boa): a native without a function");
     let callee = Rc::new(Cell::new(std::ptr::null_mut()));
     let f = NativeFunction::from_copy_closure_with_captures(
         call,
         Captures {
             op,
+            construct_op,
             constructor,
             callee: callee.clone(),
         },
@@ -103,7 +131,7 @@ pub fn native(
         .constructor(constructor)
         .build()
         .into();
-    let p = obj_ptr(&f);
+    let p = crate::val::obj_ptr_with(&f, clasp, crate::realm::current_raw());
     callee.set(p);
     JIT_INFO.with_borrow_mut(|m| m.insert(p as usize, info));
     OPS.with_borrow_mut(|m| m.insert(p as usize, op as usize));

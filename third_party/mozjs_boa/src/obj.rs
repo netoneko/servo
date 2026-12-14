@@ -42,6 +42,12 @@ pub fn new_object(clasp: *const root::JSClass, proto: Option<JsObject>) -> *mut 
     if clasp.is_null() {
         return obj_ptr(&JsObject::from_proto_and_data(Some(proto), ()).upcast());
     }
+    let ops = unsafe { (*clasp).cOps };
+    if !ops.is_null() && unsafe { (*ops).call.is_some() || (*ops).construct.is_some() } {
+        let f = crate::func::class_function(clasp, unsafe { &*ops });
+        f.set_prototype(Some(proto));
+        return obj_ptr(&f);
+    }
     let o = JsObject::from_proto_and_data(Some(proto), Native::new(clasp)).upcast();
     obj_ptr_with(&o, clasp, current_raw())
 }
