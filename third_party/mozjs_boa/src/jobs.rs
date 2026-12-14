@@ -36,7 +36,7 @@ use crate::val::{class, from_raw, obj, obj_ptr, obj_ptr_with, realm_of, to_raw};
 
 pub static JOB_CLASS: root::JSClass = class(c"MicroTask");
 
-type JobFn = Box<dyn FnOnce(&mut Context) -> JsResult<JsValue>>;
+pub type JobFn = Box<dyn FnOnce(&mut Context) -> JsResult<JsValue>>;
 
 thread_local! {
     static QUEUE: RefCell<VecDeque<root::JS::Value>> = RefCell::default();
@@ -56,18 +56,26 @@ impl JobExecutor for Executor {
         let f: JobFn = match job {
             Job::PromiseJob(j) => Box::new(move |c| j.call(c)),
             Job::GenericJob(j) => Box::new(move |c| j.call(c)),
-            // Timeouts, async and finalization jobs have no source in a page.
+            Job::AsyncJob(j) => return crate::modules::spawn(j),
+            // Timeouts and finalization jobs have no source in a page.
             _ => return,
         };
+        enqueue_fn(f);
+    }
+
+    fn run_jobs(self: Rc<Self>, _context: &mut Context) -> JsResult<()> {
+        Ok(())
+    }
+}
+
+/// Queues `f` as a microtask in the current realm.
+pub fn enqueue_fn(f: JobFn) {
+    {
         let token = JsObject::with_null_proto();
         let p = obj_ptr_with(&token, &JOB_CLASS, current_raw());
         JOBS.with_borrow_mut(|j| j.insert(p as usize, f));
         let v = mozjs_sys::jsval::ObjectValue(p);
         QUEUE.with_borrow_mut(|q| q.push_back(v));
-    }
-
-    fn run_jobs(self: Rc<Self>, _context: &mut Context) -> JsResult<()> {
-        Ok(())
     }
 }
 

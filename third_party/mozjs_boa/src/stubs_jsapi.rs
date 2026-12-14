@@ -1891,1933 +1891,1853 @@ pub unsafe extern "C" fn s512(_: *mut root::JSContext, _: *mut root::JS::Zone, _
 pub unsafe extern "C" fn s513(_: *mut root::JSContext, _: root::mozilla::MallocSizeOf, _: *mut root::JS::ObjectPrivateVisitor, _: *mut root::JS::ServoSizes) -> bool {
     crate::missing("AddServoSizeOf")
 }
-#[unsafe(export_name = "_ZN2JS17GetModuleLoadHookEP9JSRuntime")]
-pub unsafe extern "C" fn s514(_: *mut root::JSRuntime) -> root::JS::ModuleLoadHook {
-    crate::missing("GetModuleLoadHook")
-}
-#[unsafe(export_name = "_ZN2JS17SetModuleLoadHookEP9JSRuntimePFbP9JSContextNS_6HandleIP8JSScriptEENS4_IP8JSObjectEENS4_INS_5ValueEEESC_jNS_21ColumnNumberOneOriginEE")]
-pub unsafe extern "C" fn s515(_: *mut root::JSRuntime, _: root::JS::ModuleLoadHook)  {
-    crate::missing("SetModuleLoadHook")
-}
 #[unsafe(export_name = "_ZN2JS20LoadRequestedModulesEP9JSContextNS_6HandleIP8JSObjectEENS2_INS_5ValueEEEPFbS1_S7_EPFbS1_S7_S7_E")]
-pub unsafe extern "C" fn s516(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::JS::Value>, _: root::JS::LoadModuleResolvedCallback, _: root::JS::LoadModuleRejectedCallback) -> bool {
+pub unsafe extern "C" fn s514(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::JS::Value>, _: root::JS::LoadModuleResolvedCallback, _: root::JS::LoadModuleRejectedCallback) -> bool {
     crate::missing("LoadRequestedModules")
 }
-#[unsafe(export_name = "_ZN2JS20LoadRequestedModulesEP9JSContextNS_6HandleIP8JSObjectEENS2_INS_5ValueEEENS_13MutableHandleIS4_EE")]
-pub unsafe extern "C" fn s517(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::JS::Value>, _: root::JS::MutableHandle<*mut root::JSObject>) -> bool {
-    crate::missing("LoadRequestedModules1")
-}
 #[unsafe(export_name = "_ZN2JS21GetModuleMetadataHookEP9JSRuntime")]
-pub unsafe extern "C" fn s518(_: *mut root::JSRuntime) -> root::JS::ModuleMetadataHook {
+pub unsafe extern "C" fn s515(_: *mut root::JSRuntime) -> root::JS::ModuleMetadataHook {
     crate::missing("GetModuleMetadataHook")
 }
-#[unsafe(export_name = "_ZN2JS21SetModuleMetadataHookEP9JSRuntimePFbP9JSContextNS_6HandleIP8JSObjectEES7_E")]
-pub unsafe extern "C" fn s519(_: *mut root::JSRuntime, _: root::JS::ModuleMetadataHook)  {
-    crate::missing("SetModuleMetadataHook")
-}
-#[unsafe(export_name = "_ZN2JS27FinishLoadingImportedModuleEP9JSContextNS_6HandleIP8JSScriptEENS2_IP8JSObjectEENS2_INS_5ValueEEES8_b")]
-pub unsafe extern "C" fn s520(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSScript>, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::JS::Value>, _: root::JS::Handle<*mut root::JSObject>, _: bool) -> bool {
-    crate::missing("FinishLoadingImportedModule")
-}
-#[unsafe(export_name = "_ZN2JS33FinishLoadingImportedModuleFailedEP9JSContextNS_6HandleINS_5ValueEEES4_")]
-pub unsafe extern "C" fn s521(_: *mut root::JSContext, _: root::JS::Handle<root::JS::Value>, _: root::JS::Handle<root::JS::Value>) -> bool {
-    crate::missing("FinishLoadingImportedModuleFailed")
-}
-#[unsafe(export_name = "_ZN2JS53FinishLoadingImportedModuleFailedWithPendingExceptionEP9JSContextNS_6HandleINS_5ValueEEE")]
-pub unsafe extern "C" fn s522(_: *mut root::JSContext, _: root::JS::Handle<root::JS::Value>) -> bool {
-    crate::missing("FinishLoadingImportedModuleFailedWithPendingException")
-}
-#[unsafe(export_name = "_ZN2JS34FinishLoadingDynamicImportedModuleEP9JSContextNS_6HandleIP8JSScriptEENS2_IP8JSObjectEENS2_INS_5ValueEEES8_")]
-pub unsafe extern "C" fn s523(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSScript>, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::JS::Value>, _: root::JS::Handle<*mut root::JSObject>) -> bool {
-    crate::missing("FinishLoadingDynamicImportedModule")
-}
 #[unsafe(export_name = "_ZN2JS13CompileModuleEP9JSContextRKNS_22ReadOnlyCompileOptionsERNS_10SourceTextIDsEE")]
-pub unsafe extern "C" fn s524(_: *mut root::JSContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<u16>) -> *mut root::JSObject {
+pub unsafe extern "C" fn s516(_: *mut root::JSContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<u16>) -> *mut root::JSObject {
     crate::missing("CompileModule")
 }
-#[unsafe(export_name = "_ZN2JS13CompileModuleEP9JSContextRKNS_22ReadOnlyCompileOptionsERNS_10SourceTextIN7mozilla8Utf8UnitEEE")]
-pub unsafe extern "C" fn s525(_: *mut root::JSContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<root::mozilla::Utf8Unit>) -> *mut root::JSObject {
-    crate::missing("CompileModule1")
-}
 #[unsafe(export_name = "_ZN2JS17CompileJsonModuleEP9JSContextRKNS_22ReadOnlyCompileOptionsERNS_10SourceTextIDsEE")]
-pub unsafe extern "C" fn s526(_: *mut root::JSContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<u16>) -> *mut root::JSObject {
+pub unsafe extern "C" fn s517(_: *mut root::JSContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<u16>) -> *mut root::JSObject {
     crate::missing("CompileJsonModule")
 }
-#[unsafe(export_name = "_ZN2JS17CompileJsonModuleEP9JSContextRKNS_22ReadOnlyCompileOptionsERNS_10SourceTextIN7mozilla8Utf8UnitEEE")]
-pub unsafe extern "C" fn s527(_: *mut root::JSContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<root::mozilla::Utf8Unit>) -> *mut root::JSObject {
-    crate::missing("CompileJsonModule1")
-}
 #[unsafe(export_name = "_ZN2JS34CreateDefaultExportSyntheticModuleEP9JSContextNS_6HandleINS_5ValueEEE")]
-pub unsafe extern "C" fn s528(_: *mut root::JSContext, _: root::JS::Handle<root::JS::Value>) -> *mut root::JSObject {
+pub unsafe extern "C" fn s518(_: *mut root::JSContext, _: root::JS::Handle<root::JS::Value>) -> *mut root::JSObject {
     crate::missing("CreateDefaultExportSyntheticModule")
 }
 #[unsafe(export_name = "_ZN2JS17CompileWasmModuleEP9JSContextRKNS_22ReadOnlyCompileOptionsERN7mozilla6VectorIhLm0EN2js17MallocAllocPolicyEEE")]
-pub unsafe extern "C" fn s529(_: *mut root::JSContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut u8) -> *mut root::JSObject {
+pub unsafe extern "C" fn s519(_: *mut root::JSContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut u8) -> *mut root::JSObject {
     crate::missing("CompileWasmModule")
 }
 #[unsafe(export_name = "_ZN2JS25CompileWasmModuleAsSourceEP9JSContextRKNS_22ReadOnlyCompileOptionsERN7mozilla6VectorIhLm0EN2js17MallocAllocPolicyEEE")]
-pub unsafe extern "C" fn s530(_: *mut root::JSContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut u8) -> *mut root::JSObject {
+pub unsafe extern "C" fn s520(_: *mut root::JSContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut u8) -> *mut root::JSObject {
     crate::missing("CompileWasmModuleAsSource")
 }
-#[unsafe(export_name = "_ZN2JS16SetModulePrivateEP8JSObjectRKNS_5ValueE")]
-pub unsafe extern "C" fn s531(_: *mut root::JSObject, _: *const root::JS::Value)  {
-    crate::missing("SetModulePrivate")
-}
 #[unsafe(export_name = "_ZN2JS18ClearModulePrivateEP8JSObject")]
-pub unsafe extern "C" fn s532(_: *mut root::JSObject)  {
+pub unsafe extern "C" fn s521(_: *mut root::JSObject)  {
     crate::missing("ClearModulePrivate")
 }
 #[unsafe(export_name = "_ZN2JS14IsCyclicModuleEP8JSObject")]
-pub unsafe extern "C" fn s533(_: *mut root::JSObject) -> bool {
+pub unsafe extern "C" fn s522(_: *mut root::JSObject) -> bool {
     crate::missing("IsCyclicModule")
 }
 #[unsafe(export_name = "_ZN2JS20ResetPreloadedModuleEP8JSObject")]
-pub unsafe extern "C" fn s534(_: *mut root::JSObject)  {
+pub unsafe extern "C" fn s523(_: *mut root::JSObject)  {
     crate::missing("ResetPreloadedModule")
 }
-#[unsafe(export_name = "_ZN2JS10ModuleLinkEP9JSContextNS_6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s535(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> bool {
-    crate::missing("ModuleLink")
-}
-#[unsafe(export_name = "_ZN2JS14ModuleEvaluateEP9JSContextNS_6HandleIP8JSObjectEENS_13MutableHandleINS_5ValueEEE")]
-pub unsafe extern "C" fn s536(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::MutableHandleValue) -> bool {
-    crate::missing("ModuleEvaluate")
-}
-#[unsafe(export_name = "_ZN2JS30ThrowOnModuleEvaluationFailureEP9JSContextNS_6HandleIP8JSObjectEENS_20ModuleErrorBehaviourE")]
-pub unsafe extern "C" fn s537(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::ModuleErrorBehaviour) -> bool {
-    crate::missing("ThrowOnModuleEvaluationFailure")
-}
 #[unsafe(export_name = "_ZN2JS22GetRequestedModuleTypeEP9JSContextNS_6HandleIP8JSObjectEEj")]
-pub unsafe extern "C" fn s538(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32) -> root::JS::ModuleType {
+pub unsafe extern "C" fn s524(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32) -> root::JS::ModuleType {
     crate::missing("GetRequestedModuleType")
 }
-#[unsafe(export_name = "_ZN2JS15GetModuleScriptENS_6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s539(_: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSScript {
-    crate::missing("GetModuleScript")
-}
-#[unsafe(export_name = "_ZN2JS25GetModuleRequestSpecifierEP9JSContextNS_6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s540(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSString {
-    crate::missing("GetModuleRequestSpecifier")
-}
-#[unsafe(export_name = "_ZN2JS20GetModuleRequestTypeEP9JSContextNS_6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s541(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> root::JS::ModuleType {
-    crate::missing("GetModuleRequestType")
-}
 #[unsafe(export_name = "_ZN2JS26ModuleRequestIsSourcePhaseEP9JSContextNS_6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s542(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> bool {
+pub unsafe extern "C" fn s525(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> bool {
     crate::missing("ModuleRequestIsSourcePhase")
 }
-#[unsafe(export_name = "_ZN2JS15GetModuleObjectENS_6HandleIP8JSScriptEE")]
-pub unsafe extern "C" fn s543(_: root::JS::Handle<*mut root::JSScript>) -> *mut root::JSObject {
-    crate::missing("GetModuleObject")
-}
-#[unsafe(export_name = "_ZN2JS18GetModuleNamespaceEP9JSContextNS_6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s544(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
-    crate::missing("GetModuleNamespace")
-}
 #[unsafe(export_name = "_ZN2JS21GetModuleForNamespaceEP9JSContextNS_6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s545(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
+pub unsafe extern "C" fn s526(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
     crate::missing("GetModuleForNamespace")
 }
 #[unsafe(export_name = "_ZN2JS20GetModuleEnvironmentEP9JSContextNS_6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s546(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
+pub unsafe extern "C" fn s527(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
     crate::missing("GetModuleEnvironment")
 }
 #[unsafe(export_name = "_ZN2JS22ClearModuleEnvironmentEP8JSObject")]
-pub unsafe extern "C" fn s547(_: *mut root::JSObject)  {
+pub unsafe extern "C" fn s528(_: *mut root::JSObject)  {
     crate::missing("ClearModuleEnvironment")
 }
 #[unsafe(export_name = "_ZN2JS14ModuleIsLinkedEP8JSObject")]
-pub unsafe extern "C" fn s548(_: *mut root::JSObject) -> bool {
+pub unsafe extern "C" fn s529(_: *mut root::JSObject) -> bool {
     crate::missing("ModuleIsLinked")
 }
 #[unsafe(export_name = "_ZN2JS14SetArrayLengthEP9JSContextNS_6HandleIP8JSObjectEEj")]
-pub unsafe extern "C" fn s549(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32) -> bool {
+pub unsafe extern "C" fn s530(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32) -> bool {
     crate::missing("SetArrayLength")
 }
 #[unsafe(export_name = "_ZN2JS7IsArrayEP9JSContextNS_6HandleIP8JSObjectEEPNS_13IsArrayAnswerE")]
-pub unsafe extern "C" fn s550(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *mut root::JS::IsArrayAnswer) -> bool {
+pub unsafe extern "C" fn s531(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *mut root::JS::IsArrayAnswer) -> bool {
     crate::missing("IsArray1")
 }
 #[unsafe(export_name = "_ZN2JS15GetBuiltinClassEP9JSContextNS_6HandleIP8JSObjectEEPN2js7ESClassE")]
-pub unsafe extern "C" fn s551(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *mut root::js::ESClass) -> bool {
+pub unsafe extern "C" fn s532(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *mut root::js::ESClass) -> bool {
     crate::missing("GetBuiltinClass")
 }
 #[unsafe(export_name = "_ZN2JS13IsPlainObjectEP8JSObject")]
-pub unsafe extern "C" fn s552(_: *mut root::JSObject) -> bool {
+pub unsafe extern "C" fn s533(_: *mut root::JSObject) -> bool {
     crate::missing("IsPlainObject")
 }
 #[unsafe(export_name = "_ZN2JS28NativeObjectHasOwnPropertiesEPK8JSObject")]
-pub unsafe extern "C" fn s553(_: *const root::JSObject) -> bool {
+pub unsafe extern "C" fn s534(_: *const root::JSObject) -> bool {
     crate::missing("NativeObjectHasOwnProperties")
 }
 #[unsafe(export_name = "_ZN2JS24GetPromiseAllocationSiteENS_6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s554(_: root::JS::HandleObject) -> *mut root::JSObject {
+pub unsafe extern "C" fn s535(_: root::JS::HandleObject) -> *mut root::JSObject {
     crate::missing("GetPromiseAllocationSite")
 }
 #[unsafe(export_name = "_ZN2JS55MaybeGetPromiseAllocationSiteFromPossiblyWrappedPromiseENS_6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s555(_: root::JS::HandleObject) -> *mut root::JSObject {
+pub unsafe extern "C" fn s536(_: root::JS::HandleObject) -> *mut root::JSObject {
     crate::missing("MaybeGetPromiseAllocationSiteFromPossiblyWrappedPromise")
 }
 #[unsafe(export_name = "_ZN2JS24GetPromiseResolutionSiteENS_6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s556(_: root::JS::HandleObject) -> *mut root::JSObject {
+pub unsafe extern "C" fn s537(_: root::JS::HandleObject) -> *mut root::JSObject {
     crate::missing("GetPromiseResolutionSite")
 }
 #[unsafe(export_name = "_ZN2JS37SetPromiseUserInputEventHandlingStateENS_6HandleIP8JSObjectEENS_34PromiseUserInputEventHandlingStateE")]
-pub unsafe extern "C" fn s557(_: root::JS::HandleObject, _: root::JS::PromiseUserInputEventHandlingState) -> bool {
+pub unsafe extern "C" fn s538(_: root::JS::HandleObject, _: root::JS::PromiseUserInputEventHandlingState) -> bool {
     crate::missing("SetPromiseUserInputEventHandlingState")
 }
 #[unsafe(export_name = "_ZN2JS20GetWaitForAllPromiseEP9JSContextNS_6HandleINS_13StackGCVectorIP8JSObjectN2js15TempAllocPolicyEEEEE")]
-pub unsafe extern "C" fn s558(_: *mut root::JSContext, _: root::JS::HandleObjectVector) -> *mut root::JSObject {
+pub unsafe extern "C" fn s539(_: *mut root::JSContext, _: root::JS::HandleObjectVector) -> *mut root::JSObject {
     crate::missing("GetWaitForAllPromise")
 }
 #[unsafe(export_name = "_ZN2JS22InitAsyncTaskCallbacksEP9JSContextPFbPvOSt10unique_ptrINS_12DispatchableENS_12DeletePolicyIS4_EEEEPFbS2_S8_jEPFvS2_PS4_ESF_S2_")]
-pub unsafe extern "C" fn s559(_: *mut root::JSContext, _: root::JS::DispatchToEventLoopCallback, _: root::JS::DelayedDispatchToEventLoopCallback, _: root::JS::AsyncTaskStartedCallback, _: root::JS::AsyncTaskFinishedCallback, _: *mut ::std::os::raw::c_void)  {
+pub unsafe extern "C" fn s540(_: *mut root::JSContext, _: root::JS::DispatchToEventLoopCallback, _: root::JS::DelayedDispatchToEventLoopCallback, _: root::JS::AsyncTaskStartedCallback, _: root::JS::AsyncTaskFinishedCallback, _: *mut ::std::os::raw::c_void)  {
     crate::missing("InitAsyncTaskCallbacks")
 }
 #[unsafe(export_name = "_ZN2JS16CancelAsyncTasksEP9JSContext")]
-pub unsafe extern "C" fn s560(_: *mut root::JSContext)  {
+pub unsafe extern "C" fn s541(_: *mut root::JSContext)  {
     crate::missing("CancelAsyncTasks")
 }
 #[unsafe(export_name = "_ZN2JS18ShutdownAsyncTasksEP9JSContext")]
-pub unsafe extern "C" fn s561(_: *mut root::JSContext)  {
+pub unsafe extern "C" fn s542(_: *mut root::JSContext)  {
     crate::missing("ShutdownAsyncTasks")
 }
 #[unsafe(export_name = "_ZN2JS15NewRegExpObjectEP9JSContextPKcmNS_11RegExpFlagsE")]
-pub unsafe extern "C" fn s562(_: *mut root::JSContext, _: *const ::std::os::raw::c_char, _: usize, _: root::JS::RegExpFlags) -> *mut root::JSObject {
+pub unsafe extern "C" fn s543(_: *mut root::JSContext, _: *const ::std::os::raw::c_char, _: usize, _: root::JS::RegExpFlags) -> *mut root::JSObject {
     crate::missing("NewRegExpObject")
 }
 #[unsafe(export_name = "_ZN2JS17NewUCRegExpObjectEP9JSContextPKDsmNS_11RegExpFlagsE")]
-pub unsafe extern "C" fn s563(_: *mut root::JSContext, _: *const u16, _: usize, _: root::JS::RegExpFlags) -> *mut root::JSObject {
+pub unsafe extern "C" fn s544(_: *mut root::JSContext, _: *const u16, _: usize, _: root::JS::RegExpFlags) -> *mut root::JSObject {
     crate::missing("NewUCRegExpObject")
 }
 #[unsafe(export_name = "_ZN2JS14SetRegExpInputEP9JSContextNS_6HandleIP8JSObjectEENS2_IP8JSStringEE")]
-pub unsafe extern "C" fn s564(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<*mut root::JSString>) -> bool {
+pub unsafe extern "C" fn s545(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<*mut root::JSString>) -> bool {
     crate::missing("SetRegExpInput")
 }
 #[unsafe(export_name = "_ZN2JS18ClearRegExpStaticsEP9JSContextNS_6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s565(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> bool {
+pub unsafe extern "C" fn s546(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> bool {
     crate::missing("ClearRegExpStatics")
 }
 #[unsafe(export_name = "_ZN2JS13ExecuteRegExpEP9JSContextNS_6HandleIP8JSObjectEES5_PKDsmPmbNS_13MutableHandleINS_5ValueEEE")]
-pub unsafe extern "C" fn s566(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: *mut usize, _: bool, _: root::JS::MutableHandle<root::JS::Value>) -> bool {
+pub unsafe extern "C" fn s547(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: *mut usize, _: bool, _: root::JS::MutableHandle<root::JS::Value>) -> bool {
     crate::missing("ExecuteRegExp")
 }
 #[unsafe(export_name = "_ZN2JS22ExecuteRegExpNoStaticsEP9JSContextNS_6HandleIP8JSObjectEEPKDsmPmbNS_13MutableHandleINS_5ValueEEE")]
-pub unsafe extern "C" fn s567(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: *mut usize, _: bool, _: root::JS::MutableHandle<root::JS::Value>) -> bool {
+pub unsafe extern "C" fn s548(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: *mut usize, _: bool, _: root::JS::MutableHandle<root::JS::Value>) -> bool {
     crate::missing("ExecuteRegExpNoStatics")
 }
 #[unsafe(export_name = "_ZN2JS14ObjectIsRegExpEP9JSContextNS_6HandleIP8JSObjectEEPb")]
-pub unsafe extern "C" fn s568(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *mut bool) -> bool {
+pub unsafe extern "C" fn s549(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *mut bool) -> bool {
     crate::missing("ObjectIsRegExp")
 }
 #[unsafe(export_name = "_ZN2JS15GetRegExpSourceEP9JSContextNS_6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s569(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSString {
+pub unsafe extern "C" fn s550(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSString {
     crate::missing("GetRegExpSource")
 }
 #[unsafe(export_name = "_ZN2JS17CheckRegExpSyntaxEP9JSContextPKDsmNS_11RegExpFlagsENS_13MutableHandleINS_5ValueEEE")]
-pub unsafe extern "C" fn s570(_: *mut root::JSContext, _: *const u16, _: usize, _: root::JS::RegExpFlags, _: root::JS::MutableHandle<root::JS::Value>) -> bool {
+pub unsafe extern "C" fn s551(_: *mut root::JSContext, _: *const u16, _: usize, _: root::JS::RegExpFlags, _: root::JS::MutableHandle<root::JS::Value>) -> bool {
     crate::missing("CheckRegExpSyntax")
 }
 #[unsafe(export_name = "_ZN2JS19GetSavedFrameSourceEP9JSContextP12JSPrincipalsNS_6HandleIP8JSObjectEENS_13MutableHandleIP8JSStringEENS_20SavedFrameSelfHostedE")]
-pub unsafe extern "C" fn s571(_: *mut root::JSContext, _: *mut root::JSPrincipals, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::MutableHandle<*mut root::JSString>, _: root::JS::SavedFrameSelfHosted) -> root::JS::SavedFrameResult {
+pub unsafe extern "C" fn s552(_: *mut root::JSContext, _: *mut root::JSPrincipals, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::MutableHandle<*mut root::JSString>, _: root::JS::SavedFrameSelfHosted) -> root::JS::SavedFrameResult {
     crate::missing("GetSavedFrameSource")
 }
 #[unsafe(export_name = "_ZN2JS21GetSavedFrameSourceIdEP9JSContextP12JSPrincipalsNS_6HandleIP8JSObjectEEPjNS_20SavedFrameSelfHostedE")]
-pub unsafe extern "C" fn s572(_: *mut root::JSContext, _: *mut root::JSPrincipals, _: root::JS::Handle<*mut root::JSObject>, _: *mut u32, _: root::JS::SavedFrameSelfHosted) -> root::JS::SavedFrameResult {
+pub unsafe extern "C" fn s553(_: *mut root::JSContext, _: *mut root::JSPrincipals, _: root::JS::Handle<*mut root::JSObject>, _: *mut u32, _: root::JS::SavedFrameSelfHosted) -> root::JS::SavedFrameResult {
     crate::missing("GetSavedFrameSourceId")
 }
 #[unsafe(export_name = "_ZN2JS17GetSavedFrameLineEP9JSContextP12JSPrincipalsNS_6HandleIP8JSObjectEEPjNS_20SavedFrameSelfHostedE")]
-pub unsafe extern "C" fn s573(_: *mut root::JSContext, _: *mut root::JSPrincipals, _: root::JS::Handle<*mut root::JSObject>, _: *mut u32, _: root::JS::SavedFrameSelfHosted) -> root::JS::SavedFrameResult {
+pub unsafe extern "C" fn s554(_: *mut root::JSContext, _: *mut root::JSPrincipals, _: root::JS::Handle<*mut root::JSObject>, _: *mut u32, _: root::JS::SavedFrameSelfHosted) -> root::JS::SavedFrameResult {
     crate::missing("GetSavedFrameLine")
 }
 #[unsafe(export_name = "_ZN2JS19GetSavedFrameColumnEP9JSContextP12JSPrincipalsNS_6HandleIP8JSObjectEEPNS_27TaggedColumnNumberOneOriginENS_20SavedFrameSelfHostedE")]
-pub unsafe extern "C" fn s574(_: *mut root::JSContext, _: *mut root::JSPrincipals, _: root::JS::Handle<*mut root::JSObject>, _: *mut root::JS::TaggedColumnNumberOneOrigin, _: root::JS::SavedFrameSelfHosted) -> root::JS::SavedFrameResult {
+pub unsafe extern "C" fn s555(_: *mut root::JSContext, _: *mut root::JSPrincipals, _: root::JS::Handle<*mut root::JSObject>, _: *mut root::JS::TaggedColumnNumberOneOrigin, _: root::JS::SavedFrameSelfHosted) -> root::JS::SavedFrameResult {
     crate::missing("GetSavedFrameColumn")
 }
 #[unsafe(export_name = "_ZN2JS32GetSavedFrameFunctionDisplayNameEP9JSContextP12JSPrincipalsNS_6HandleIP8JSObjectEENS_13MutableHandleIP8JSStringEENS_20SavedFrameSelfHostedE")]
-pub unsafe extern "C" fn s575(_: *mut root::JSContext, _: *mut root::JSPrincipals, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::MutableHandle<*mut root::JSString>, _: root::JS::SavedFrameSelfHosted) -> root::JS::SavedFrameResult {
+pub unsafe extern "C" fn s556(_: *mut root::JSContext, _: *mut root::JSPrincipals, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::MutableHandle<*mut root::JSString>, _: root::JS::SavedFrameSelfHosted) -> root::JS::SavedFrameResult {
     crate::missing("GetSavedFrameFunctionDisplayName")
 }
 #[unsafe(export_name = "_ZN2JS23GetSavedFrameAsyncCauseEP9JSContextP12JSPrincipalsNS_6HandleIP8JSObjectEENS_13MutableHandleIP8JSStringEENS_20SavedFrameSelfHostedE")]
-pub unsafe extern "C" fn s576(_: *mut root::JSContext, _: *mut root::JSPrincipals, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::MutableHandle<*mut root::JSString>, _: root::JS::SavedFrameSelfHosted) -> root::JS::SavedFrameResult {
+pub unsafe extern "C" fn s557(_: *mut root::JSContext, _: *mut root::JSPrincipals, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::MutableHandle<*mut root::JSString>, _: root::JS::SavedFrameSelfHosted) -> root::JS::SavedFrameResult {
     crate::missing("GetSavedFrameAsyncCause")
 }
 #[unsafe(export_name = "_ZN2JS24GetSavedFrameAsyncParentEP9JSContextP12JSPrincipalsNS_6HandleIP8JSObjectEENS_13MutableHandleIS6_EENS_20SavedFrameSelfHostedE")]
-pub unsafe extern "C" fn s577(_: *mut root::JSContext, _: *mut root::JSPrincipals, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::MutableHandle<*mut root::JSObject>, _: root::JS::SavedFrameSelfHosted) -> root::JS::SavedFrameResult {
+pub unsafe extern "C" fn s558(_: *mut root::JSContext, _: *mut root::JSPrincipals, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::MutableHandle<*mut root::JSObject>, _: root::JS::SavedFrameSelfHosted) -> root::JS::SavedFrameResult {
     crate::missing("GetSavedFrameAsyncParent")
 }
 #[unsafe(export_name = "_ZN2JS19GetSavedFrameParentEP9JSContextP12JSPrincipalsNS_6HandleIP8JSObjectEENS_13MutableHandleIS6_EENS_20SavedFrameSelfHostedE")]
-pub unsafe extern "C" fn s578(_: *mut root::JSContext, _: *mut root::JSPrincipals, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::MutableHandle<*mut root::JSObject>, _: root::JS::SavedFrameSelfHosted) -> root::JS::SavedFrameResult {
+pub unsafe extern "C" fn s559(_: *mut root::JSContext, _: *mut root::JSPrincipals, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::MutableHandle<*mut root::JSObject>, _: root::JS::SavedFrameSelfHosted) -> root::JS::SavedFrameResult {
     crate::missing("GetSavedFrameParent")
 }
 #[unsafe(export_name = "_ZN2JS30ConvertSavedFrameToPlainObjectEP9JSContextNS_6HandleIP8JSObjectEENS_20SavedFrameSelfHostedE")]
-pub unsafe extern "C" fn s579(_: *mut root::JSContext, _: root::JS::HandleObject, _: root::JS::SavedFrameSelfHosted) -> *mut root::JSObject {
+pub unsafe extern "C" fn s560(_: *mut root::JSContext, _: root::JS::HandleObject, _: root::JS::SavedFrameSelfHosted) -> *mut root::JSObject {
     crate::missing("ConvertSavedFrameToPlainObject")
 }
 #[unsafe(export_name = "_ZN2JS20NewSharedArrayBufferEP9JSContextm")]
-pub unsafe extern "C" fn s580(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
+pub unsafe extern "C" fn s561(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
     crate::missing("NewSharedArrayBuffer")
 }
 #[unsafe(export_name = "_ZN2JS25IsSharedArrayBufferObjectEP8JSObject")]
-pub unsafe extern "C" fn s581(_: *mut root::JSObject) -> bool {
+pub unsafe extern "C" fn s562(_: *mut root::JSObject) -> bool {
     crate::missing("IsSharedArrayBufferObject")
 }
 #[unsafe(export_name = "_ZN2JS23UnwrapSharedArrayBufferEP8JSObject")]
-pub unsafe extern "C" fn s582(_: *mut root::JSObject) -> *mut root::JSObject {
+pub unsafe extern "C" fn s563(_: *mut root::JSObject) -> *mut root::JSObject {
     crate::missing("UnwrapSharedArrayBuffer")
 }
 #[unsafe(export_name = "_ZN2JS30GetSharedArrayBufferByteLengthEP8JSObject")]
-pub unsafe extern "C" fn s583(_: *mut root::JSObject) -> usize {
+pub unsafe extern "C" fn s564(_: *mut root::JSObject) -> usize {
     crate::missing("GetSharedArrayBufferByteLength")
 }
 #[unsafe(export_name = "_ZN2JS24GetSharedArrayBufferDataEP8JSObjectPbRKNS_15AutoRequireNoGCE")]
-pub unsafe extern "C" fn s584(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut u8 {
+pub unsafe extern "C" fn s565(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut u8 {
     crate::missing("GetSharedArrayBufferData")
 }
 #[unsafe(export_name = "_ZN2JS33GetSharedArrayBufferLengthAndDataEP8JSObjectPmPbPPh")]
-pub unsafe extern "C" fn s585(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut u8)  {
+pub unsafe extern "C" fn s566(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut u8)  {
     crate::missing("GetSharedArrayBufferLengthAndData")
 }
 #[unsafe(export_name = "_ZN2JS25ContainsSharedArrayBufferEP9JSContext")]
-pub unsafe extern "C" fn s586(_: *mut root::JSContext) -> bool {
+pub unsafe extern "C" fn s567(_: *mut root::JSContext) -> bool {
     crate::missing("ContainsSharedArrayBuffer")
 }
 #[unsafe(export_name = "_ZN2JS23IsArrayBufferViewSharedEP8JSObject")]
-pub unsafe extern "C" fn s587(_: *mut root::JSObject) -> bool {
+pub unsafe extern "C" fn s568(_: *mut root::JSObject) -> bool {
     crate::missing("IsArrayBufferViewShared")
 }
 #[unsafe(export_name = "_ZN2JS9WarnASCIIEP9JSContextPKcz")]
-pub unsafe extern "C" fn s588(_: *mut root::JSContext, _: *const ::std::os::raw::c_char) -> bool {
+pub unsafe extern "C" fn s569(_: *mut root::JSContext, _: *const ::std::os::raw::c_char) -> bool {
     crate::missing("WarnASCII")
 }
 #[unsafe(export_name = "_ZN2JS10WarnLatin1EP9JSContextPKcz")]
-pub unsafe extern "C" fn s589(_: *mut root::JSContext, _: *const ::std::os::raw::c_char) -> bool {
+pub unsafe extern "C" fn s570(_: *mut root::JSContext, _: *const ::std::os::raw::c_char) -> bool {
     crate::missing("WarnLatin1")
 }
 #[unsafe(export_name = "_ZN2JS8WarnUTF8EP9JSContextPKcz")]
-pub unsafe extern "C" fn s590(_: *mut root::JSContext, _: *const ::std::os::raw::c_char) -> bool {
+pub unsafe extern "C" fn s571(_: *mut root::JSContext, _: *const ::std::os::raw::c_char) -> bool {
     crate::missing("WarnUTF8")
 }
 #[unsafe(export_name = "_ZN2JS18GetWarningReporterEP9JSContext")]
-pub unsafe extern "C" fn s591(_: *mut root::JSContext) -> root::JS::WarningReporter {
+pub unsafe extern "C" fn s572(_: *mut root::JSContext) -> root::JS::WarningReporter {
     crate::missing("GetWarningReporter")
 }
 #[unsafe(export_name = "_ZN2JS18IsWasmModuleObjectENS_6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s592(_: root::JS::HandleObject) -> bool {
+pub unsafe extern "C" fn s573(_: root::JS::HandleObject) -> bool {
     crate::missing("IsWasmModuleObject")
 }
 #[unsafe(export_name = "_ZN2JS13GetWasmModuleENS_6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s593(_: root::JS::HandleObject) -> root::RefPtr<root::JS::WasmModule> {
+pub unsafe extern "C" fn s574(_: root::JS::HandleObject) -> root::RefPtr<root::JS::WasmModule> {
     crate::missing("GetWasmModule")
 }
 #[unsafe(export_name = "_ZN2JS17StencilIsBorrowedEPN2js8frontend32InitialStencilAndDelazificationsE")]
-pub unsafe extern "C" fn s594(_: *mut root::JS::Stencil) -> bool {
+pub unsafe extern "C" fn s575(_: *mut root::JS::Stencil) -> bool {
     crate::missing("StencilIsBorrowed")
 }
 #[unsafe(export_name = "_ZN2JS13SizeOfStencilEPN2js8frontend32InitialStencilAndDelazificationsEPFmPKvE")]
-pub unsafe extern "C" fn s595(_: *mut root::JS::Stencil, _: root::mozilla::MallocSizeOf) -> usize {
+pub unsafe extern "C" fn s576(_: *mut root::JS::Stencil, _: root::mozilla::MallocSizeOf) -> usize {
     crate::missing("SizeOfStencil")
 }
 #[unsafe(export_name = "_ZN2JS28CompileGlobalScriptToStencilEP9JSContextRKNS_22ReadOnlyCompileOptionsERNS_10SourceTextIN7mozilla8Utf8UnitEEE")]
-pub unsafe extern "C" fn s596(_: *mut root::JSContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<root::mozilla::Utf8Unit>) -> root::already_AddRefed<root::JS::Stencil> {
+pub unsafe extern "C" fn s577(_: *mut root::JSContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<root::mozilla::Utf8Unit>) -> root::already_AddRefed<root::JS::Stencil> {
     crate::missing("CompileGlobalScriptToStencil")
 }
 #[unsafe(export_name = "_ZN2JS28CompileGlobalScriptToStencilEP9JSContextRKNS_22ReadOnlyCompileOptionsERNS_10SourceTextIDsEE")]
-pub unsafe extern "C" fn s597(_: *mut root::JSContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<u16>) -> root::already_AddRefed<root::JS::Stencil> {
+pub unsafe extern "C" fn s578(_: *mut root::JSContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<u16>) -> root::already_AddRefed<root::JS::Stencil> {
     crate::missing("CompileGlobalScriptToStencil1")
 }
 #[unsafe(export_name = "_ZN2JS28CompileModuleScriptToStencilEP9JSContextRKNS_22ReadOnlyCompileOptionsERNS_10SourceTextIN7mozilla8Utf8UnitEEE")]
-pub unsafe extern "C" fn s598(_: *mut root::JSContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<root::mozilla::Utf8Unit>) -> root::already_AddRefed<root::JS::Stencil> {
+pub unsafe extern "C" fn s579(_: *mut root::JSContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<root::mozilla::Utf8Unit>) -> root::already_AddRefed<root::JS::Stencil> {
     crate::missing("CompileModuleScriptToStencil")
 }
 #[unsafe(export_name = "_ZN2JS28CompileModuleScriptToStencilEP9JSContextRKNS_22ReadOnlyCompileOptionsERNS_10SourceTextIDsEE")]
-pub unsafe extern "C" fn s599(_: *mut root::JSContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<u16>) -> root::already_AddRefed<root::JS::Stencil> {
+pub unsafe extern "C" fn s580(_: *mut root::JSContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<u16>) -> root::already_AddRefed<root::JS::Stencil> {
     crate::missing("CompileModuleScriptToStencil1")
 }
 #[unsafe(export_name = "_ZN2JS24InstantiateModuleStencilEP9JSContextRKNS_18InstantiateOptionsEPN2js8frontend32InitialStencilAndDelazificationsEPNS_20InstantiationStorageE")]
-pub unsafe extern "C" fn s600(_: *mut root::JSContext, _: *const root::JS::InstantiateOptions, _: *mut root::JS::Stencil, _: *mut root::JS::InstantiationStorage) -> *mut root::JSObject {
+pub unsafe extern "C" fn s581(_: *mut root::JSContext, _: *const root::JS::InstantiateOptions, _: *mut root::JS::Stencil, _: *mut root::JS::InstantiationStorage) -> *mut root::JSObject {
     crate::missing("InstantiateModuleStencil")
 }
 #[unsafe(export_name = "_ZN2JS13DecodeStencilEP9JSContextRKNS_21ReadOnlyDecodeOptionsERKN7mozilla5RangeIKhEEPPN2js8frontend32InitialStencilAndDelazificationsE")]
-pub unsafe extern "C" fn s601(_: *mut root::JSContext, _: *const root::JS::ReadOnlyDecodeOptions, _: *const root::JS::TranscodeRange, _: *mut *mut root::JS::Stencil) -> root::JS::TranscodeResult {
+pub unsafe extern "C" fn s582(_: *mut root::JSContext, _: *const root::JS::ReadOnlyDecodeOptions, _: *const root::JS::TranscodeRange, _: *mut *mut root::JS::Stencil) -> root::JS::TranscodeResult {
     crate::missing("DecodeStencil")
 }
 #[unsafe(export_name = "_ZN2JS13DecodeStencilEPN2js15FrontendContextERKNS_21ReadOnlyDecodeOptionsERKN7mozilla5RangeIKhEEPPNS0_8frontend32InitialStencilAndDelazificationsE")]
-pub unsafe extern "C" fn s602(_: *mut root::JS::FrontendContext, _: *const root::JS::ReadOnlyDecodeOptions, _: *const root::JS::TranscodeRange, _: *mut *mut root::JS::Stencil) -> root::JS::TranscodeResult {
+pub unsafe extern "C" fn s583(_: *mut root::JS::FrontendContext, _: *const root::JS::ReadOnlyDecodeOptions, _: *const root::JS::TranscodeRange, _: *mut *mut root::JS::Stencil) -> root::JS::TranscodeResult {
     crate::missing("DecodeStencil1")
 }
 #[unsafe(export_name = "_ZN2JS30StartCollectingDelazificationsEP9JSContextNS_6HandleIP8JSScriptEEPN2js8frontend32InitialStencilAndDelazificationsERNS_28CollectDelazificationsResultE")]
-pub unsafe extern "C" fn s603(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSScript>, _: *mut root::JS::Stencil, _: *mut root::JS::CollectDelazificationsResult) -> bool {
+pub unsafe extern "C" fn s584(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSScript>, _: *mut root::JS::Stencil, _: *mut root::JS::CollectDelazificationsResult) -> bool {
     crate::missing("StartCollectingDelazifications")
 }
 #[unsafe(export_name = "_ZN2JS30StartCollectingDelazificationsEP9JSContextNS_6HandleIP8JSObjectEEPN2js8frontend32InitialStencilAndDelazificationsERNS_28CollectDelazificationsResultE")]
-pub unsafe extern "C" fn s604(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *mut root::JS::Stencil, _: *mut root::JS::CollectDelazificationsResult) -> bool {
+pub unsafe extern "C" fn s585(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *mut root::JS::Stencil, _: *mut root::JS::CollectDelazificationsResult) -> bool {
     crate::missing("StartCollectingDelazifications1")
 }
 #[unsafe(export_name = "_ZN2JS31FinishCollectingDelazificationsEP9JSContextNS_6HandleIP8JSScriptEEPPN2js8frontend32InitialStencilAndDelazificationsE")]
-pub unsafe extern "C" fn s605(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSScript>, _: *mut *mut root::JS::Stencil) -> bool {
+pub unsafe extern "C" fn s586(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSScript>, _: *mut *mut root::JS::Stencil) -> bool {
     crate::missing("FinishCollectingDelazifications")
 }
 #[unsafe(export_name = "_ZN2JS31FinishCollectingDelazificationsEP9JSContextNS_6HandleIP8JSObjectEEPPN2js8frontend32InitialStencilAndDelazificationsE")]
-pub unsafe extern "C" fn s606(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *mut *mut root::JS::Stencil) -> bool {
+pub unsafe extern "C" fn s587(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *mut *mut root::JS::Stencil) -> bool {
     crate::missing("FinishCollectingDelazifications1")
 }
 #[unsafe(export_name = "_ZN2JS30AbortCollectingDelazificationsEP8JSScript")]
-pub unsafe extern "C" fn s607(_: *mut root::JSScript)  {
+pub unsafe extern "C" fn s588(_: *mut root::JSScript)  {
     crate::missing("AbortCollectingDelazifications")
 }
 #[unsafe(export_name = "_ZN2JS30AbortCollectingDelazificationsEP8JSObject")]
-pub unsafe extern "C" fn s608(_: *mut root::JSObject)  {
+pub unsafe extern "C" fn s589(_: *mut root::JSObject)  {
     crate::missing("AbortCollectingDelazifications1")
 }
 #[unsafe(export_name = "_ZN2JS18IsStencilCacheableEPN2js8frontend32InitialStencilAndDelazificationsE")]
-pub unsafe extern "C" fn s609(_: *mut root::JS::Stencil) -> bool {
+pub unsafe extern "C" fn s590(_: *mut root::JS::Stencil) -> bool {
     crate::missing("IsStencilCacheable")
 }
 #[unsafe(export_name = "_ZN2JS21GetScriptSourceLengthEPN2js8frontend32InitialStencilAndDelazificationsE")]
-pub unsafe extern "C" fn s610(_: *mut root::JS::Stencil) -> usize {
+pub unsafe extern "C" fn s591(_: *mut root::JS::Stencil) -> usize {
     crate::missing("GetScriptSourceLength")
 }
 #[unsafe(export_name = "_ZN2JS19GetScriptSourceTextEP9JSContextPN2js8frontend32InitialStencilAndDelazificationsENS_13MutableHandleINS_5ValueEEE")]
-pub unsafe extern "C" fn s611(_: *mut root::JSContext, _: *mut root::JS::Stencil, _: root::JS::MutableHandle<root::JS::Value>) -> bool {
+pub unsafe extern "C" fn s592(_: *mut root::JSContext, _: *mut root::JS::Stencil, _: root::JS::MutableHandle<root::JS::Value>) -> bool {
     crate::missing("GetScriptSourceText")
 }
 #[unsafe(export_name = "_ZN2JS19SetNativeStackQuotaEPN2js15FrontendContextEm")]
-pub unsafe extern "C" fn s612(_: *mut root::JS::FrontendContext, _: root::JS::NativeStackSize)  {
+pub unsafe extern "C" fn s593(_: *mut root::JS::FrontendContext, _: root::JS::NativeStackSize)  {
     crate::missing("SetNativeStackQuota")
 }
 #[unsafe(export_name = "_ZN2JS23ThreadStackQuotaForSizeEm")]
-pub unsafe extern "C" fn s613(_: usize) -> root::JS::NativeStackSize {
+pub unsafe extern "C" fn s594(_: usize) -> root::JS::NativeStackSize {
     crate::missing("ThreadStackQuotaForSize")
 }
 #[unsafe(export_name = "_ZN2JS22GetFrontendErrorReportEPN2js15FrontendContextERKNS_22ReadOnlyCompileOptionsE")]
-pub unsafe extern "C" fn s614(_: *mut root::JS::FrontendContext, _: *const root::JS::ReadOnlyCompileOptions) -> *const root::JSErrorReport {
+pub unsafe extern "C" fn s595(_: *mut root::JS::FrontendContext, _: *const root::JS::ReadOnlyCompileOptions) -> *const root::JSErrorReport {
     crate::missing("GetFrontendErrorReport")
 }
 #[unsafe(export_name = "_ZN2JS23HadFrontendOverRecursedEPN2js15FrontendContextE")]
-pub unsafe extern "C" fn s615(_: *mut root::JS::FrontendContext) -> bool {
+pub unsafe extern "C" fn s596(_: *mut root::JS::FrontendContext) -> bool {
     crate::missing("HadFrontendOverRecursed")
 }
 #[unsafe(export_name = "_ZN2JS22HadFrontendOutOfMemoryEPN2js15FrontendContextE")]
-pub unsafe extern "C" fn s616(_: *mut root::JS::FrontendContext) -> bool {
+pub unsafe extern "C" fn s597(_: *mut root::JS::FrontendContext) -> bool {
     crate::missing("HadFrontendOutOfMemory")
 }
 #[unsafe(export_name = "_ZN2JS29HadFrontendAllocationOverflowEPN2js15FrontendContextE")]
-pub unsafe extern "C" fn s617(_: *mut root::JS::FrontendContext) -> bool {
+pub unsafe extern "C" fn s598(_: *mut root::JS::FrontendContext) -> bool {
     crate::missing("HadFrontendAllocationOverflow")
 }
 #[unsafe(export_name = "_ZN2JS19ClearFrontendErrorsEPN2js15FrontendContextE")]
-pub unsafe extern "C" fn s618(_: *mut root::JS::FrontendContext)  {
+pub unsafe extern "C" fn s599(_: *mut root::JS::FrontendContext)  {
     crate::missing("ClearFrontendErrors")
 }
 #[unsafe(export_name = "_ZN2JS23GetFrontendWarningCountEPN2js15FrontendContextE")]
-pub unsafe extern "C" fn s619(_: *mut root::JS::FrontendContext) -> usize {
+pub unsafe extern "C" fn s600(_: *mut root::JS::FrontendContext) -> usize {
     crate::missing("GetFrontendWarningCount")
 }
 #[unsafe(export_name = "_ZN2JS20GetFrontendWarningAtEPN2js15FrontendContextEmRKNS_22ReadOnlyCompileOptionsE")]
-pub unsafe extern "C" fn s620(_: *mut root::JS::FrontendContext, _: usize, _: *const root::JS::ReadOnlyCompileOptions) -> *const root::JSErrorReport {
+pub unsafe extern "C" fn s601(_: *mut root::JS::FrontendContext, _: usize, _: *const root::JS::ReadOnlyCompileOptions) -> *const root::JSErrorReport {
     crate::missing("GetFrontendWarningAt")
 }
 #[unsafe(export_name = "_ZN2JS28CompileGlobalScriptToStencilEPN2js15FrontendContextERKNS_22ReadOnlyCompileOptionsERNS_10SourceTextIN7mozilla8Utf8UnitEEE")]
-pub unsafe extern "C" fn s621(_: *mut root::JS::FrontendContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<root::mozilla::Utf8Unit>) -> root::already_AddRefed<root::JS::Stencil> {
+pub unsafe extern "C" fn s602(_: *mut root::JS::FrontendContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<root::mozilla::Utf8Unit>) -> root::already_AddRefed<root::JS::Stencil> {
     crate::missing("CompileGlobalScriptToStencil2")
 }
 #[unsafe(export_name = "_ZN2JS28CompileGlobalScriptToStencilEPN2js15FrontendContextERKNS_22ReadOnlyCompileOptionsERNS_10SourceTextIDsEE")]
-pub unsafe extern "C" fn s622(_: *mut root::JS::FrontendContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<u16>) -> root::already_AddRefed<root::JS::Stencil> {
+pub unsafe extern "C" fn s603(_: *mut root::JS::FrontendContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<u16>) -> root::already_AddRefed<root::JS::Stencil> {
     crate::missing("CompileGlobalScriptToStencil3")
 }
 #[unsafe(export_name = "_ZN2JS28CompileModuleScriptToStencilEPN2js15FrontendContextERKNS_22ReadOnlyCompileOptionsERNS_10SourceTextIN7mozilla8Utf8UnitEEE")]
-pub unsafe extern "C" fn s623(_: *mut root::JS::FrontendContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<root::mozilla::Utf8Unit>) -> root::already_AddRefed<root::JS::Stencil> {
+pub unsafe extern "C" fn s604(_: *mut root::JS::FrontendContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<root::mozilla::Utf8Unit>) -> root::already_AddRefed<root::JS::Stencil> {
     crate::missing("CompileModuleScriptToStencil2")
 }
 #[unsafe(export_name = "_ZN2JS28CompileModuleScriptToStencilEPN2js15FrontendContextERKNS_22ReadOnlyCompileOptionsERNS_10SourceTextIDsEE")]
-pub unsafe extern "C" fn s624(_: *mut root::JS::FrontendContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<u16>) -> root::already_AddRefed<root::JS::Stencil> {
+pub unsafe extern "C" fn s605(_: *mut root::JS::FrontendContext, _: *const root::JS::ReadOnlyCompileOptions, _: *mut root::JS::SourceText<u16>) -> root::already_AddRefed<root::JS::Stencil> {
     crate::missing("CompileModuleScriptToStencil3")
 }
 #[unsafe(export_name = "_ZN2JS21PrepareForInstantiateEPN2js15FrontendContextERNS0_8frontend32InitialStencilAndDelazificationsERNS_20InstantiationStorageE")]
-pub unsafe extern "C" fn s625(_: *mut root::JS::FrontendContext, _: *mut root::JS::Stencil, _: *mut root::JS::InstantiationStorage) -> bool {
+pub unsafe extern "C" fn s606(_: *mut root::JS::FrontendContext, _: *mut root::JS::Stencil, _: *mut root::JS::InstantiationStorage) -> bool {
     crate::missing("PrepareForInstantiate")
 }
 #[unsafe(export_name = "_ZN2JS22IsLargeArrayBufferViewEP8JSObject")]
-pub unsafe extern "C" fn s626(_: *mut root::JSObject) -> bool {
+pub unsafe extern "C" fn s607(_: *mut root::JSObject) -> bool {
     crate::missing("IsLargeArrayBufferView")
 }
 #[unsafe(export_name = "_ZN2JS26IsResizableArrayBufferViewEP8JSObject")]
-pub unsafe extern "C" fn s627(_: *mut root::JSObject) -> bool {
+pub unsafe extern "C" fn s608(_: *mut root::JSObject) -> bool {
     crate::missing("IsResizableArrayBufferView")
 }
 #[unsafe(export_name = "_ZN2JS26IsImmutableArrayBufferViewEP8JSObject")]
-pub unsafe extern "C" fn s628(_: *mut root::JSObject) -> bool {
+pub unsafe extern "C" fn s609(_: *mut root::JSObject) -> bool {
     crate::missing("IsImmutableArrayBufferView")
 }
 #[unsafe(export_name = "_ZN2JS26PinArrayBufferOrViewLengthEP8JSObjectb")]
-pub unsafe extern "C" fn s629(_: *mut root::JSObject, _: bool) -> bool {
+pub unsafe extern "C" fn s610(_: *mut root::JSObject, _: bool) -> bool {
     crate::missing("PinArrayBufferOrViewLength")
 }
 #[unsafe(export_name = "_ZN2JS32EnsureNonInlineArrayBufferOrViewEP9JSContextP8JSObject")]
-pub unsafe extern "C" fn s630(_: *mut root::JSContext, _: *mut root::JSObject) -> bool {
+pub unsafe extern "C" fn s611(_: *mut root::JSContext, _: *mut root::JSObject) -> bool {
     crate::missing("EnsureNonInlineArrayBufferOrView")
 }
 #[unsafe(export_name = "_ZN2JS11ArrayBuffer24FixedLengthUnsharedClassE")]
-pub static mut S631: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
+pub static mut S612: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
 #[unsafe(export_name = "_ZN2JS11ArrayBuffer22ResizableUnsharedClassE")]
-pub static mut S632: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
+pub static mut S613: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
 #[unsafe(export_name = "_ZN2JS11ArrayBuffer22ImmutableUnsharedClassE")]
-pub static mut S633: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
+pub static mut S614: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
 #[unsafe(export_name = "_ZN2JS11ArrayBuffer22FixedLengthSharedClassE")]
-pub static mut S634: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
+pub static mut S615: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
 #[unsafe(export_name = "_ZN2JS11ArrayBuffer19GrowableSharedClassE")]
-pub static mut S635: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
+pub static mut S616: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
 #[unsafe(export_name = "_ZN2JS8DataView19FixedLengthClassPtrE")]
-pub static mut S636: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
+pub static mut S617: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
 #[unsafe(export_name = "_ZN2JS8DataView17ResizableClassPtrE")]
-pub static mut S637: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
+pub static mut S618: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
 #[unsafe(export_name = "_ZN2JS8DataView17ImmutableClassPtrE")]
-pub static mut S638: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
+pub static mut S619: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
 #[unsafe(export_name = "_ZN2JS15TypedArray_base18fixedLengthClassesE")]
-pub static mut S639: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
+pub static mut S620: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
 #[unsafe(export_name = "_ZN2JS15TypedArray_base16resizableClassesE")]
-pub static mut S640: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
+pub static mut S621: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
 #[unsafe(export_name = "_ZN2JS15TypedArray_base16immutableClassesE")]
-pub static mut S641: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
+pub static mut S622: *const root::JSClass = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
 #[unsafe(export_name = "_ZN2JS21EnqueueDebugMicroTaskEP9JSContextRKNS_5ValueE")]
-pub unsafe extern "C" fn s642(_: *mut root::JSContext, _: *const root::JS::GenericMicroTask) -> bool {
+pub unsafe extern "C" fn s623(_: *mut root::JSContext, _: *const root::JS::GenericMicroTask) -> bool {
     crate::missing("EnqueueDebugMicroTask")
 }
 #[unsafe(export_name = "_ZN2JS16PrependMicroTaskEP9JSContextRKNS_5ValueE")]
-pub unsafe extern "C" fn s643(_: *mut root::JSContext, _: *const root::JS::GenericMicroTask) -> bool {
+pub unsafe extern "C" fn s624(_: *mut root::JSContext, _: *const root::JS::GenericMicroTask) -> bool {
     crate::missing("PrependMicroTask")
 }
 #[unsafe(export_name = "_ZN2JS28DequeueNextDebuggerMicroTaskEP9JSContext")]
-pub unsafe extern "C" fn s644(_: *mut root::JSContext) -> root::JS::GenericMicroTask {
+pub unsafe extern "C" fn s625(_: *mut root::JSContext) -> root::JS::GenericMicroTask {
     crate::missing("DequeueNextDebuggerMicroTask")
 }
 #[unsafe(export_name = "_ZN2JS27DequeueNextRegularMicroTaskEP9JSContext")]
-pub unsafe extern "C" fn s645(_: *mut root::JSContext) -> root::JS::GenericMicroTask {
+pub unsafe extern "C" fn s626(_: *mut root::JSContext) -> root::JS::GenericMicroTask {
     crate::missing("DequeueNextRegularMicroTask")
 }
 #[unsafe(export_name = "_ZN2JS17PeekNextMicroTaskEP9JSContext")]
-pub unsafe extern "C" fn s646(_: *mut root::JSContext) -> root::JS::GenericMicroTask {
+pub unsafe extern "C" fn s627(_: *mut root::JSContext) -> root::JS::GenericMicroTask {
     crate::missing("PeekNextMicroTask")
 }
 #[unsafe(export_name = "_ZN2JS21HasDebuggerMicroTasksEP9JSContext")]
-pub unsafe extern "C" fn s647(_: *mut root::JSContext) -> bool {
+pub unsafe extern "C" fn s628(_: *mut root::JSContext) -> bool {
     crate::missing("HasDebuggerMicroTasks")
 }
 #[unsafe(export_name = "_ZN2JS20HasRegularMicroTasksEP9JSContext")]
-pub unsafe extern "C" fn s648(_: *mut root::JSContext) -> bool {
+pub unsafe extern "C" fn s629(_: *mut root::JSContext) -> bool {
     crate::missing("HasRegularMicroTasks")
 }
 #[unsafe(export_name = "_ZN2JS24GetRegularMicroTaskCountEP9JSContext")]
-pub unsafe extern "C" fn s649(_: *mut root::JSContext) -> usize {
+pub unsafe extern "C" fn s630(_: *mut root::JSContext) -> usize {
     crate::missing("GetRegularMicroTaskCount")
 }
 #[unsafe(export_name = "_ZN2JS18SaveMicroTaskQueueEP9JSContext")]
-pub unsafe extern "C" fn s650(_: *mut root::JSContext) -> u8 {
+pub unsafe extern "C" fn s631(_: *mut root::JSContext) -> u8 {
     crate::missing("SaveMicroTaskQueue")
 }
 #[unsafe(export_name = "_ZN2JS21RestoreMicroTaskQueueEP9JSContextSt10unique_ptrINS_19SavedMicroTaskQueueENS_12DeletePolicyIS3_EEE")]
-pub unsafe extern "C" fn s651(_: *mut root::JSContext, _: u8)  {
+pub unsafe extern "C" fn s632(_: *mut root::JSContext, _: u8)  {
     crate::missing("RestoreMicroTaskQueue")
 }
 #[unsafe(export_name = "_ZN2JS37MaybeGetAllocationSiteFromJSMicroTaskEP8JSObjectNS_13MutableHandleIS1_EE")]
-pub unsafe extern "C" fn s652(_: *mut root::JS::JSMicroTask, _: root::JS::MutableHandleObject) -> bool {
+pub unsafe extern "C" fn s633(_: *mut root::JS::JSMicroTask, _: root::JS::MutableHandleObject) -> bool {
     crate::missing("MaybeGetAllocationSiteFromJSMicroTask")
 }
 #[unsafe(export_name = "_ZN2JS24GetFlowIdFromJSMicroTaskEP8JSObjectPm")]
-pub unsafe extern "C" fn s653(_: *mut root::JS::JSMicroTask, _: *mut u64) -> bool {
+pub unsafe extern "C" fn s634(_: *mut root::JS::JSMicroTask, _: *mut u64) -> bool {
     crate::missing("GetFlowIdFromJSMicroTask")
 }
 #[unsafe(export_name = "_ZN2JS26ForceLexicalInitializationEP9JSContextNS_6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s654(_: *mut root::JSContext, _: root::JS::HandleObject) -> bool {
+pub unsafe extern "C" fn s635(_: *mut root::JSContext, _: root::JS::HandleObject) -> bool {
     crate::missing("ForceLexicalInitialization")
 }
 #[unsafe(export_name = "_ZN2JS13IsGCPoisoningEv")]
-pub unsafe extern "C" fn s655() -> bool {
+pub unsafe extern "C" fn s636() -> bool {
     unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_ZN2JS18GetIsSecureContextEPNS_5RealmE")]
-pub unsafe extern "C" fn s656(_: *mut root::JS::Realm) -> bool {
+pub unsafe extern "C" fn s637(_: *mut root::JS::Realm) -> bool {
     crate::missing("GetIsSecureContext")
 }
 #[unsafe(export_name = "_ZN2JS23GetDebuggerObservesWasmEPNS_5RealmE")]
-pub unsafe extern "C" fn s657(_: *mut root::JS::Realm) -> bool {
+pub unsafe extern "C" fn s638(_: *mut root::JS::Realm) -> bool {
     crate::missing("GetDebuggerObservesWasm")
 }
 #[unsafe(export_name = "_Z9JS_AssertPKcS0_i")]
-pub unsafe extern "C" fn s658(_: *const ::std::os::raw::c_char, _: *const ::std::os::raw::c_char, _: ::std::os::raw::c_int)  {
+pub unsafe extern "C" fn s639(_: *const ::std::os::raw::c_char, _: *const ::std::os::raw::c_char, _: ::std::os::raw::c_int)  {
     crate::missing("JS_Assert")
 }
 #[unsafe(export_name = "_Z20JS_ReportOutOfMemoryP9JSContext")]
-pub unsafe extern "C" fn s659(_: *mut root::JSContext)  {
+pub unsafe extern "C" fn s640(_: *mut root::JSContext)  {
     crate::missing("JS_ReportOutOfMemory")
 }
 #[unsafe(export_name = "_Z23JS_EncodeStringToLatin1P9JSContextP8JSString")]
-pub unsafe extern "C" fn s660(_: *mut root::JSContext, _: *mut root::JSString) -> root::JS::UniqueChars {
+pub unsafe extern "C" fn s641(_: *mut root::JSContext, _: *mut root::JSString) -> root::JS::UniqueChars {
     crate::missing("JS_EncodeStringToLatin1")
 }
 #[unsafe(export_name = "_Z21JS_EncodeStringToUTF8P9JSContextN2JS6HandleIP8JSStringEE")]
-pub unsafe extern "C" fn s661(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSString>) -> root::JS::UniqueChars {
+pub unsafe extern "C" fn s642(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSString>) -> root::JS::UniqueChars {
     crate::missing("JS_EncodeStringToUTF8")
 }
 #[unsafe(export_name = "_Z22JS_EncodeStringToASCIIP9JSContextP8JSString")]
-pub unsafe extern "C" fn s662(_: *mut root::JSContext, _: *mut root::JSString) -> root::JS::UniqueChars {
+pub unsafe extern "C" fn s643(_: *mut root::JSContext, _: *mut root::JSString) -> root::JS::UniqueChars {
     crate::missing("JS_EncodeStringToASCII")
 }
 #[unsafe(export_name = "_ZL18JS_NULL_CLASS_SPEC")]
-pub static mut S663: *const root::js::ClassSpec = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
+pub static mut S644: *const root::js::ClassSpec = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
 #[unsafe(export_name = "_ZL17JS_NULL_CLASS_EXT")]
-pub static mut S664: *const root::js::ClassExtension = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
+pub static mut S645: *const root::js::ClassExtension = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
 #[unsafe(export_name = "_ZL18JS_NULL_OBJECT_OPS")]
-pub static mut S665: *const root::js::ObjectOps = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
+pub static mut S646: *const root::js::ObjectOps = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
 #[unsafe(export_name = "_ZL17JS_NULL_CLASS_OPS")]
-pub static mut S666: *const root::JSClassOps = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
+pub static mut S647: *const root::JSClassOps = unsafe { ::core::mem::MaybeUninit::zeroed().assume_init() };
 #[unsafe(export_name = "_Z20JS_GetContextPrivateP9JSContext")]
-pub unsafe extern "C" fn s667(_: *mut root::JSContext) -> *mut ::std::os::raw::c_void {
+pub unsafe extern "C" fn s648(_: *mut root::JSContext) -> *mut ::std::os::raw::c_void {
     crate::missing("JS_GetContextPrivate")
 }
 #[unsafe(export_name = "_Z20JS_SetContextPrivateP9JSContextPv")]
-pub unsafe extern "C" fn s668(_: *mut root::JSContext, _: *mut ::std::os::raw::c_void)  {
+pub unsafe extern "C" fn s649(_: *mut root::JSContext, _: *mut ::std::os::raw::c_void)  {
     crate::missing("JS_SetContextPrivate")
 }
 #[unsafe(export_name = "_Z18JS_SetFutexCanWaitP9JSContext")]
-pub unsafe extern "C" fn s669(_: *mut root::JSContext)  {
+pub unsafe extern "C" fn s650(_: *mut root::JSContext)  {
     crate::missing("JS_SetFutexCanWait")
 }
 #[unsafe(export_name = "_Z27JS_RemoveExtraGCRootsTracerP9JSContextPFvP8JSTracerPvES3_")]
-pub unsafe extern "C" fn s670(_: *mut root::JSContext, _: root::JSTraceDataOp, _: *mut ::std::os::raw::c_void)  {
+pub unsafe extern "C" fn s651(_: *mut root::JSContext, _: root::JSTraceDataOp, _: *mut ::std::os::raw::c_void)  {
     
 }
 #[unsafe(export_name = "_Z5JS_GCP9JSContextN2JS8GCReasonE")]
-pub unsafe extern "C" fn s671(_: *mut root::JSContext, _: root::JS::GCReason)  {
+pub unsafe extern "C" fn s652(_: *mut root::JSContext, _: root::JS::GCReason)  {
     
 }
 #[unsafe(export_name = "_Z10JS_MaybeGCP9JSContext")]
-pub unsafe extern "C" fn s672(_: *mut root::JSContext)  {
+pub unsafe extern "C" fn s653(_: *mut root::JSContext)  {
     
 }
 #[unsafe(export_name = "_Z22JS_AddFinalizeCallbackP9JSContextPFvPN2JS9GCContextE16JSFinalizeStatusPvES5_")]
-pub unsafe extern "C" fn s673(_: *mut root::JSContext, _: root::JSFinalizeCallback, _: *mut ::std::os::raw::c_void) -> bool {
+pub unsafe extern "C" fn s654(_: *mut root::JSContext, _: root::JSFinalizeCallback, _: *mut ::std::os::raw::c_void) -> bool {
     true
 }
 #[unsafe(export_name = "_Z25JS_RemoveFinalizeCallbackP9JSContextPFvPN2JS9GCContextE16JSFinalizeStatusPvE")]
-pub unsafe extern "C" fn s674(_: *mut root::JSContext, _: root::JSFinalizeCallback)  {
+pub unsafe extern "C" fn s655(_: *mut root::JSContext, _: root::JSFinalizeCallback)  {
     
 }
 #[unsafe(export_name = "_Z30JS_AddWeakPointerZonesCallbackP9JSContextPFvP8JSTracerPvES3_")]
-pub unsafe extern "C" fn s675(_: *mut root::JSContext, _: root::JSWeakPointerZonesCallback, _: *mut ::std::os::raw::c_void) -> bool {
+pub unsafe extern "C" fn s656(_: *mut root::JSContext, _: root::JSWeakPointerZonesCallback, _: *mut ::std::os::raw::c_void) -> bool {
     true
 }
 #[unsafe(export_name = "_Z33JS_RemoveWeakPointerZonesCallbackP9JSContextPFvP8JSTracerPvE")]
-pub unsafe extern "C" fn s676(_: *mut root::JSContext, _: root::JSWeakPointerZonesCallback)  {
+pub unsafe extern "C" fn s657(_: *mut root::JSContext, _: root::JSWeakPointerZonesCallback)  {
     
 }
 #[unsafe(export_name = "_Z36JS_AddWeakPointerCompartmentCallbackP9JSContextPFvP8JSTracerPN2JS11CompartmentEPvES6_")]
-pub unsafe extern "C" fn s677(_: *mut root::JSContext, _: root::JSWeakPointerCompartmentCallback, _: *mut ::std::os::raw::c_void) -> bool {
+pub unsafe extern "C" fn s658(_: *mut root::JSContext, _: root::JSWeakPointerCompartmentCallback, _: *mut ::std::os::raw::c_void) -> bool {
     true
 }
 #[unsafe(export_name = "_Z39JS_RemoveWeakPointerCompartmentCallbackP9JSContextPFvP8JSTracerPN2JS11CompartmentEPvE")]
-pub unsafe extern "C" fn s678(_: *mut root::JSContext, _: root::JSWeakPointerCompartmentCallback)  {
+pub unsafe extern "C" fn s659(_: *mut root::JSContext, _: root::JSWeakPointerCompartmentCallback)  {
     
 }
 #[unsafe(export_name = "_Z27JS_UpdateWeakPointerAfterGCP8JSTracerPN2JS4HeapIP8JSObjectEE")]
-pub unsafe extern "C" fn s679(_: *mut root::JSTracer, _: *mut root::JS::Heap<*mut root::JSObject>) -> bool {
+pub unsafe extern "C" fn s660(_: *mut root::JSTracer, _: *mut root::JS::Heap<*mut root::JSObject>) -> bool {
     unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_Z38JS_UpdateWeakPointerAfterGCUnbarrieredP8JSTracerPP8JSObject")]
-pub unsafe extern "C" fn s680(_: *mut root::JSTracer, _: *mut *mut root::JSObject) -> bool {
+pub unsafe extern "C" fn s661(_: *mut root::JSTracer, _: *mut *mut root::JSObject) -> bool {
     unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_Z19JS_ResetGCParameterP9JSContext12JSGCParamKey")]
-pub unsafe extern "C" fn s681(_: *mut root::JSContext, _: root::JSGCParamKey)  {
+pub unsafe extern "C" fn s662(_: *mut root::JSContext, _: root::JSGCParamKey)  {
     
 }
 #[unsafe(export_name = "_Z17JS_GetGCParameterP9JSContext12JSGCParamKey")]
-pub unsafe extern "C" fn s682(_: *mut root::JSContext, _: root::JSGCParamKey) -> u32 {
+pub unsafe extern "C" fn s663(_: *mut root::JSContext, _: root::JSGCParamKey) -> u32 {
     unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_Z40JS_SetGCParametersBasedOnAvailableMemoryP9JSContextj")]
-pub unsafe extern "C" fn s683(_: *mut root::JSContext, _: u32)  {
+pub unsafe extern "C" fn s664(_: *mut root::JSContext, _: u32)  {
     
 }
 #[unsafe(export_name = "_Z26JS_NewExternalStringLatin1P9JSContextPKhmPK25JSExternalStringCallbacks")]
-pub unsafe extern "C" fn s684(_: *mut root::JSContext, _: *const root::JS::Latin1Char, _: usize, _: *const root::JSExternalStringCallbacks) -> *mut root::JSString {
+pub unsafe extern "C" fn s665(_: *mut root::JSContext, _: *const root::JS::Latin1Char, _: usize, _: *const root::JSExternalStringCallbacks) -> *mut root::JSString {
     crate::missing("JS_NewExternalStringLatin1")
 }
 #[unsafe(export_name = "_Z22JS_NewExternalUCStringP9JSContextPKDsmPK25JSExternalStringCallbacks")]
-pub unsafe extern "C" fn s685(_: *mut root::JSContext, _: *const u16, _: usize, _: *const root::JSExternalStringCallbacks) -> *mut root::JSString {
+pub unsafe extern "C" fn s666(_: *mut root::JSContext, _: *const u16, _: usize, _: *const root::JSExternalStringCallbacks) -> *mut root::JSString {
     crate::missing("JS_NewExternalUCString")
 }
 #[unsafe(export_name = "_Z31JS_NewMaybeExternalStringLatin1P9JSContextPKhmPK25JSExternalStringCallbacksPb")]
-pub unsafe extern "C" fn s686(_: *mut root::JSContext, _: *const root::JS::Latin1Char, _: usize, _: *const root::JSExternalStringCallbacks, _: *mut bool) -> *mut root::JSString {
+pub unsafe extern "C" fn s667(_: *mut root::JSContext, _: *const root::JS::Latin1Char, _: usize, _: *const root::JSExternalStringCallbacks, _: *mut bool) -> *mut root::JSString {
     crate::missing("JS_NewMaybeExternalStringLatin1")
 }
 #[unsafe(export_name = "_Z27JS_NewMaybeExternalUCStringP9JSContextPKDsmPK25JSExternalStringCallbacksPb")]
-pub unsafe extern "C" fn s687(_: *mut root::JSContext, _: *const u16, _: usize, _: *const root::JSExternalStringCallbacks, _: *mut bool) -> *mut root::JSString {
+pub unsafe extern "C" fn s668(_: *mut root::JSContext, _: *const u16, _: usize, _: *const root::JSExternalStringCallbacks, _: *mut bool) -> *mut root::JSString {
     crate::missing("JS_NewMaybeExternalUCString")
 }
 #[unsafe(export_name = "_Z29JS_NewMaybeExternalStringUTF8P9JSContextRKN2JS9UTF8CharsEPK25JSExternalStringCallbacksPb")]
-pub unsafe extern "C" fn s688(_: *mut root::JSContext, _: *const root::JS::UTF8Chars, _: *const root::JSExternalStringCallbacks, _: *mut bool) -> *mut root::JSString {
+pub unsafe extern "C" fn s669(_: *mut root::JSContext, _: *const root::JS::UTF8Chars, _: *const root::JSExternalStringCallbacks, _: *mut bool) -> *mut root::JSString {
     crate::missing("JS_NewMaybeExternalStringUTF8")
 }
 #[unsafe(export_name = "_Z29JS_GetExternalStringCallbacksP8JSString")]
-pub unsafe extern "C" fn s689(_: *mut root::JSString) -> *const root::JSExternalStringCallbacks {
+pub unsafe extern "C" fn s670(_: *mut root::JSString) -> *const root::JSExternalStringCallbacks {
     crate::missing("JS_GetExternalStringCallbacks")
 }
 #[unsafe(export_name = "_Z23JS_DefineDebuggerObjectP9JSContextN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s690(_: *mut root::JSContext, _: root::JS::HandleObject) -> bool {
+pub unsafe extern "C" fn s671(_: *mut root::JSContext, _: root::JS::HandleObject) -> bool {
     crate::missing("JS_DefineDebuggerObject")
 }
 #[unsafe(export_name = "_Z23JS_GetLastOOMStackTraceP9JSContext")]
-pub unsafe extern "C" fn s691(_: *mut root::JSContext) -> *const ::std::os::raw::c_char {
+pub unsafe extern "C" fn s672(_: *mut root::JSContext) -> *const ::std::os::raw::c_char {
     crate::missing("JS_GetLastOOMStackTrace")
 }
 #[unsafe(export_name = "_Z25JS_TracerEnterLabelLatin1P9JSContextPKc")]
-pub unsafe extern "C" fn s692(_: *mut root::JSContext, _: *const ::std::os::raw::c_char)  {
+pub unsafe extern "C" fn s673(_: *mut root::JSContext, _: *const ::std::os::raw::c_char)  {
     
 }
 #[unsafe(export_name = "_Z26JS_TracerEnterLabelTwoByteP9JSContextPKDs")]
-pub unsafe extern "C" fn s693(_: *mut root::JSContext, _: *const u16)  {
+pub unsafe extern "C" fn s674(_: *mut root::JSContext, _: *const u16)  {
     
 }
 #[unsafe(export_name = "_Z18JS_TracerIsTracingP9JSContext")]
-pub unsafe extern "C" fn s694(_: *mut root::JSContext) -> bool {
+pub unsafe extern "C" fn s675(_: *mut root::JSContext) -> bool {
     unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_Z25JS_TracerLeaveLabelLatin1P9JSContextPKc")]
-pub unsafe extern "C" fn s695(_: *mut root::JSContext, _: *const ::std::os::raw::c_char)  {
+pub unsafe extern "C" fn s676(_: *mut root::JSContext, _: *const ::std::os::raw::c_char)  {
     
 }
 #[unsafe(export_name = "_Z26JS_TracerLeaveLabelTwoByteP9JSContextPKDs")]
-pub unsafe extern "C" fn s696(_: *mut root::JSContext, _: *const u16)  {
+pub unsafe extern "C" fn s677(_: *mut root::JSContext, _: *const u16)  {
     
 }
 #[unsafe(export_name = "_Z30JS_SetErrorInterceptorCallbackP9JSRuntimeP18JSErrorInterceptor")]
-pub unsafe extern "C" fn s697(_: *mut root::JSRuntime, _: *mut root::JSErrorInterceptor)  {
+pub unsafe extern "C" fn s678(_: *mut root::JSRuntime, _: *mut root::JSErrorInterceptor)  {
     crate::missing("JS_SetErrorInterceptorCallback")
 }
 #[unsafe(export_name = "_Z30JS_GetErrorInterceptorCallbackP9JSRuntime")]
-pub unsafe extern "C" fn s698(_: *mut root::JSRuntime) -> *mut root::JSErrorInterceptor {
+pub unsafe extern "C" fn s679(_: *mut root::JSRuntime) -> *mut root::JSErrorInterceptor {
     crate::missing("JS_GetErrorInterceptorCallback")
 }
 #[unsafe(export_name = "_Z24JS_IsThrowingOutOfMemoryP9JSContext")]
-pub unsafe extern "C" fn s699(_: *mut root::JSContext) -> bool {
+pub unsafe extern "C" fn s680(_: *mut root::JSContext) -> bool {
     unsafe { ::core::mem::zeroed() }
 }
 #[unsafe(export_name = "_Z21JS_ErrorFromExceptionP9JSContextN2JS6HandleIP8JSObjectEERNS1_19BorrowedErrorReportE")]
-pub unsafe extern "C" fn s700(_: *mut root::JSContext, _: root::JS::HandleObject, _: *mut root::JS::BorrowedErrorReport) -> bool {
+pub unsafe extern "C" fn s681(_: *mut root::JSContext, _: root::JS::HandleObject, _: *mut root::JS::BorrowedErrorReport) -> bool {
     crate::missing("JS_ErrorFromException")
 }
 #[unsafe(export_name = "_Z20JS_ReportErrorLatin1P9JSContextPKcz")]
-pub unsafe extern "C" fn s701(_: *mut root::JSContext, _: *const ::std::os::raw::c_char)  {
+pub unsafe extern "C" fn s682(_: *mut root::JSContext, _: *const ::std::os::raw::c_char)  {
     crate::missing("JS_ReportErrorLatin1")
 }
 #[unsafe(export_name = "_Z25JS_ReportErrorNumberASCIIP9JSContextPFPK19JSErrorFormatStringPvjES4_jz")]
-pub unsafe extern "C" fn s702(_: *mut root::JSContext, _: root::JSErrorCallback, _: *mut ::std::os::raw::c_void, _: ::std::os::raw::c_uint)  {
+pub unsafe extern "C" fn s683(_: *mut root::JSContext, _: root::JSErrorCallback, _: *mut ::std::os::raw::c_void, _: ::std::os::raw::c_uint)  {
     crate::missing("JS_ReportErrorNumberASCII")
 }
 #[unsafe(export_name = "_Z27JS_ReportErrorNumberASCIIVAP9JSContextPFPK19JSErrorFormatStringPvjES4_jP13__va_list_tag")]
-pub unsafe extern "C" fn s703(_: *mut root::JSContext, _: root::JSErrorCallback, _: *mut ::std::os::raw::c_void, _: ::std::os::raw::c_uint, _: *mut root::__va_list_tag)  {
+pub unsafe extern "C" fn s684(_: *mut root::JSContext, _: root::JSErrorCallback, _: *mut ::std::os::raw::c_void, _: ::std::os::raw::c_uint, _: *mut root::__va_list_tag)  {
     crate::missing("JS_ReportErrorNumberASCIIVA")
 }
 #[unsafe(export_name = "_Z26JS_ReportErrorNumberLatin1P9JSContextPFPK19JSErrorFormatStringPvjES4_jz")]
-pub unsafe extern "C" fn s704(_: *mut root::JSContext, _: root::JSErrorCallback, _: *mut ::std::os::raw::c_void, _: ::std::os::raw::c_uint)  {
+pub unsafe extern "C" fn s685(_: *mut root::JSContext, _: root::JSErrorCallback, _: *mut ::std::os::raw::c_void, _: ::std::os::raw::c_uint)  {
     crate::missing("JS_ReportErrorNumberLatin1")
 }
 #[unsafe(export_name = "_Z28JS_ReportErrorNumberLatin1VAP9JSContextPFPK19JSErrorFormatStringPvjES4_jP13__va_list_tag")]
-pub unsafe extern "C" fn s705(_: *mut root::JSContext, _: root::JSErrorCallback, _: *mut ::std::os::raw::c_void, _: ::std::os::raw::c_uint, _: *mut root::__va_list_tag)  {
+pub unsafe extern "C" fn s686(_: *mut root::JSContext, _: root::JSErrorCallback, _: *mut ::std::os::raw::c_void, _: ::std::os::raw::c_uint, _: *mut root::__va_list_tag)  {
     crate::missing("JS_ReportErrorNumberLatin1VA")
 }
 #[unsafe(export_name = "_Z24JS_ReportErrorNumberUTF8P9JSContextPFPK19JSErrorFormatStringPvjES4_jz")]
-pub unsafe extern "C" fn s706(_: *mut root::JSContext, _: root::JSErrorCallback, _: *mut ::std::os::raw::c_void, _: ::std::os::raw::c_uint)  {
+pub unsafe extern "C" fn s687(_: *mut root::JSContext, _: root::JSErrorCallback, _: *mut ::std::os::raw::c_void, _: ::std::os::raw::c_uint)  {
     crate::missing("JS_ReportErrorNumberUTF8")
 }
 #[unsafe(export_name = "_Z26JS_ReportErrorNumberUTF8VAP9JSContextPFPK19JSErrorFormatStringPvjES4_jP13__va_list_tag")]
-pub unsafe extern "C" fn s707(_: *mut root::JSContext, _: root::JSErrorCallback, _: *mut ::std::os::raw::c_void, _: ::std::os::raw::c_uint, _: *mut root::__va_list_tag)  {
+pub unsafe extern "C" fn s688(_: *mut root::JSContext, _: root::JSErrorCallback, _: *mut ::std::os::raw::c_void, _: ::std::os::raw::c_uint, _: *mut root::__va_list_tag)  {
     crate::missing("JS_ReportErrorNumberUTF8VA")
 }
 #[unsafe(export_name = "_Z29JS_ReportErrorNumberUTF8ArrayP9JSContextPFPK19JSErrorFormatStringPvjES4_jPPKc")]
-pub unsafe extern "C" fn s708(_: *mut root::JSContext, _: root::JSErrorCallback, _: *mut ::std::os::raw::c_void, _: ::std::os::raw::c_uint, _: *mut *const ::std::os::raw::c_char)  {
+pub unsafe extern "C" fn s689(_: *mut root::JSContext, _: root::JSErrorCallback, _: *mut ::std::os::raw::c_void, _: ::std::os::raw::c_uint, _: *mut *const ::std::os::raw::c_char)  {
     crate::missing("JS_ReportErrorNumberUTF8Array")
 }
 #[unsafe(export_name = "_Z22JS_ReportErrorNumberUCP9JSContextPFPK19JSErrorFormatStringPvjES4_jz")]
-pub unsafe extern "C" fn s709(_: *mut root::JSContext, _: root::JSErrorCallback, _: *mut ::std::os::raw::c_void, _: ::std::os::raw::c_uint)  {
+pub unsafe extern "C" fn s690(_: *mut root::JSContext, _: root::JSErrorCallback, _: *mut ::std::os::raw::c_void, _: ::std::os::raw::c_uint)  {
     crate::missing("JS_ReportErrorNumberUC")
 }
 #[unsafe(export_name = "_Z27JS_ReportErrorNumberUCArrayP9JSContextPFPK19JSErrorFormatStringPvjES4_jPPKDs")]
-pub unsafe extern "C" fn s710(_: *mut root::JSContext, _: root::JSErrorCallback, _: *mut ::std::os::raw::c_void, _: ::std::os::raw::c_uint, _: *mut *const u16)  {
+pub unsafe extern "C" fn s691(_: *mut root::JSContext, _: root::JSErrorCallback, _: *mut ::std::os::raw::c_void, _: ::std::os::raw::c_uint, _: *mut *const u16)  {
     crate::missing("JS_ReportErrorNumberUCArray")
 }
 #[unsafe(export_name = "_Z28JS_ExpandErrorArgumentsASCIIP9JSContextPFPK19JSErrorFormatStringPvjEjP13JSErrorReportz")]
-pub unsafe extern "C" fn s711(_: *mut root::JSContext, _: root::JSErrorCallback, _: ::std::os::raw::c_uint, _: *mut root::JSErrorReport) -> bool {
+pub unsafe extern "C" fn s692(_: *mut root::JSContext, _: root::JSErrorCallback, _: ::std::os::raw::c_uint, _: *mut root::JSErrorReport) -> bool {
     crate::missing("JS_ExpandErrorArgumentsASCII")
 }
 #[unsafe(export_name = "_Z27JS_ReportAllocationOverflowP9JSContext")]
-pub unsafe extern "C" fn s712(_: *mut root::JSContext)  {
+pub unsafe extern "C" fn s693(_: *mut root::JSContext)  {
     crate::missing("JS_ReportAllocationOverflow")
 }
 #[unsafe(export_name = "_Z24JS_GlobalObjectTraceHookP8JSTracerP8JSObject")]
-pub unsafe extern "C" fn s713(_: *mut root::JSTracer, _: *mut root::JSObject)  {
+pub unsafe extern "C" fn s694(_: *mut root::JSTracer, _: *mut root::JSObject)  {
     
 }
 #[unsafe(export_name = "_Z20JS_CheckForInterruptP9JSContext")]
-pub unsafe extern "C" fn s714(_: *mut root::JSContext) -> bool {
+pub unsafe extern "C" fn s695(_: *mut root::JSContext) -> bool {
     crate::missing("JS_CheckForInterrupt")
 }
 #[unsafe(export_name = "_Z23JS_AddInterruptCallbackP9JSContextPFbS0_E")]
-pub unsafe extern "C" fn s715(_: *mut root::JSContext, _: root::JSInterruptCallback) -> bool {
+pub unsafe extern "C" fn s696(_: *mut root::JSContext, _: root::JSInterruptCallback) -> bool {
     crate::missing("JS_AddInterruptCallback")
 }
 #[unsafe(export_name = "_Z27JS_DisableInterruptCallbackP9JSContext")]
-pub unsafe extern "C" fn s716(_: *mut root::JSContext) -> bool {
+pub unsafe extern "C" fn s697(_: *mut root::JSContext) -> bool {
     crate::missing("JS_DisableInterruptCallback")
 }
 #[unsafe(export_name = "_Z25JS_ResetInterruptCallbackP9JSContextb")]
-pub unsafe extern "C" fn s717(_: *mut root::JSContext, _: bool)  {
+pub unsafe extern "C" fn s698(_: *mut root::JSContext, _: bool)  {
     crate::missing("JS_ResetInterruptCallback")
 }
 #[unsafe(export_name = "_Z27JS_RequestInterruptCallbackP9JSContext")]
-pub unsafe extern "C" fn s718(_: *mut root::JSContext)  {
+pub unsafe extern "C" fn s699(_: *mut root::JSContext)  {
     crate::missing("JS_RequestInterruptCallback")
 }
 #[unsafe(export_name = "_Z34JS_RequestInterruptCallbackCanWaitP9JSContext")]
-pub unsafe extern "C" fn s719(_: *mut root::JSContext)  {
+pub unsafe extern "C" fn s700(_: *mut root::JSContext)  {
     crate::missing("JS_RequestInterruptCallbackCanWait")
 }
 #[unsafe(export_name = "_Z9JS_mallocP9JSContextm")]
-pub unsafe extern "C" fn s720(_: *mut root::JSContext, _: usize) -> *mut ::std::os::raw::c_void {
+pub unsafe extern "C" fn s701(_: *mut root::JSContext, _: usize) -> *mut ::std::os::raw::c_void {
     crate::missing("JS_malloc")
 }
 #[unsafe(export_name = "_Z10JS_reallocP9JSContextPvmm")]
-pub unsafe extern "C" fn s721(_: *mut root::JSContext, _: *mut ::std::os::raw::c_void, _: usize, _: usize) -> *mut ::std::os::raw::c_void {
+pub unsafe extern "C" fn s702(_: *mut root::JSContext, _: *mut ::std::os::raw::c_void, _: usize, _: usize) -> *mut ::std::os::raw::c_void {
     crate::missing("JS_realloc")
 }
 #[unsafe(export_name = "_Z7JS_freeP9JSContextPv")]
-pub unsafe extern "C" fn s722(_: *mut root::JSContext, _: *mut ::std::os::raw::c_void)  {
+pub unsafe extern "C" fn s703(_: *mut root::JSContext, _: *mut ::std::os::raw::c_void)  {
     crate::missing("JS_free")
 }
 #[unsafe(export_name = "_Z16JS_string_mallocP9JSContextm")]
-pub unsafe extern "C" fn s723(_: *mut root::JSContext, _: usize) -> *mut ::std::os::raw::c_void {
+pub unsafe extern "C" fn s704(_: *mut root::JSContext, _: usize) -> *mut ::std::os::raw::c_void {
     crate::missing("JS_string_malloc")
 }
 #[unsafe(export_name = "_Z17JS_string_reallocP9JSContextPvmm")]
-pub unsafe extern "C" fn s724(_: *mut root::JSContext, _: *mut ::std::os::raw::c_void, _: usize, _: usize) -> *mut ::std::os::raw::c_void {
+pub unsafe extern "C" fn s705(_: *mut root::JSContext, _: *mut ::std::os::raw::c_void, _: usize, _: usize) -> *mut ::std::os::raw::c_void {
     crate::missing("JS_string_realloc")
 }
 #[unsafe(export_name = "_Z14JS_string_freeP9JSContextPv")]
-pub unsafe extern "C" fn s725(_: *mut root::JSContext, _: *mut ::std::os::raw::c_void)  {
+pub unsafe extern "C" fn s706(_: *mut root::JSContext, _: *mut ::std::os::raw::c_void)  {
     crate::missing("JS_string_free")
 }
 #[unsafe(export_name = "_Z17JS_HoldPrincipalsP12JSPrincipals")]
-pub unsafe extern "C" fn s726(_: *mut root::JSPrincipals)  {
+pub unsafe extern "C" fn s707(_: *mut root::JSPrincipals)  {
     crate::missing("JS_HoldPrincipals")
 }
 #[unsafe(export_name = "_Z17JS_DropPrincipalsP9JSContextP12JSPrincipals")]
-pub unsafe extern "C" fn s727(_: *mut root::JSContext, _: *mut root::JSPrincipals)  {
+pub unsafe extern "C" fn s708(_: *mut root::JSContext, _: *mut root::JSPrincipals)  {
     crate::missing("JS_DropPrincipals")
 }
 #[unsafe(export_name = "_Z23JS_GetSecurityCallbacksP9JSContext")]
-pub unsafe extern "C" fn s728(_: *mut root::JSContext) -> *const root::JSSecurityCallbacks {
+pub unsafe extern "C" fn s709(_: *mut root::JSContext) -> *const root::JSSecurityCallbacks {
     crate::missing("JS_GetSecurityCallbacks")
 }
 #[unsafe(export_name = "_Z23JS_SetTrustedPrincipalsP9JSContextP12JSPrincipals")]
-pub unsafe extern "C" fn s729(_: *mut root::JSContext, _: *mut root::JSPrincipals)  {
+pub unsafe extern "C" fn s710(_: *mut root::JSContext, _: *mut root::JSPrincipals)  {
     crate::missing("JS_SetTrustedPrincipals")
 }
 #[unsafe(export_name = "_Z21JS_DefinePropertyByIdP9JSContextN2JS6HandleIP8JSObjectEENS2_INS1_11PropertyKeyEEENS2_IP8JSStringEEj")]
-pub unsafe extern "C" fn s730(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::jsid>, _: root::JS::Handle<*mut root::JSString>, _: ::std::os::raw::c_uint) -> bool {
+pub unsafe extern "C" fn s711(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::jsid>, _: root::JS::Handle<*mut root::JSString>, _: ::std::os::raw::c_uint) -> bool {
     crate::missing("JS_DefinePropertyById6")
 }
 #[unsafe(export_name = "_Z21JS_DefinePropertyByIdP9JSContextN2JS6HandleIP8JSObjectEENS2_INS1_11PropertyKeyEEEij")]
-pub unsafe extern "C" fn s731(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::jsid>, _: i32, _: ::std::os::raw::c_uint) -> bool {
+pub unsafe extern "C" fn s712(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::jsid>, _: i32, _: ::std::os::raw::c_uint) -> bool {
     crate::missing("JS_DefinePropertyById7")
 }
 #[unsafe(export_name = "_Z21JS_DefinePropertyByIdP9JSContextN2JS6HandleIP8JSObjectEENS2_INS1_11PropertyKeyEEEjj")]
-pub unsafe extern "C" fn s732(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::jsid>, _: u32, _: ::std::os::raw::c_uint) -> bool {
+pub unsafe extern "C" fn s713(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::jsid>, _: u32, _: ::std::os::raw::c_uint) -> bool {
     crate::missing("JS_DefinePropertyById8")
 }
 #[unsafe(export_name = "_Z21JS_DefinePropertyByIdP9JSContextN2JS6HandleIP8JSObjectEENS2_INS1_11PropertyKeyEEEdj")]
-pub unsafe extern "C" fn s733(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::jsid>, _: f64, _: ::std::os::raw::c_uint) -> bool {
+pub unsafe extern "C" fn s714(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::jsid>, _: f64, _: ::std::os::raw::c_uint) -> bool {
     crate::missing("JS_DefinePropertyById9")
 }
 #[unsafe(export_name = "_Z17JS_DefinePropertyP9JSContextN2JS6HandleIP8JSObjectEEPKcjj")]
-pub unsafe extern "C" fn s734(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const ::std::os::raw::c_char, _: u32, _: ::std::os::raw::c_uint) -> bool {
+pub unsafe extern "C" fn s715(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const ::std::os::raw::c_char, _: u32, _: ::std::os::raw::c_uint) -> bool {
     crate::missing("JS_DefineProperty6")
 }
 #[unsafe(export_name = "_Z17JS_DefinePropertyP9JSContextN2JS6HandleIP8JSObjectEEPKcdj")]
-pub unsafe extern "C" fn s735(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const ::std::os::raw::c_char, _: f64, _: ::std::os::raw::c_uint) -> bool {
+pub unsafe extern "C" fn s716(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const ::std::os::raw::c_char, _: f64, _: ::std::os::raw::c_uint) -> bool {
     crate::missing("JS_DefineProperty7")
 }
 #[unsafe(export_name = "_Z19JS_DefineUCPropertyP9JSContextN2JS6HandleIP8JSObjectEEPKDsmNS2_INS1_18PropertyDescriptorEEERNS1_14ObjectOpResultE")]
-pub unsafe extern "C" fn s736(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: root::JS::Handle<root::JS::PropertyDescriptor>, _: *mut root::JS::ObjectOpResult) -> bool {
+pub unsafe extern "C" fn s717(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: root::JS::Handle<root::JS::PropertyDescriptor>, _: *mut root::JS::ObjectOpResult) -> bool {
     crate::missing("JS_DefineUCProperty")
 }
 #[unsafe(export_name = "_Z19JS_DefineUCPropertyP9JSContextN2JS6HandleIP8JSObjectEEPKDsmNS2_INS1_18PropertyDescriptorEEE")]
-pub unsafe extern "C" fn s737(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: root::JS::Handle<root::JS::PropertyDescriptor>) -> bool {
+pub unsafe extern "C" fn s718(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: root::JS::Handle<root::JS::PropertyDescriptor>) -> bool {
     crate::missing("JS_DefineUCProperty1")
 }
 #[unsafe(export_name = "_Z19JS_DefineUCPropertyP9JSContextN2JS6HandleIP8JSObjectEEPKDsmNS2_INS1_5ValueEEEj")]
-pub unsafe extern "C" fn s738(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: root::JS::Handle<root::JS::Value>, _: ::std::os::raw::c_uint) -> bool {
+pub unsafe extern "C" fn s719(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: root::JS::Handle<root::JS::Value>, _: ::std::os::raw::c_uint) -> bool {
     crate::missing("JS_DefineUCProperty2")
 }
 #[unsafe(export_name = "_Z19JS_DefineUCPropertyP9JSContextN2JS6HandleIP8JSObjectEEPKDsmS5_S5_j")]
-pub unsafe extern "C" fn s739(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<*mut root::JSObject>, _: ::std::os::raw::c_uint) -> bool {
+pub unsafe extern "C" fn s720(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<*mut root::JSObject>, _: ::std::os::raw::c_uint) -> bool {
     crate::missing("JS_DefineUCProperty3")
 }
 #[unsafe(export_name = "_Z19JS_DefineUCPropertyP9JSContextN2JS6HandleIP8JSObjectEEPKDsmS5_j")]
-pub unsafe extern "C" fn s740(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: root::JS::Handle<*mut root::JSObject>, _: ::std::os::raw::c_uint) -> bool {
+pub unsafe extern "C" fn s721(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: root::JS::Handle<*mut root::JSObject>, _: ::std::os::raw::c_uint) -> bool {
     crate::missing("JS_DefineUCProperty4")
 }
 #[unsafe(export_name = "_Z19JS_DefineUCPropertyP9JSContextN2JS6HandleIP8JSObjectEEPKDsmNS2_IP8JSStringEEj")]
-pub unsafe extern "C" fn s741(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: root::JS::Handle<*mut root::JSString>, _: ::std::os::raw::c_uint) -> bool {
+pub unsafe extern "C" fn s722(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: root::JS::Handle<*mut root::JSString>, _: ::std::os::raw::c_uint) -> bool {
     crate::missing("JS_DefineUCProperty5")
 }
 #[unsafe(export_name = "_Z19JS_DefineUCPropertyP9JSContextN2JS6HandleIP8JSObjectEEPKDsmij")]
-pub unsafe extern "C" fn s742(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: i32, _: ::std::os::raw::c_uint) -> bool {
+pub unsafe extern "C" fn s723(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: i32, _: ::std::os::raw::c_uint) -> bool {
     crate::missing("JS_DefineUCProperty6")
 }
 #[unsafe(export_name = "_Z19JS_DefineUCPropertyP9JSContextN2JS6HandleIP8JSObjectEEPKDsmjj")]
-pub unsafe extern "C" fn s743(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: u32, _: ::std::os::raw::c_uint) -> bool {
+pub unsafe extern "C" fn s724(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: u32, _: ::std::os::raw::c_uint) -> bool {
     crate::missing("JS_DefineUCProperty7")
 }
 #[unsafe(export_name = "_Z19JS_DefineUCPropertyP9JSContextN2JS6HandleIP8JSObjectEEPKDsmdj")]
-pub unsafe extern "C" fn s744(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: f64, _: ::std::os::raw::c_uint) -> bool {
+pub unsafe extern "C" fn s725(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: f64, _: ::std::os::raw::c_uint) -> bool {
     crate::missing("JS_DefineUCProperty8")
 }
 #[unsafe(export_name = "_Z16JS_DefineElementP9JSContextN2JS6HandleIP8JSObjectEEjS5_S5_j")]
-pub unsafe extern "C" fn s745(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<*mut root::JSObject>, _: ::std::os::raw::c_uint) -> bool {
+pub unsafe extern "C" fn s726(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<*mut root::JSObject>, _: ::std::os::raw::c_uint) -> bool {
     crate::missing("JS_DefineElement1")
 }
 #[unsafe(export_name = "_Z16JS_DefineElementP9JSContextN2JS6HandleIP8JSObjectEEjS5_j")]
-pub unsafe extern "C" fn s746(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: root::JS::Handle<*mut root::JSObject>, _: ::std::os::raw::c_uint) -> bool {
+pub unsafe extern "C" fn s727(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: root::JS::Handle<*mut root::JSObject>, _: ::std::os::raw::c_uint) -> bool {
     crate::missing("JS_DefineElement2")
 }
 #[unsafe(export_name = "_Z16JS_DefineElementP9JSContextN2JS6HandleIP8JSObjectEEjNS2_IP8JSStringEEj")]
-pub unsafe extern "C" fn s747(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: root::JS::Handle<*mut root::JSString>, _: ::std::os::raw::c_uint) -> bool {
+pub unsafe extern "C" fn s728(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: root::JS::Handle<*mut root::JSString>, _: ::std::os::raw::c_uint) -> bool {
     crate::missing("JS_DefineElement3")
 }
 #[unsafe(export_name = "_Z16JS_DefineElementP9JSContextN2JS6HandleIP8JSObjectEEjij")]
-pub unsafe extern "C" fn s748(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: i32, _: ::std::os::raw::c_uint) -> bool {
+pub unsafe extern "C" fn s729(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: i32, _: ::std::os::raw::c_uint) -> bool {
     crate::missing("JS_DefineElement4")
 }
 #[unsafe(export_name = "_Z16JS_DefineElementP9JSContextN2JS6HandleIP8JSObjectEEjjj")]
-pub unsafe extern "C" fn s749(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: u32, _: ::std::os::raw::c_uint) -> bool {
+pub unsafe extern "C" fn s730(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: u32, _: ::std::os::raw::c_uint) -> bool {
     crate::missing("JS_DefineElement5")
 }
 #[unsafe(export_name = "_Z16JS_DefineElementP9JSContextN2JS6HandleIP8JSObjectEEjdj")]
-pub unsafe extern "C" fn s750(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: f64, _: ::std::os::raw::c_uint) -> bool {
+pub unsafe extern "C" fn s731(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: f64, _: ::std::os::raw::c_uint) -> bool {
     crate::missing("JS_DefineElement6")
 }
 #[unsafe(export_name = "_Z16JS_HasUCPropertyP9JSContextN2JS6HandleIP8JSObjectEEPKDsmPb")]
-pub unsafe extern "C" fn s751(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: *mut bool) -> bool {
+pub unsafe extern "C" fn s732(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: *mut bool) -> bool {
     crate::missing("JS_HasUCProperty")
 }
 #[unsafe(export_name = "_Z13JS_HasElementP9JSContextN2JS6HandleIP8JSObjectEEjPb")]
-pub unsafe extern "C" fn s752(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: *mut bool) -> bool {
+pub unsafe extern "C" fn s733(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: *mut bool) -> bool {
     crate::missing("JS_HasElement")
 }
 #[unsafe(export_name = "_Z22JS_ForwardGetElementToP9JSContextN2JS6HandleIP8JSObjectEEjS5_NS1_13MutableHandleINS1_5ValueEEE")]
-pub unsafe extern "C" fn s753(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::MutableHandleValue) -> bool {
+pub unsafe extern "C" fn s734(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::MutableHandleValue) -> bool {
     crate::missing("JS_ForwardGetElementTo")
 }
 #[unsafe(export_name = "_Z16JS_GetUCPropertyP9JSContextN2JS6HandleIP8JSObjectEEPKDsmNS1_13MutableHandleINS1_5ValueEEE")]
-pub unsafe extern "C" fn s754(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: root::JS::MutableHandleValue) -> bool {
+pub unsafe extern "C" fn s735(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: root::JS::MutableHandleValue) -> bool {
     crate::missing("JS_GetUCProperty")
 }
 #[unsafe(export_name = "_Z23JS_ForwardSetPropertyToP9JSContextN2JS6HandleIP8JSObjectEENS2_INS1_11PropertyKeyEEENS2_INS1_5ValueEEES9_RNS1_14ObjectOpResultE")]
-pub unsafe extern "C" fn s755(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::jsid>, _: root::JS::Handle<root::JS::Value>, _: root::JS::Handle<root::JS::Value>, _: *mut root::JS::ObjectOpResult) -> bool {
+pub unsafe extern "C" fn s736(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::jsid>, _: root::JS::Handle<root::JS::Value>, _: root::JS::Handle<root::JS::Value>, _: *mut root::JS::ObjectOpResult) -> bool {
     crate::missing("JS_ForwardSetPropertyTo")
 }
 #[unsafe(export_name = "_Z16JS_SetUCPropertyP9JSContextN2JS6HandleIP8JSObjectEEPKDsmNS2_INS1_5ValueEEE")]
-pub unsafe extern "C" fn s756(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: root::JS::Handle<root::JS::Value>) -> bool {
+pub unsafe extern "C" fn s737(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: root::JS::Handle<root::JS::Value>) -> bool {
     crate::missing("JS_SetUCProperty")
 }
 #[unsafe(export_name = "_Z17JS_DeletePropertyP9JSContextN2JS6HandleIP8JSObjectEEPKcRNS1_14ObjectOpResultE")]
-pub unsafe extern "C" fn s757(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const ::std::os::raw::c_char, _: *mut root::JS::ObjectOpResult) -> bool {
+pub unsafe extern "C" fn s738(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const ::std::os::raw::c_char, _: *mut root::JS::ObjectOpResult) -> bool {
     crate::missing("JS_DeleteProperty")
 }
 #[unsafe(export_name = "_Z19JS_DeleteUCPropertyP9JSContextN2JS6HandleIP8JSObjectEEPKDsmRNS1_14ObjectOpResultE")]
-pub unsafe extern "C" fn s758(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: *mut root::JS::ObjectOpResult) -> bool {
+pub unsafe extern "C" fn s739(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: *mut root::JS::ObjectOpResult) -> bool {
     crate::missing("JS_DeleteUCProperty")
 }
 #[unsafe(export_name = "_Z16JS_DeleteElementP9JSContextN2JS6HandleIP8JSObjectEEjRNS1_14ObjectOpResultE")]
-pub unsafe extern "C" fn s759(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: *mut root::JS::ObjectOpResult) -> bool {
+pub unsafe extern "C" fn s740(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: *mut root::JS::ObjectOpResult) -> bool {
     crate::missing("JS_DeleteElement")
 }
 #[unsafe(export_name = "_Z21JS_DeletePropertyByIdP9JSContextN2JS6HandleIP8JSObjectEENS2_INS1_11PropertyKeyEEE")]
-pub unsafe extern "C" fn s760(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::jsid>) -> bool {
+pub unsafe extern "C" fn s741(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::jsid>) -> bool {
     crate::missing("JS_DeletePropertyById1")
 }
 #[unsafe(export_name = "_Z17JS_DeletePropertyP9JSContextN2JS6HandleIP8JSObjectEEPKc")]
-pub unsafe extern "C" fn s761(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const ::std::os::raw::c_char) -> bool {
+pub unsafe extern "C" fn s742(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const ::std::os::raw::c_char) -> bool {
     crate::missing("JS_DeleteProperty1")
 }
 #[unsafe(export_name = "_Z16JS_DeleteElementP9JSContextN2JS6HandleIP8JSObjectEEj")]
-pub unsafe extern "C" fn s762(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32) -> bool {
+pub unsafe extern "C" fn s743(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32) -> bool {
     crate::missing("JS_DeleteElement1")
 }
 #[unsafe(export_name = "_Z12JS_EnumerateP9JSContextN2JS6HandleIP8JSObjectEENS1_13MutableHandleINS1_8GCVectorINS1_11PropertyKeyELm0EN2js15TempAllocPolicyEEEEE")]
-pub unsafe extern "C" fn s763(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::MutableHandle<root::JS::IdVector>) -> bool {
+pub unsafe extern "C" fn s744(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::MutableHandle<root::JS::IdVector>) -> bool {
     crate::missing("JS_Enumerate")
 }
 #[unsafe(export_name = "_Z15JS_DefineObjectP9JSContextN2JS6HandleIP8JSObjectEEPKcPK7JSClassj")]
-pub unsafe extern "C" fn s764(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const ::std::os::raw::c_char, _: *const root::JSClass, _: ::std::os::raw::c_uint) -> *mut root::JSObject {
+pub unsafe extern "C" fn s745(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const ::std::os::raw::c_char, _: *const root::JSClass, _: ::std::os::raw::c_uint) -> *mut root::JSObject {
     crate::missing("JS_DefineObject")
 }
 #[unsafe(export_name = "_Z28JS_AlreadyHasOwnPropertyByIdP9JSContextN2JS6HandleIP8JSObjectEENS2_INS1_11PropertyKeyEEEPb")]
-pub unsafe extern "C" fn s765(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::jsid>, _: *mut bool) -> bool {
+pub unsafe extern "C" fn s746(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::jsid>, _: *mut bool) -> bool {
     crate::missing("JS_AlreadyHasOwnPropertyById")
 }
 #[unsafe(export_name = "_Z24JS_AlreadyHasOwnPropertyP9JSContextN2JS6HandleIP8JSObjectEEPKcPb")]
-pub unsafe extern "C" fn s766(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const ::std::os::raw::c_char, _: *mut bool) -> bool {
+pub unsafe extern "C" fn s747(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const ::std::os::raw::c_char, _: *mut bool) -> bool {
     crate::missing("JS_AlreadyHasOwnProperty")
 }
 #[unsafe(export_name = "_Z26JS_AlreadyHasOwnUCPropertyP9JSContextN2JS6HandleIP8JSObjectEEPKDsmPb")]
-pub unsafe extern "C" fn s767(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: *mut bool) -> bool {
+pub unsafe extern "C" fn s748(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: *mut bool) -> bool {
     crate::missing("JS_AlreadyHasOwnUCProperty")
 }
 #[unsafe(export_name = "_Z23JS_AlreadyHasOwnElementP9JSContextN2JS6HandleIP8JSObjectEEjPb")]
-pub unsafe extern "C" fn s768(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: *mut bool) -> bool {
+pub unsafe extern "C" fn s749(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: u32, _: *mut bool) -> bool {
     crate::missing("JS_AlreadyHasOwnElement")
 }
 #[unsafe(export_name = "_Z17JS_DefineFunctionP9JSContextN2JS6HandleIP8JSObjectEEPKcPFbS0_jPNS1_5ValueEEjj")]
-pub unsafe extern "C" fn s769(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const ::std::os::raw::c_char, _: root::JSNative, _: ::std::os::raw::c_uint, _: ::std::os::raw::c_uint) -> *mut root::JSFunction {
+pub unsafe extern "C" fn s750(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const ::std::os::raw::c_char, _: root::JSNative, _: ::std::os::raw::c_uint, _: ::std::os::raw::c_uint) -> *mut root::JSFunction {
     crate::missing("JS_DefineFunction")
 }
 #[unsafe(export_name = "_Z19JS_DefineUCFunctionP9JSContextN2JS6HandleIP8JSObjectEEPKDsmPFbS0_jPNS1_5ValueEEjj")]
-pub unsafe extern "C" fn s770(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: root::JSNative, _: ::std::os::raw::c_uint, _: ::std::os::raw::c_uint) -> *mut root::JSFunction {
+pub unsafe extern "C" fn s751(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const u16, _: usize, _: root::JSNative, _: ::std::os::raw::c_uint, _: ::std::os::raw::c_uint) -> *mut root::JSFunction {
     crate::missing("JS_DefineUCFunction")
 }
 #[unsafe(export_name = "_Z21JS_DefineFunctionByIdP9JSContextN2JS6HandleIP8JSObjectEENS2_INS1_11PropertyKeyEEEPFbS0_jPNS1_5ValueEEjj")]
-pub unsafe extern "C" fn s771(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::jsid>, _: root::JSNative, _: ::std::os::raw::c_uint, _: ::std::os::raw::c_uint) -> *mut root::JSFunction {
+pub unsafe extern "C" fn s752(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::jsid>, _: root::JSNative, _: ::std::os::raw::c_uint, _: ::std::os::raw::c_uint) -> *mut root::JSFunction {
     crate::missing("JS_DefineFunctionById")
 }
 #[unsafe(export_name = "_Z22JS_IterateCompartmentsP9JSContextPvPFN2JS21CompartmentIterResultES0_S1_PNS2_11CompartmentEE")]
-pub unsafe extern "C" fn s772(_: *mut root::JSContext, _: *mut ::std::os::raw::c_void, _: root::JSIterateCompartmentCallback)  {
+pub unsafe extern "C" fn s753(_: *mut root::JSContext, _: *mut ::std::os::raw::c_void, _: root::JSIterateCompartmentCallback)  {
     crate::missing("JS_IterateCompartments")
 }
 #[unsafe(export_name = "_Z28JS_IterateCompartmentsInZoneP9JSContextPN2JS4ZoneEPvPFNS1_21CompartmentIterResultES0_S4_PNS1_11CompartmentEE")]
-pub unsafe extern "C" fn s773(_: *mut root::JSContext, _: *mut root::JS::Zone, _: *mut ::std::os::raw::c_void, _: root::JSIterateCompartmentCallback)  {
+pub unsafe extern "C" fn s754(_: *mut root::JSContext, _: *mut root::JS::Zone, _: *mut ::std::os::raw::c_void, _: root::JSIterateCompartmentCallback)  {
     crate::missing("JS_IterateCompartmentsInZone")
 }
 #[unsafe(export_name = "_Z23JS_AtomizeAndPinStringNP9JSContextPKcm")]
-pub unsafe extern "C" fn s774(_: *mut root::JSContext, _: *const ::std::os::raw::c_char, _: usize) -> *mut root::JSString {
+pub unsafe extern "C" fn s755(_: *mut root::JSContext, _: *const ::std::os::raw::c_char, _: usize) -> *mut root::JSString {
     crate::missing("JS_AtomizeAndPinStringN")
 }
 #[unsafe(export_name = "_Z19JS_NewUCStringCopyZP9JSContextPKDs")]
-pub unsafe extern "C" fn s775(_: *mut root::JSContext, _: *const u16) -> *mut root::JSString {
+pub unsafe extern "C" fn s756(_: *mut root::JSContext, _: *const u16) -> *mut root::JSString {
     crate::missing("JS_NewUCStringCopyZ")
 }
 #[unsafe(export_name = "_Z19JS_AtomizeUCStringNP9JSContextPKDsm")]
-pub unsafe extern "C" fn s776(_: *mut root::JSContext, _: *const u16, _: usize) -> *mut root::JSString {
+pub unsafe extern "C" fn s757(_: *mut root::JSContext, _: *const u16, _: usize) -> *mut root::JSString {
     crate::missing("JS_AtomizeUCStringN")
 }
 #[unsafe(export_name = "_Z18JS_AtomizeUCStringP9JSContextPKDs")]
-pub unsafe extern "C" fn s777(_: *mut root::JSContext, _: *const u16) -> *mut root::JSString {
+pub unsafe extern "C" fn s758(_: *mut root::JSContext, _: *const u16) -> *mut root::JSString {
     crate::missing("JS_AtomizeUCString")
 }
 #[unsafe(export_name = "_Z20JS_StringEqualsAsciiP9JSContextP8JSStringPKcmPb")]
-pub unsafe extern "C" fn s778(_: *mut root::JSContext, _: *mut root::JSString, _: *const ::std::os::raw::c_char, _: usize, _: *mut bool) -> bool {
+pub unsafe extern "C" fn s759(_: *mut root::JSContext, _: *mut root::JSString, _: *const ::std::os::raw::c_char, _: usize, _: *mut bool) -> bool {
     crate::missing("JS_StringEqualsAscii1")
 }
 #[unsafe(export_name = "_Z19JS_PutEscapedStringP9JSContextPcmP8JSStringc")]
-pub unsafe extern "C" fn s779(_: *mut root::JSContext, _: *mut ::std::os::raw::c_char, _: usize, _: *mut root::JSString, _: ::std::os::raw::c_char) -> usize {
+pub unsafe extern "C" fn s760(_: *mut root::JSContext, _: *mut ::std::os::raw::c_char, _: usize, _: *mut root::JSString, _: ::std::os::raw::c_char) -> usize {
     crate::missing("JS_PutEscapedString")
 }
 #[unsafe(export_name = "_Z17JS_StringIsLinearP8JSString")]
-pub unsafe extern "C" fn s780(_: *mut root::JSString) -> bool {
+pub unsafe extern "C" fn s761(_: *mut root::JSString) -> bool {
     crate::missing("JS_StringIsLinear")
 }
 #[unsafe(export_name = "_Z32JS_GetTwoByteExternalStringCharsP8JSString")]
-pub unsafe extern "C" fn s781(_: *mut root::JSString) -> *const u16 {
+pub unsafe extern "C" fn s762(_: *mut root::JSString) -> *const u16 {
     crate::missing("JS_GetTwoByteExternalStringChars")
 }
 #[unsafe(export_name = "_Z18JS_CopyStringCharsP9JSContextRKN7mozilla5RangeIDsEEP8JSString")]
-pub unsafe extern "C" fn s782(_: *mut root::JSContext, _: *const root::mozilla::Range<u16>, _: *mut root::JSString) -> bool {
+pub unsafe extern "C" fn s763(_: *mut root::JSContext, _: *const root::mozilla::Range<u16>, _: *mut root::JSString) -> bool {
     crate::missing("JS_CopyStringChars")
 }
 #[unsafe(export_name = "_Z19JS_CopyStringCharsZP9JSContextP8JSString")]
-pub unsafe extern "C" fn s783(_: *mut root::JSContext, _: *mut root::JSString) -> root::JS::UniqueTwoByteChars {
+pub unsafe extern "C" fn s764(_: *mut root::JSContext, _: *mut root::JSString) -> root::JS::UniqueTwoByteChars {
     crate::missing("JS_CopyStringCharsZ")
 }
 #[unsafe(export_name = "_Z26JS_LinearStringEqualsAsciiP14JSLinearStringPKc")]
-pub unsafe extern "C" fn s784(_: *mut root::JSLinearString, _: *const ::std::os::raw::c_char) -> bool {
+pub unsafe extern "C" fn s765(_: *mut root::JSLinearString, _: *const ::std::os::raw::c_char) -> bool {
     crate::missing("JS_LinearStringEqualsAscii")
 }
 #[unsafe(export_name = "_Z26JS_LinearStringEqualsAsciiP14JSLinearStringPKcm")]
-pub unsafe extern "C" fn s785(_: *mut root::JSLinearString, _: *const ::std::os::raw::c_char, _: usize) -> bool {
+pub unsafe extern "C" fn s766(_: *mut root::JSLinearString, _: *const ::std::os::raw::c_char, _: usize) -> bool {
     crate::missing("JS_LinearStringEqualsAscii1")
 }
 #[unsafe(export_name = "_Z25JS_PutEscapedLinearStringPcmP14JSLinearStringc")]
-pub unsafe extern "C" fn s786(_: *mut ::std::os::raw::c_char, _: usize, _: *mut root::JSLinearString, _: ::std::os::raw::c_char) -> usize {
+pub unsafe extern "C" fn s767(_: *mut ::std::os::raw::c_char, _: usize, _: *mut root::JSLinearString, _: ::std::os::raw::c_char) -> usize {
     crate::missing("JS_PutEscapedLinearString")
 }
 #[unsafe(export_name = "_Z21JS_NewDependentStringP9JSContextN2JS6HandleIP8JSStringEEmm")]
-pub unsafe extern "C" fn s787(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSString>, _: usize, _: usize) -> *mut root::JSString {
+pub unsafe extern "C" fn s768(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSString>, _: usize, _: usize) -> *mut root::JSString {
     crate::missing("JS_NewDependentString")
 }
 #[unsafe(export_name = "_Z14JS_DecodeBytesP9JSContextPKcmPDsPm")]
-pub unsafe extern "C" fn s788(_: *mut root::JSContext, _: *const ::std::os::raw::c_char, _: usize, _: *mut u16, _: *mut usize) -> bool {
+pub unsafe extern "C" fn s769(_: *mut root::JSContext, _: *const ::std::os::raw::c_char, _: usize, _: *mut u16, _: *mut usize) -> bool {
     crate::missing("JS_DecodeBytes")
 }
 #[unsafe(export_name = "_Z26JS_GetStringEncodingLengthP9JSContextP8JSString")]
-pub unsafe extern "C" fn s789(_: *mut root::JSContext, _: *mut root::JSString) -> usize {
+pub unsafe extern "C" fn s770(_: *mut root::JSContext, _: *mut root::JSString) -> usize {
     crate::missing("JS_GetStringEncodingLength")
 }
 #[unsafe(export_name = "_Z23JS_EncodeStringToBufferP9JSContextP8JSStringPcm")]
-pub unsafe extern "C" fn s790(_: *mut root::JSContext, _: *mut root::JSString, _: *mut ::std::os::raw::c_char, _: usize) -> bool {
+pub unsafe extern "C" fn s771(_: *mut root::JSContext, _: *mut root::JSString, _: *mut ::std::os::raw::c_char, _: usize) -> bool {
     crate::missing("JS_EncodeStringToBuffer")
 }
 #[unsafe(export_name = "_Z25JS_SetDestroyZoneCallbackP9JSContextPFvPN2JS9GCContextEPNS1_4ZoneEE")]
-pub unsafe extern "C" fn s791(_: *mut root::JSContext, _: root::JSDestroyZoneCallback)  {
+pub unsafe extern "C" fn s772(_: *mut root::JSContext, _: root::JSDestroyZoneCallback)  {
     
 }
 #[unsafe(export_name = "_Z32JS_SetDestroyCompartmentCallbackP9JSContextPFvPN2JS9GCContextEPNS1_11CompartmentEE")]
-pub unsafe extern "C" fn s792(_: *mut root::JSContext, _: root::JSDestroyCompartmentCallback)  {
+pub unsafe extern "C" fn s773(_: *mut root::JSContext, _: root::JSDestroyCompartmentCallback)  {
     
 }
 #[unsafe(export_name = "_Z44JS_SetSizeOfIncludingThisCompartmentCallbackP9JSContextPFmPFmPKvEPN2JS11CompartmentEE")]
-pub unsafe extern "C" fn s793(_: *mut root::JSContext, _: root::JSSizeOfIncludingThisCompartmentCallback)  {
+pub unsafe extern "C" fn s774(_: *mut root::JSContext, _: root::JSSizeOfIncludingThisCompartmentCallback)  {
     
 }
 #[unsafe(export_name = "_Z24JS_SetCompartmentPrivatePN2JS11CompartmentEPv")]
-pub unsafe extern "C" fn s794(_: *mut root::JS::Compartment, _: *mut ::std::os::raw::c_void)  {
+pub unsafe extern "C" fn s775(_: *mut root::JS::Compartment, _: *mut ::std::os::raw::c_void)  {
     crate::missing("JS_SetCompartmentPrivate")
 }
 #[unsafe(export_name = "_Z24JS_GetCompartmentPrivatePN2JS11CompartmentE")]
-pub unsafe extern "C" fn s795(_: *mut root::JS::Compartment) -> *mut ::std::os::raw::c_void {
+pub unsafe extern "C" fn s776(_: *mut root::JS::Compartment) -> *mut ::std::os::raw::c_void {
     crate::missing("JS_GetCompartmentPrivate")
 }
 #[unsafe(export_name = "_Z18JS_SetZoneUserDataPN2JS4ZoneEPv")]
-pub unsafe extern "C" fn s796(_: *mut root::JS::Zone, _: *mut ::std::os::raw::c_void)  {
+pub unsafe extern "C" fn s777(_: *mut root::JS::Zone, _: *mut ::std::os::raw::c_void)  {
     crate::missing("JS_SetZoneUserData")
 }
 #[unsafe(export_name = "_Z18JS_GetZoneUserDataPN2JS4ZoneE")]
-pub unsafe extern "C" fn s797(_: *mut root::JS::Zone) -> *mut ::std::os::raw::c_void {
+pub unsafe extern "C" fn s778(_: *mut root::JS::Zone) -> *mut ::std::os::raw::c_void {
     crate::missing("JS_GetZoneUserData")
 }
 #[unsafe(export_name = "_Z34JS_RefreshCrossCompartmentWrappersP9JSContextN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s798(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> bool {
+pub unsafe extern "C" fn s779(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> bool {
     crate::missing("JS_RefreshCrossCompartmentWrappers")
 }
 #[unsafe(export_name = "_Z22JS_StringHasBeenPinnedP9JSContextP8JSString")]
-pub unsafe extern "C" fn s799(_: *mut root::JSContext, _: *mut root::JSString) -> bool {
+pub unsafe extern "C" fn s780(_: *mut root::JSContext, _: *mut root::JSString) -> bool {
     crate::missing("JS_StringHasBeenPinned")
 }
 #[unsafe(export_name = "_Z6JS_Nowv")]
-pub unsafe extern "C" fn s800() -> i64 {
+pub unsafe extern "C" fn s781() -> i64 {
     crate::missing("JS_Now")
 }
 #[unsafe(export_name = "_Z16JS_ValueToObjectP9JSContextN2JS6HandleINS1_5ValueEEENS1_13MutableHandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s801(_: *mut root::JSContext, _: root::JS::HandleValue, _: root::JS::MutableHandleObject) -> bool {
+pub unsafe extern "C" fn s782(_: *mut root::JSContext, _: root::JS::HandleValue, _: root::JS::MutableHandleObject) -> bool {
     crate::missing("JS_ValueToObject")
 }
 #[unsafe(export_name = "_Z18JS_ValueToFunctionP9JSContextN2JS6HandleINS1_5ValueEEE")]
-pub unsafe extern "C" fn s802(_: *mut root::JSContext, _: root::JS::HandleValue) -> *mut root::JSFunction {
+pub unsafe extern "C" fn s783(_: *mut root::JSContext, _: root::JS::HandleValue) -> *mut root::JSFunction {
     crate::missing("JS_ValueToFunction")
 }
 #[unsafe(export_name = "_Z21JS_ValueToConstructorP9JSContextN2JS6HandleINS1_5ValueEEE")]
-pub unsafe extern "C" fn s803(_: *mut root::JSContext, _: root::JS::HandleValue) -> *mut root::JSFunction {
+pub unsafe extern "C" fn s784(_: *mut root::JSContext, _: root::JS::HandleValue) -> *mut root::JSFunction {
     crate::missing("JS_ValueToConstructor")
 }
 #[unsafe(export_name = "_Z16JS_ValueToSourceP9JSContextN2JS6HandleINS1_5ValueEEE")]
-pub unsafe extern "C" fn s804(_: *mut root::JSContext, _: root::JS::Handle<root::JS::Value>) -> *mut root::JSString {
+pub unsafe extern "C" fn s785(_: *mut root::JSContext, _: root::JS::Handle<root::JS::Value>) -> *mut root::JSString {
     crate::missing("JS_ValueToSource")
 }
 #[unsafe(export_name = "_Z16JS_DoubleIsInt32dPi")]
-pub unsafe extern "C" fn s805(_: f64, _: *mut i32) -> bool {
+pub unsafe extern "C" fn s786(_: f64, _: *mut i32) -> bool {
     crate::missing("JS_DoubleIsInt32")
 }
 #[unsafe(export_name = "_Z24JS_IsBuiltinEvalFunctionP10JSFunction")]
-pub unsafe extern "C" fn s806(_: *mut root::JSFunction) -> bool {
+pub unsafe extern "C" fn s787(_: *mut root::JSFunction) -> bool {
     crate::missing("JS_IsBuiltinEvalFunction")
 }
 #[unsafe(export_name = "_Z31JS_IsBuiltinFunctionConstructorP10JSFunction")]
-pub unsafe extern "C" fn s807(_: *mut root::JSFunction) -> bool {
+pub unsafe extern "C" fn s788(_: *mut root::JSFunction) -> bool {
     crate::missing("JS_IsBuiltinFunctionConstructor")
 }
 #[unsafe(export_name = "_Z27JS_GetImplementationVersionv")]
-pub unsafe extern "C" fn s808() -> *const ::std::os::raw::c_char {
+pub unsafe extern "C" fn s789() -> *const ::std::os::raw::c_char {
     crate::missing("JS_GetImplementationVersion")
 }
 #[unsafe(export_name = "_Z25JS_SetWrapObjectCallbacksP9JSContextPK21JSWrapObjectCallbacks")]
-pub unsafe extern "C" fn s809(_: *mut root::JSContext, _: *const root::JSWrapObjectCallbacks)  {
+pub unsafe extern "C" fn s790(_: *mut root::JSContext, _: *const root::JSWrapObjectCallbacks)  {
     crate::missing("JS_SetWrapObjectCallbacks")
 }
 #[unsafe(export_name = "_Z9JS_WrapIdP9JSContextN2JS13MutableHandleINS1_11PropertyKeyEEE")]
-pub unsafe extern "C" fn s810(_: *mut root::JSContext, _: root::JS::MutableHandle<root::jsid>) -> bool {
+pub unsafe extern "C" fn s791(_: *mut root::JSContext, _: root::JS::MutableHandle<root::jsid>) -> bool {
     crate::missing("JS_WrapId")
 }
 #[unsafe(export_name = "_Z19JS_TransplantObjectP9JSContextN2JS6HandleIP8JSObjectEES5_")]
-pub unsafe extern "C" fn s811(_: *mut root::JSContext, _: root::JS::HandleObject, _: root::JS::HandleObject) -> *mut root::JSObject {
+pub unsafe extern "C" fn s792(_: *mut root::JSContext, _: root::JS::HandleObject, _: root::JS::HandleObject) -> *mut root::JSObject {
     crate::missing("JS_TransplantObject")
 }
 #[unsafe(export_name = "_Z47JS_NewEnumerateStandardClassesIncludingResolvedP9JSContextN2JS6HandleIP8JSObjectEENS1_13MutableHandleINS1_13StackGCVectorINS1_11PropertyKeyEN2js15TempAllocPolicyEEEEEb")]
-pub unsafe extern "C" fn s812(_: *mut root::JSContext, _: root::JS::HandleObject, _: root::JS::MutableHandleIdVector, _: bool) -> bool {
+pub unsafe extern "C" fn s793(_: *mut root::JSContext, _: root::JS::HandleObject, _: root::JS::MutableHandleIdVector, _: bool) -> bool {
     crate::missing("JS_NewEnumerateStandardClassesIncludingResolved")
 }
 #[unsafe(export_name = "_Z17JS_GetClassObjectP9JSContext10JSProtoKeyN2JS13MutableHandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s813(_: *mut root::JSContext, _: root::JSProtoKey, _: root::JS::MutableHandle<*mut root::JSObject>) -> bool {
+pub unsafe extern "C" fn s794(_: *mut root::JSContext, _: root::JSProtoKey, _: root::JS::MutableHandle<*mut root::JSObject>) -> bool {
     crate::missing("JS_GetClassObject")
 }
 #[unsafe(export_name = "_Z20JS_GetClassPrototypeP9JSContext10JSProtoKeyN2JS13MutableHandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s814(_: *mut root::JSContext, _: root::JSProtoKey, _: root::JS::MutableHandle<*mut root::JSObject>) -> bool {
+pub unsafe extern "C" fn s795(_: *mut root::JSContext, _: root::JSProtoKey, _: root::JS::MutableHandle<*mut root::JSObject>) -> bool {
     crate::missing("JS_GetClassPrototype")
 }
 #[unsafe(export_name = "_Z15JS_IdToProtoKeyP9JSContextN2JS6HandleINS1_11PropertyKeyEEE")]
-pub unsafe extern "C" fn s815(_: *mut root::JSContext, _: root::JS::HandleId) -> root::JSProtoKey {
+pub unsafe extern "C" fn s796(_: *mut root::JSContext, _: root::JS::HandleId) -> root::JSProtoKey {
     crate::missing("JS_IdToProtoKey")
 }
 #[unsafe(export_name = "_Z27JS_GlobalLexicalEnvironmentP8JSObject")]
-pub unsafe extern "C" fn s816(_: *mut root::JSObject) -> *mut root::JSObject {
+pub unsafe extern "C" fn s797(_: *mut root::JSObject) -> *mut root::JSObject {
     crate::missing("JS_GlobalLexicalEnvironment")
 }
 #[unsafe(export_name = "_Z34JS_HasExtensibleLexicalEnvironmentP8JSObject")]
-pub unsafe extern "C" fn s817(_: *mut root::JSObject) -> bool {
+pub unsafe extern "C" fn s798(_: *mut root::JSObject) -> bool {
     crate::missing("JS_HasExtensibleLexicalEnvironment")
 }
 #[unsafe(export_name = "_Z31JS_ExtensibleLexicalEnvironmentP8JSObject")]
-pub unsafe extern "C" fn s818(_: *mut root::JSObject) -> *mut root::JSObject {
+pub unsafe extern "C" fn s799(_: *mut root::JSObject) -> *mut root::JSObject {
     crate::missing("JS_ExtensibleLexicalEnvironment")
 }
 #[unsafe(export_name = "_Z19JS_InitReflectParseP9JSContextN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s819(_: *mut root::JSContext, _: root::JS::HandleObject) -> bool {
+pub unsafe extern "C" fn s800(_: *mut root::JSContext, _: root::JS::HandleObject) -> bool {
     crate::missing("JS_InitReflectParse")
 }
 #[unsafe(export_name = "_Z27JS_DefineProfilingFunctionsP9JSContextN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s820(_: *mut root::JSContext, _: root::JS::HandleObject) -> bool {
+pub unsafe extern "C" fn s801(_: *mut root::JSContext, _: root::JS::HandleObject) -> bool {
     crate::missing("JS_DefineProfilingFunctions")
 }
 #[unsafe(export_name = "_Z12JS_InitClassP9JSContextN2JS6HandleIP8JSObjectEEPK7JSClassS5_PKcPFbS0_jPNS1_5ValueEEjPK14JSPropertySpecPK14JSFunctionSpecSH_SK_")]
-pub unsafe extern "C" fn s821(_: *mut root::JSContext, _: root::JS::HandleObject, _: *const root::JSClass, _: root::JS::HandleObject, _: *const ::std::os::raw::c_char, _: root::JSNative, _: ::std::os::raw::c_uint, _: *const root::JSPropertySpec, _: *const root::JSFunctionSpec, _: *const root::JSPropertySpec, _: *const root::JSFunctionSpec) -> *mut root::JSObject {
+pub unsafe extern "C" fn s802(_: *mut root::JSContext, _: root::JS::HandleObject, _: *const root::JSClass, _: root::JS::HandleObject, _: *const ::std::os::raw::c_char, _: root::JSNative, _: ::std::os::raw::c_uint, _: *const root::JSPropertySpec, _: *const root::JSFunctionSpec, _: *const root::JSPropertySpec, _: *const root::JSFunctionSpec) -> *mut root::JSObject {
     crate::missing("JS_InitClass")
 }
 #[unsafe(export_name = "_Z13JS_InstanceOfP9JSContextN2JS6HandleIP8JSObjectEEPK7JSClassPNS1_8CallArgsE")]
-pub unsafe extern "C" fn s822(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const root::JSClass, _: *mut root::JS::CallArgs) -> bool {
+pub unsafe extern "C" fn s803(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const root::JSClass, _: *mut root::JS::CallArgs) -> bool {
     crate::missing("JS_InstanceOf")
 }
 #[unsafe(export_name = "_Z17JS_GetConstructorP9JSContextN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s823(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
+pub unsafe extern "C" fn s804(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
     crate::missing("JS_GetConstructor")
 }
 #[unsafe(export_name = "_Z11JS_IsNativeP8JSObject")]
-pub unsafe extern "C" fn s824(_: *mut root::JSObject) -> bool {
+pub unsafe extern "C" fn s805(_: *mut root::JSObject) -> bool {
     crate::missing("JS_IsNative")
 }
 #[unsafe(export_name = "_Z19JS_DeepFreezeObjectP9JSContextN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s825(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> bool {
+pub unsafe extern "C" fn s806(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> bool {
     crate::missing("JS_DeepFreezeObject")
 }
 #[unsafe(export_name = "_Z25JS_GetPrototypeIfOrdinaryP9JSContextN2JS6HandleIP8JSObjectEEPbNS1_13MutableHandleIS4_EE")]
-pub unsafe extern "C" fn s826(_: *mut root::JSContext, _: root::JS::HandleObject, _: *mut bool, _: root::JS::MutableHandleObject) -> bool {
+pub unsafe extern "C" fn s807(_: *mut root::JSContext, _: root::JS::HandleObject, _: *mut bool, _: root::JS::MutableHandleObject) -> bool {
     crate::missing("JS_GetPrototypeIfOrdinary")
 }
 #[unsafe(export_name = "_Z15JS_IsExtensibleP9JSContextN2JS6HandleIP8JSObjectEEPb")]
-pub unsafe extern "C" fn s827(_: *mut root::JSContext, _: root::JS::HandleObject, _: *mut bool) -> bool {
+pub unsafe extern "C" fn s808(_: *mut root::JSContext, _: root::JS::HandleObject, _: *mut bool) -> bool {
     crate::missing("JS_IsExtensible")
 }
 #[unsafe(export_name = "_Z20JS_PreventExtensionsP9JSContextN2JS6HandleIP8JSObjectEERNS1_14ObjectOpResultE")]
-pub unsafe extern "C" fn s828(_: *mut root::JSContext, _: root::JS::HandleObject, _: *mut root::JS::ObjectOpResult) -> bool {
+pub unsafe extern "C" fn s809(_: *mut root::JSContext, _: root::JS::HandleObject, _: *mut root::JS::ObjectOpResult) -> bool {
     crate::missing("JS_PreventExtensions")
 }
 #[unsafe(export_name = "_Z24JS_SetImmutablePrototypeP9JSContextN2JS6HandleIP8JSObjectEEPb")]
-pub unsafe extern "C" fn s829(_: *mut root::JSContext, _: root::JS::HandleObject, _: *mut bool) -> bool {
+pub unsafe extern "C" fn s810(_: *mut root::JSContext, _: root::JS::HandleObject, _: *mut bool) -> bool {
     crate::missing("JS_SetImmutablePrototype")
 }
 #[unsafe(export_name = "_Z15JS_AssignObjectP9JSContextN2JS6HandleIP8JSObjectEES5_")]
-pub unsafe extern "C" fn s830(_: *mut root::JSContext, _: root::JS::HandleObject, _: root::JS::HandleObject) -> bool {
+pub unsafe extern "C" fn s811(_: *mut root::JSContext, _: root::JS::HandleObject, _: root::JS::HandleObject) -> bool {
     crate::missing("JS_AssignObject")
 }
 #[unsafe(export_name = "_Z36JS_SetAllNonReservedSlotsToUndefinedN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s831(_: root::JS::HandleObject)  {
+pub unsafe extern "C" fn s812(_: root::JS::HandleObject)  {
     crate::missing("JS_SetAllNonReservedSlotsToUndefined")
 }
 #[unsafe(export_name = "_Z19JS_InitReservedSlotP8JSObjectjPvmN2JS9MemoryUseE")]
-pub unsafe extern "C" fn s832(_: *mut root::JSObject, _: u32, _: *mut ::std::os::raw::c_void, _: usize, _: root::JS::MemoryUse)  {
+pub unsafe extern "C" fn s813(_: *mut root::JSObject, _: u32, _: *mut ::std::os::raw::c_void, _: usize, _: root::JS::MemoryUse)  {
     crate::missing("JS_InitReservedSlot")
 }
 #[unsafe(export_name = "_Z16JS_GetFunctionIdP9JSContextN2JS6HandleIP10JSFunctionEENS1_13MutableHandleIP8JSStringEE")]
-pub unsafe extern "C" fn s833(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSFunction>, _: root::JS::MutableHandle<*mut root::JSString>) -> bool {
+pub unsafe extern "C" fn s814(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSFunction>, _: root::JS::MutableHandle<*mut root::JSString>) -> bool {
     crate::missing("JS_GetFunctionId")
 }
 #[unsafe(export_name = "_Z28JS_GetMaybePartialFunctionIdP10JSFunction")]
-pub unsafe extern "C" fn s834(_: *mut root::JSFunction) -> *mut root::JSString {
+pub unsafe extern "C" fn s815(_: *mut root::JSFunction) -> *mut root::JSString {
     crate::missing("JS_GetMaybePartialFunctionId")
 }
 #[unsafe(export_name = "_Z23JS_GetFunctionDisplayIdP9JSContextN2JS6HandleIP10JSFunctionEENS1_13MutableHandleIP8JSStringEE")]
-pub unsafe extern "C" fn s835(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSFunction>, _: root::JS::MutableHandle<*mut root::JSString>) -> bool {
+pub unsafe extern "C" fn s816(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSFunction>, _: root::JS::MutableHandle<*mut root::JSString>) -> bool {
     crate::missing("JS_GetFunctionDisplayId")
 }
 #[unsafe(export_name = "_Z35JS_GetMaybePartialFunctionDisplayIdP10JSFunction")]
-pub unsafe extern "C" fn s836(_: *mut root::JSFunction) -> *mut root::JSString {
+pub unsafe extern "C" fn s817(_: *mut root::JSFunction) -> *mut root::JSString {
     crate::missing("JS_GetMaybePartialFunctionDisplayId")
 }
 #[unsafe(export_name = "_Z19JS_GetFunctionArityP10JSFunction")]
-pub unsafe extern "C" fn s837(_: *mut root::JSFunction) -> u16 {
+pub unsafe extern "C" fn s818(_: *mut root::JSFunction) -> u16 {
     crate::missing("JS_GetFunctionArity")
 }
 #[unsafe(export_name = "_Z20JS_GetFunctionLengthP9JSContextN2JS6HandleIP10JSFunctionEEPt")]
-pub unsafe extern "C" fn s838(_: *mut root::JSContext, _: root::JS::HandleFunction, _: *mut u16) -> bool {
+pub unsafe extern "C" fn s819(_: *mut root::JSContext, _: root::JS::HandleFunction, _: *mut u16) -> bool {
     crate::missing("JS_GetFunctionLength")
 }
 #[unsafe(export_name = "_Z24JS_ObjectIsBoundFunctionP8JSObject")]
-pub unsafe extern "C" fn s839(_: *mut root::JSObject) -> bool {
+pub unsafe extern "C" fn s820(_: *mut root::JSObject) -> bool {
     crate::missing("JS_ObjectIsBoundFunction")
 }
 #[unsafe(export_name = "_Z25JS_GetBoundFunctionTargetP8JSObject")]
-pub unsafe extern "C" fn s840(_: *mut root::JSObject) -> *mut root::JSObject {
+pub unsafe extern "C" fn s821(_: *mut root::JSObject) -> *mut root::JSObject {
     crate::missing("JS_GetBoundFunctionTarget")
 }
-#[unsafe(export_name = "_Z22JS_GetGlobalFromScriptP8JSScript")]
-pub unsafe extern "C" fn s841(_: *mut root::JSScript) -> *mut root::JSObject {
-    crate::missing("JS_GetGlobalFromScript")
-}
 #[unsafe(export_name = "_Z20JS_GetScriptFilenameP8JSScript")]
-pub unsafe extern "C" fn s842(_: *mut root::JSScript) -> *const ::std::os::raw::c_char {
+pub unsafe extern "C" fn s822(_: *mut root::JSScript) -> *const ::std::os::raw::c_char {
     crate::missing("JS_GetScriptFilename")
 }
 #[unsafe(export_name = "_Z26JS_GetScriptBaseLineNumberP9JSContextP8JSScript")]
-pub unsafe extern "C" fn s843(_: *mut root::JSContext, _: *mut root::JSScript) -> ::std::os::raw::c_uint {
+pub unsafe extern "C" fn s823(_: *mut root::JSContext, _: *mut root::JSScript) -> ::std::os::raw::c_uint {
     crate::missing("JS_GetScriptBaseLineNumber")
 }
 #[unsafe(export_name = "_Z20JS_GetFunctionScriptP9JSContextN2JS6HandleIP10JSFunctionEE")]
-pub unsafe extern "C" fn s844(_: *mut root::JSContext, _: root::JS::HandleFunction) -> *mut root::JSScript {
+pub unsafe extern "C" fn s824(_: *mut root::JSContext, _: root::JS::HandleFunction) -> *mut root::JSScript {
     crate::missing("JS_GetFunctionScript")
 }
 #[unsafe(export_name = "_Z18JS_DecompileScriptP9JSContextN2JS6HandleIP8JSScriptEE")]
-pub unsafe extern "C" fn s845(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSScript>) -> *mut root::JSString {
+pub unsafe extern "C" fn s825(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSScript>) -> *mut root::JSString {
     crate::missing("JS_DecompileScript")
 }
 #[unsafe(export_name = "_Z20JS_DecompileFunctionP9JSContextN2JS6HandleIP10JSFunctionEE")]
-pub unsafe extern "C" fn s846(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSFunction>) -> *mut root::JSString {
+pub unsafe extern "C" fn s826(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSFunction>) -> *mut root::JSString {
     crate::missing("JS_DecompileFunction")
 }
 #[unsafe(export_name = "_Z21JS_AbortIfWrongThreadP9JSContext")]
-pub unsafe extern "C" fn s847(_: *mut root::JSContext)  {
+pub unsafe extern "C" fn s827(_: *mut root::JSContext)  {
     crate::missing("JS_AbortIfWrongThread")
 }
 #[unsafe(export_name = "_Z26JS_NewObjectForConstructorP9JSContextPK7JSClassRKN2JS8CallArgsE")]
-pub unsafe extern "C" fn s848(_: *mut root::JSContext, _: *const root::JSClass, _: *const root::JS::CallArgs) -> *mut root::JSObject {
+pub unsafe extern "C" fn s828(_: *mut root::JSContext, _: *const root::JSClass, _: *const root::JS::CallArgs) -> *mut root::JSObject {
     crate::missing("JS_NewObjectForConstructor")
 }
 #[unsafe(export_name = "_Z41JS_SetOffthreadBaselineCompilationEnabledP9JSContextb")]
-pub unsafe extern "C" fn s849(_: *mut root::JSContext, _: bool)  {
+pub unsafe extern "C" fn s829(_: *mut root::JSContext, _: bool)  {
     crate::missing("JS_SetOffthreadBaselineCompilationEnabled")
 }
 #[unsafe(export_name = "_Z29JS_GetGlobalJitCompilerOptionP9JSContext19JSJitCompilerOptionPj")]
-pub unsafe extern "C" fn s850(_: *mut root::JSContext, _: root::JSJitCompilerOption, _: *mut u32) -> bool {
+pub unsafe extern "C" fn s830(_: *mut root::JSContext, _: root::JSJitCompilerOption, _: *mut u32) -> bool {
     crate::missing("JS_GetGlobalJitCompilerOption")
 }
 #[unsafe(export_name = "_Z12JS_CharsToIdP9JSContextN2JS12TwoByteCharsENS1_13MutableHandleINS1_11PropertyKeyEEE")]
-pub unsafe extern "C" fn s851(_: *mut root::JSContext, _: root::JS::TwoByteChars, _: root::JS::MutableHandleId) -> bool {
+pub unsafe extern "C" fn s831(_: *mut root::JSContext, _: root::JS::TwoByteChars, _: root::JS::MutableHandleId) -> bool {
     crate::missing("JS_CharsToId")
 }
 #[unsafe(export_name = "_Z15JS_IsIdentifierP9JSContextN2JS6HandleIP8JSStringEEPb")]
-pub unsafe extern "C" fn s852(_: *mut root::JSContext, _: root::JS::HandleString, _: *mut bool) -> bool {
+pub unsafe extern "C" fn s832(_: *mut root::JSContext, _: root::JS::HandleString, _: *mut bool) -> bool {
     crate::missing("JS_IsIdentifier")
 }
 #[unsafe(export_name = "_Z15JS_IsIdentifierPKDsm")]
-pub unsafe extern "C" fn s853(_: *const u16, _: usize) -> bool {
+pub unsafe extern "C" fn s833(_: *const u16, _: usize) -> bool {
     crate::missing("JS_IsIdentifier1")
 }
 #[unsafe(export_name = "_Z29JS_Utf8BufferIsCompilableUnitP9JSContextN2JS6HandleIP8JSObjectEEPKcm")]
-pub unsafe extern "C" fn s854(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const ::std::os::raw::c_char, _: usize) -> bool {
+pub unsafe extern "C" fn s834(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const ::std::os::raw::c_char, _: usize) -> bool {
     crate::missing("JS_Utf8BufferIsCompilableUnit")
 }
 #[unsafe(export_name = "_Z16JS_ExecuteScriptP9JSContextRKN2JS16EnvironmentChainENS1_6HandleIP8JSScriptEENS1_13MutableHandleINS1_5ValueEEE")]
-pub unsafe extern "C" fn s855(_: *mut root::JSContext, _: *const root::JS::EnvironmentChain, _: root::JS::Handle<*mut root::JSScript>, _: root::JS::MutableHandle<root::JS::Value>) -> bool {
+pub unsafe extern "C" fn s835(_: *mut root::JSContext, _: *const root::JS::EnvironmentChain, _: root::JS::Handle<*mut root::JSScript>, _: root::JS::MutableHandle<root::JS::Value>) -> bool {
     crate::missing("JS_ExecuteScript2")
 }
 #[unsafe(export_name = "_Z16JS_ExecuteScriptP9JSContextRKN2JS16EnvironmentChainENS1_6HandleIP8JSScriptEE")]
-pub unsafe extern "C" fn s856(_: *mut root::JSContext, _: *const root::JS::EnvironmentChain, _: root::JS::Handle<*mut root::JSScript>) -> bool {
+pub unsafe extern "C" fn s836(_: *mut root::JSContext, _: *const root::JS::EnvironmentChain, _: root::JS::Handle<*mut root::JSScript>) -> bool {
     crate::missing("JS_ExecuteScript3")
 }
 #[unsafe(export_name = "_Z24JS_SetICUMemoryFunctionsPFPvPKvmEPFS_S1_S_mEPFvS1_S_E")]
-pub unsafe extern "C" fn s857(_: root::JS_ICUAllocFn, _: root::JS_ICUReallocFn, _: root::JS_ICUFreeFn) -> bool {
+pub unsafe extern "C" fn s837(_: root::JS_ICUAllocFn, _: root::JS_ICUReallocFn, _: root::JS_ICUFreeFn) -> bool {
     true
 }
 #[unsafe(export_name = "_Z23JS_FrontendOnlyShutDownv")]
-pub unsafe extern "C" fn s858()  {
+pub unsafe extern "C" fn s838()  {
     crate::missing("JS_FrontendOnlyShutDown")
 }
 #[unsafe(export_name = "_Z26JS_StringifyWithLengthHintP9JSContextN2JS13MutableHandleINS1_5ValueEEENS1_6HandleIP8JSObjectEENS5_IS3_EEPFbPKDsjPvESC_m")]
-pub unsafe extern "C" fn s859(_: *mut root::JSContext, _: root::JS::MutableHandle<root::JS::Value>, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::JS::Value>, _: root::JSONWriteCallback, _: *mut ::std::os::raw::c_void, _: usize) -> bool {
+pub unsafe extern "C" fn s839(_: *mut root::JSContext, _: root::JS::MutableHandle<root::JS::Value>, _: root::JS::Handle<*mut root::JSObject>, _: root::JS::Handle<root::JS::Value>, _: root::JSONWriteCallback, _: *mut ::std::os::raw::c_void, _: usize) -> bool {
     crate::missing("JS_StringifyWithLengthHint")
 }
 #[unsafe(export_name = "_Z23JS_ParseJSONWithReviverP9JSContextPKDsjN2JS6HandleINS3_5ValueEEENS3_13MutableHandleIS5_EE")]
-pub unsafe extern "C" fn s860(_: *mut root::JSContext, _: *const u16, _: u32, _: root::JS::Handle<root::JS::Value>, _: root::JS::MutableHandle<root::JS::Value>) -> bool {
+pub unsafe extern "C" fn s840(_: *mut root::JSContext, _: *const u16, _: u32, _: root::JS::Handle<root::JS::Value>, _: root::JS::MutableHandle<root::JS::Value>) -> bool {
     crate::missing("JS_ParseJSONWithReviver")
 }
 #[unsafe(export_name = "_Z23JS_ParseJSONWithReviverP9JSContextN2JS6HandleIP8JSStringEENS2_INS1_5ValueEEENS1_13MutableHandleIS6_EE")]
-pub unsafe extern "C" fn s861(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSString>, _: root::JS::Handle<root::JS::Value>, _: root::JS::MutableHandle<root::JS::Value>) -> bool {
+pub unsafe extern "C" fn s841(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSString>, _: root::JS::Handle<root::JS::Value>, _: root::JS::MutableHandle<root::JS::Value>) -> bool {
     crate::missing("JS_ParseJSONWithReviver1")
 }
 #[unsafe(export_name = "_Z22JS_ReadStructuredCloneP9JSContextRK21JSStructuredCloneDatajN2JS20StructuredCloneScopeENS4_13MutableHandleINS4_5ValueEEERKNS4_15CloneDataPolicyEPK26JSStructuredCloneCallbacksPv")]
-pub unsafe extern "C" fn s862(_: *mut root::JSContext, _: *const root::JSStructuredCloneData, _: u32, _: root::JS::StructuredCloneScope, _: root::JS::MutableHandleValue, _: *const root::JS::CloneDataPolicy, _: *const root::JSStructuredCloneCallbacks, _: *mut ::std::os::raw::c_void) -> bool {
+pub unsafe extern "C" fn s842(_: *mut root::JSContext, _: *const root::JSStructuredCloneData, _: u32, _: root::JS::StructuredCloneScope, _: root::JS::MutableHandleValue, _: *const root::JS::CloneDataPolicy, _: *const root::JSStructuredCloneCallbacks, _: *mut ::std::os::raw::c_void) -> bool {
     crate::missing("JS_ReadStructuredClone")
 }
 #[unsafe(export_name = "_Z23JS_WriteStructuredCloneP9JSContextN2JS6HandleINS1_5ValueEEEP21JSStructuredCloneDataNS1_20StructuredCloneScopeERKNS1_15CloneDataPolicyEPK26JSStructuredCloneCallbacksPvS4_")]
-pub unsafe extern "C" fn s863(_: *mut root::JSContext, _: root::JS::HandleValue, _: *mut root::JSStructuredCloneData, _: root::JS::StructuredCloneScope, _: *const root::JS::CloneDataPolicy, _: *const root::JSStructuredCloneCallbacks, _: *mut ::std::os::raw::c_void, _: root::JS::HandleValue) -> bool {
+pub unsafe extern "C" fn s843(_: *mut root::JSContext, _: root::JS::HandleValue, _: *mut root::JSStructuredCloneData, _: root::JS::StructuredCloneScope, _: *const root::JS::CloneDataPolicy, _: *const root::JSStructuredCloneCallbacks, _: *mut ::std::os::raw::c_void, _: root::JS::HandleValue) -> bool {
     crate::missing("JS_WriteStructuredClone")
 }
 #[unsafe(export_name = "_Z34JS_StructuredCloneHasTransferablesR21JSStructuredCloneDataPb")]
-pub unsafe extern "C" fn s864(_: *mut root::JSStructuredCloneData, _: *mut bool) -> bool {
+pub unsafe extern "C" fn s844(_: *mut root::JSStructuredCloneData, _: *mut bool) -> bool {
     crate::missing("JS_StructuredCloneHasTransferables")
 }
 #[unsafe(export_name = "_Z18JS_StructuredCloneP9JSContextN2JS6HandleINS1_5ValueEEENS1_13MutableHandleIS3_EEPK26JSStructuredCloneCallbacksPv")]
-pub unsafe extern "C" fn s865(_: *mut root::JSContext, _: root::JS::HandleValue, _: root::JS::MutableHandleValue, _: *const root::JSStructuredCloneCallbacks, _: *mut ::std::os::raw::c_void) -> bool {
+pub unsafe extern "C" fn s845(_: *mut root::JSContext, _: root::JS::HandleValue, _: root::JS::MutableHandleValue, _: *const root::JSStructuredCloneCallbacks, _: *mut ::std::os::raw::c_void) -> bool {
     crate::missing("JS_StructuredClone")
 }
 #[unsafe(export_name = "_Z17JS_ReadUint32PairP23JSStructuredCloneReaderPjS1_")]
-pub unsafe extern "C" fn s866(_: *mut root::JSStructuredCloneReader, _: *mut u32, _: *mut u32) -> bool {
+pub unsafe extern "C" fn s846(_: *mut root::JSStructuredCloneReader, _: *mut u32, _: *mut u32) -> bool {
     crate::missing("JS_ReadUint32Pair")
 }
 #[unsafe(export_name = "_Z12JS_ReadBytesP23JSStructuredCloneReaderPvm")]
-pub unsafe extern "C" fn s867(_: *mut root::JSStructuredCloneReader, _: *mut ::std::os::raw::c_void, _: usize) -> bool {
+pub unsafe extern "C" fn s847(_: *mut root::JSStructuredCloneReader, _: *mut ::std::os::raw::c_void, _: usize) -> bool {
     crate::missing("JS_ReadBytes")
 }
 #[unsafe(export_name = "_Z13JS_ReadStringP23JSStructuredCloneReaderN2JS13MutableHandleIP8JSStringEE")]
-pub unsafe extern "C" fn s868(_: *mut root::JSStructuredCloneReader, _: root::JS::MutableHandleString) -> bool {
+pub unsafe extern "C" fn s848(_: *mut root::JSStructuredCloneReader, _: root::JS::MutableHandleString) -> bool {
     crate::missing("JS_ReadString")
 }
 #[unsafe(export_name = "_Z13JS_ReadDoubleP23JSStructuredCloneReaderPd")]
-pub unsafe extern "C" fn s869(_: *mut root::JSStructuredCloneReader, _: *mut f64) -> bool {
+pub unsafe extern "C" fn s849(_: *mut root::JSStructuredCloneReader, _: *mut f64) -> bool {
     crate::missing("JS_ReadDouble")
 }
 #[unsafe(export_name = "_Z17JS_ReadTypedArrayP23JSStructuredCloneReaderN2JS13MutableHandleINS1_5ValueEEE")]
-pub unsafe extern "C" fn s870(_: *mut root::JSStructuredCloneReader, _: root::JS::MutableHandleValue) -> bool {
+pub unsafe extern "C" fn s850(_: *mut root::JSStructuredCloneReader, _: root::JS::MutableHandleValue) -> bool {
     crate::missing("JS_ReadTypedArray")
 }
 #[unsafe(export_name = "_Z27JS_WriteUint32PairUncheckedP23JSStructuredCloneWriterjj")]
-pub unsafe extern "C" fn s871(_: *mut root::JSStructuredCloneWriter, _: u32, _: u32) -> bool {
+pub unsafe extern "C" fn s851(_: *mut root::JSStructuredCloneWriter, _: u32, _: u32) -> bool {
     crate::missing("JS_WriteUint32PairUnchecked")
 }
 #[unsafe(export_name = "_Z13JS_WriteBytesP23JSStructuredCloneWriterPKvm")]
-pub unsafe extern "C" fn s872(_: *mut root::JSStructuredCloneWriter, _: *const ::std::os::raw::c_void, _: usize) -> bool {
+pub unsafe extern "C" fn s852(_: *mut root::JSStructuredCloneWriter, _: *const ::std::os::raw::c_void, _: usize) -> bool {
     crate::missing("JS_WriteBytes")
 }
 #[unsafe(export_name = "_Z14JS_WriteStringP23JSStructuredCloneWriterN2JS6HandleIP8JSStringEE")]
-pub unsafe extern "C" fn s873(_: *mut root::JSStructuredCloneWriter, _: root::JS::HandleString) -> bool {
+pub unsafe extern "C" fn s853(_: *mut root::JSStructuredCloneWriter, _: root::JS::HandleString) -> bool {
     crate::missing("JS_WriteString")
 }
 #[unsafe(export_name = "_Z14JS_WriteDoubleP23JSStructuredCloneWriterd")]
-pub unsafe extern "C" fn s874(_: *mut root::JSStructuredCloneWriter, _: f64) -> bool {
+pub unsafe extern "C" fn s854(_: *mut root::JSStructuredCloneWriter, _: f64) -> bool {
     crate::missing("JS_WriteDouble")
 }
 #[unsafe(export_name = "_Z18JS_WriteTypedArrayP23JSStructuredCloneWriterN2JS6HandleINS1_5ValueEEE")]
-pub unsafe extern "C" fn s875(_: *mut root::JSStructuredCloneWriter, _: root::JS::HandleValue) -> bool {
+pub unsafe extern "C" fn s855(_: *mut root::JSStructuredCloneWriter, _: root::JS::HandleValue) -> bool {
     crate::missing("JS_WriteTypedArray")
 }
 #[unsafe(export_name = "_Z19JS_ObjectNotWrittenP23JSStructuredCloneWriterN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s876(_: *mut root::JSStructuredCloneWriter, _: root::JS::HandleObject) -> bool {
+pub unsafe extern "C" fn s856(_: *mut root::JSStructuredCloneWriter, _: root::JS::HandleObject) -> bool {
     crate::missing("JS_ObjectNotWritten")
 }
 #[unsafe(export_name = "_Z26JS_GetStructuredCloneScopeP23JSStructuredCloneWriter")]
-pub unsafe extern "C" fn s877(_: *mut root::JSStructuredCloneWriter) -> root::JS::StructuredCloneScope {
+pub unsafe extern "C" fn s857(_: *mut root::JSStructuredCloneWriter) -> root::JS::StructuredCloneScope {
     crate::missing("JS_GetStructuredCloneScope")
 }
 #[unsafe(export_name = "_Z15JS_NewInt8ArrayP9JSContextm")]
-pub unsafe extern "C" fn s878(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
+pub unsafe extern "C" fn s858(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
     crate::missing("JS_NewInt8Array")
 }
 #[unsafe(export_name = "_Z24JS_NewInt8ArrayFromArrayP9JSContextN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s879(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
+pub unsafe extern "C" fn s859(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
     crate::missing("JS_NewInt8ArrayFromArray")
 }
 #[unsafe(export_name = "_Z25JS_NewInt8ArrayWithBufferP9JSContextN2JS6HandleIP8JSObjectEEml")]
-pub unsafe extern "C" fn s880(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
+pub unsafe extern "C" fn s860(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
     crate::missing("JS_NewInt8ArrayWithBuffer")
 }
 #[unsafe(export_name = "_Z16JS_NewUint8ArrayP9JSContextm")]
-pub unsafe extern "C" fn s881(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
+pub unsafe extern "C" fn s861(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
     crate::missing("JS_NewUint8Array")
 }
 #[unsafe(export_name = "_Z25JS_NewUint8ArrayFromArrayP9JSContextN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s882(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
+pub unsafe extern "C" fn s862(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
     crate::missing("JS_NewUint8ArrayFromArray")
 }
 #[unsafe(export_name = "_Z26JS_NewUint8ArrayWithBufferP9JSContextN2JS6HandleIP8JSObjectEEml")]
-pub unsafe extern "C" fn s883(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
+pub unsafe extern "C" fn s863(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
     crate::missing("JS_NewUint8ArrayWithBuffer")
 }
 #[unsafe(export_name = "_Z16JS_NewInt16ArrayP9JSContextm")]
-pub unsafe extern "C" fn s884(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
+pub unsafe extern "C" fn s864(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
     crate::missing("JS_NewInt16Array")
 }
 #[unsafe(export_name = "_Z25JS_NewInt16ArrayFromArrayP9JSContextN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s885(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
+pub unsafe extern "C" fn s865(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
     crate::missing("JS_NewInt16ArrayFromArray")
 }
 #[unsafe(export_name = "_Z26JS_NewInt16ArrayWithBufferP9JSContextN2JS6HandleIP8JSObjectEEml")]
-pub unsafe extern "C" fn s886(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
+pub unsafe extern "C" fn s866(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
     crate::missing("JS_NewInt16ArrayWithBuffer")
 }
 #[unsafe(export_name = "_Z17JS_NewUint16ArrayP9JSContextm")]
-pub unsafe extern "C" fn s887(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
+pub unsafe extern "C" fn s867(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
     crate::missing("JS_NewUint16Array")
 }
 #[unsafe(export_name = "_Z26JS_NewUint16ArrayFromArrayP9JSContextN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s888(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
+pub unsafe extern "C" fn s868(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
     crate::missing("JS_NewUint16ArrayFromArray")
 }
 #[unsafe(export_name = "_Z27JS_NewUint16ArrayWithBufferP9JSContextN2JS6HandleIP8JSObjectEEml")]
-pub unsafe extern "C" fn s889(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
+pub unsafe extern "C" fn s869(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
     crate::missing("JS_NewUint16ArrayWithBuffer")
 }
 #[unsafe(export_name = "_Z16JS_NewInt32ArrayP9JSContextm")]
-pub unsafe extern "C" fn s890(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
+pub unsafe extern "C" fn s870(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
     crate::missing("JS_NewInt32Array")
 }
 #[unsafe(export_name = "_Z25JS_NewInt32ArrayFromArrayP9JSContextN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s891(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
+pub unsafe extern "C" fn s871(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
     crate::missing("JS_NewInt32ArrayFromArray")
 }
 #[unsafe(export_name = "_Z26JS_NewInt32ArrayWithBufferP9JSContextN2JS6HandleIP8JSObjectEEml")]
-pub unsafe extern "C" fn s892(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
+pub unsafe extern "C" fn s872(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
     crate::missing("JS_NewInt32ArrayWithBuffer")
 }
 #[unsafe(export_name = "_Z17JS_NewUint32ArrayP9JSContextm")]
-pub unsafe extern "C" fn s893(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
+pub unsafe extern "C" fn s873(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
     crate::missing("JS_NewUint32Array")
 }
 #[unsafe(export_name = "_Z26JS_NewUint32ArrayFromArrayP9JSContextN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s894(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
+pub unsafe extern "C" fn s874(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
     crate::missing("JS_NewUint32ArrayFromArray")
 }
 #[unsafe(export_name = "_Z27JS_NewUint32ArrayWithBufferP9JSContextN2JS6HandleIP8JSObjectEEml")]
-pub unsafe extern "C" fn s895(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
+pub unsafe extern "C" fn s875(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
     crate::missing("JS_NewUint32ArrayWithBuffer")
 }
 #[unsafe(export_name = "_Z18JS_NewFloat32ArrayP9JSContextm")]
-pub unsafe extern "C" fn s896(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
+pub unsafe extern "C" fn s876(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
     crate::missing("JS_NewFloat32Array")
 }
 #[unsafe(export_name = "_Z27JS_NewFloat32ArrayFromArrayP9JSContextN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s897(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
+pub unsafe extern "C" fn s877(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
     crate::missing("JS_NewFloat32ArrayFromArray")
 }
 #[unsafe(export_name = "_Z28JS_NewFloat32ArrayWithBufferP9JSContextN2JS6HandleIP8JSObjectEEml")]
-pub unsafe extern "C" fn s898(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
+pub unsafe extern "C" fn s878(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
     crate::missing("JS_NewFloat32ArrayWithBuffer")
 }
 #[unsafe(export_name = "_Z18JS_NewFloat64ArrayP9JSContextm")]
-pub unsafe extern "C" fn s899(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
+pub unsafe extern "C" fn s879(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
     crate::missing("JS_NewFloat64Array")
 }
 #[unsafe(export_name = "_Z27JS_NewFloat64ArrayFromArrayP9JSContextN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s900(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
+pub unsafe extern "C" fn s880(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
     crate::missing("JS_NewFloat64ArrayFromArray")
 }
 #[unsafe(export_name = "_Z28JS_NewFloat64ArrayWithBufferP9JSContextN2JS6HandleIP8JSObjectEEml")]
-pub unsafe extern "C" fn s901(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
+pub unsafe extern "C" fn s881(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
     crate::missing("JS_NewFloat64ArrayWithBuffer")
 }
 #[unsafe(export_name = "_Z23JS_NewUint8ClampedArrayP9JSContextm")]
-pub unsafe extern "C" fn s902(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
+pub unsafe extern "C" fn s882(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
     crate::missing("JS_NewUint8ClampedArray")
 }
 #[unsafe(export_name = "_Z32JS_NewUint8ClampedArrayFromArrayP9JSContextN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s903(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
+pub unsafe extern "C" fn s883(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
     crate::missing("JS_NewUint8ClampedArrayFromArray")
 }
 #[unsafe(export_name = "_Z33JS_NewUint8ClampedArrayWithBufferP9JSContextN2JS6HandleIP8JSObjectEEml")]
-pub unsafe extern "C" fn s904(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
+pub unsafe extern "C" fn s884(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
     crate::missing("JS_NewUint8ClampedArrayWithBuffer")
 }
 #[unsafe(export_name = "_Z19JS_NewBigInt64ArrayP9JSContextm")]
-pub unsafe extern "C" fn s905(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
+pub unsafe extern "C" fn s885(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
     crate::missing("JS_NewBigInt64Array")
 }
 #[unsafe(export_name = "_Z28JS_NewBigInt64ArrayFromArrayP9JSContextN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s906(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
+pub unsafe extern "C" fn s886(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
     crate::missing("JS_NewBigInt64ArrayFromArray")
 }
 #[unsafe(export_name = "_Z29JS_NewBigInt64ArrayWithBufferP9JSContextN2JS6HandleIP8JSObjectEEml")]
-pub unsafe extern "C" fn s907(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
+pub unsafe extern "C" fn s887(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
     crate::missing("JS_NewBigInt64ArrayWithBuffer")
 }
 #[unsafe(export_name = "_Z20JS_NewBigUint64ArrayP9JSContextm")]
-pub unsafe extern "C" fn s908(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
+pub unsafe extern "C" fn s888(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
     crate::missing("JS_NewBigUint64Array")
 }
 #[unsafe(export_name = "_Z29JS_NewBigUint64ArrayFromArrayP9JSContextN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s909(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
+pub unsafe extern "C" fn s889(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
     crate::missing("JS_NewBigUint64ArrayFromArray")
 }
 #[unsafe(export_name = "_Z30JS_NewBigUint64ArrayWithBufferP9JSContextN2JS6HandleIP8JSObjectEEml")]
-pub unsafe extern "C" fn s910(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
+pub unsafe extern "C" fn s890(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
     crate::missing("JS_NewBigUint64ArrayWithBuffer")
 }
 #[unsafe(export_name = "_Z18JS_NewFloat16ArrayP9JSContextm")]
-pub unsafe extern "C" fn s911(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
+pub unsafe extern "C" fn s891(_: *mut root::JSContext, _: usize) -> *mut root::JSObject {
     crate::missing("JS_NewFloat16Array")
 }
 #[unsafe(export_name = "_Z27JS_NewFloat16ArrayFromArrayP9JSContextN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s912(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
+pub unsafe extern "C" fn s892(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>) -> *mut root::JSObject {
     crate::missing("JS_NewFloat16ArrayFromArray")
 }
 #[unsafe(export_name = "_Z28JS_NewFloat16ArrayWithBufferP9JSContextN2JS6HandleIP8JSObjectEEml")]
-pub unsafe extern "C" fn s913(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
+pub unsafe extern "C" fn s893(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: i64) -> *mut root::JSObject {
     crate::missing("JS_NewFloat16ArrayWithBuffer")
 }
 #[unsafe(export_name = "_Z21JS_IsTypedArrayObjectP8JSObject")]
-pub unsafe extern "C" fn s914(_: *mut root::JSObject) -> bool {
+pub unsafe extern "C" fn s894(_: *mut root::JSObject) -> bool {
     crate::missing("JS_IsTypedArrayObject")
 }
 #[unsafe(export_name = "_Z26JS_IsArrayBufferViewObjectP8JSObject")]
-pub unsafe extern "C" fn s915(_: *mut root::JSObject) -> bool {
+pub unsafe extern "C" fn s895(_: *mut root::JSObject) -> bool {
     crate::missing("JS_IsArrayBufferViewObject")
 }
 #[unsafe(export_name = "_Z26JS_GetTypedArraySharednessP8JSObject")]
-pub unsafe extern "C" fn s916(_: *mut root::JSObject) -> bool {
+pub unsafe extern "C" fn s896(_: *mut root::JSObject) -> bool {
     crate::missing("JS_GetTypedArraySharedness")
 }
 #[unsafe(export_name = "_Z23JS_GetObjectAsInt8ArrayP8JSObjectPmPbPPa")]
-pub unsafe extern "C" fn s917(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut i8) -> *mut root::JSObject {
+pub unsafe extern "C" fn s897(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut i8) -> *mut root::JSObject {
     crate::missing("JS_GetObjectAsInt8Array")
 }
 #[unsafe(export_name = "_Z24JS_GetObjectAsUint8ArrayP8JSObjectPmPbPPh")]
-pub unsafe extern "C" fn s918(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut u8) -> *mut root::JSObject {
+pub unsafe extern "C" fn s898(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut u8) -> *mut root::JSObject {
     crate::missing("JS_GetObjectAsUint8Array")
 }
 #[unsafe(export_name = "_Z24JS_GetObjectAsInt16ArrayP8JSObjectPmPbPPs")]
-pub unsafe extern "C" fn s919(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut i16) -> *mut root::JSObject {
+pub unsafe extern "C" fn s899(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut i16) -> *mut root::JSObject {
     crate::missing("JS_GetObjectAsInt16Array")
 }
 #[unsafe(export_name = "_Z25JS_GetObjectAsUint16ArrayP8JSObjectPmPbPPt")]
-pub unsafe extern "C" fn s920(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut u16) -> *mut root::JSObject {
+pub unsafe extern "C" fn s900(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut u16) -> *mut root::JSObject {
     crate::missing("JS_GetObjectAsUint16Array")
 }
 #[unsafe(export_name = "_Z24JS_GetObjectAsInt32ArrayP8JSObjectPmPbPPi")]
-pub unsafe extern "C" fn s921(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut i32) -> *mut root::JSObject {
+pub unsafe extern "C" fn s901(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut i32) -> *mut root::JSObject {
     crate::missing("JS_GetObjectAsInt32Array")
 }
 #[unsafe(export_name = "_Z25JS_GetObjectAsUint32ArrayP8JSObjectPmPbPPj")]
-pub unsafe extern "C" fn s922(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut u32) -> *mut root::JSObject {
+pub unsafe extern "C" fn s902(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut u32) -> *mut root::JSObject {
     crate::missing("JS_GetObjectAsUint32Array")
 }
 #[unsafe(export_name = "_Z26JS_GetObjectAsFloat32ArrayP8JSObjectPmPbPPf")]
-pub unsafe extern "C" fn s923(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut f32) -> *mut root::JSObject {
+pub unsafe extern "C" fn s903(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut f32) -> *mut root::JSObject {
     crate::missing("JS_GetObjectAsFloat32Array")
 }
 #[unsafe(export_name = "_Z26JS_GetObjectAsFloat64ArrayP8JSObjectPmPbPPd")]
-pub unsafe extern "C" fn s924(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut f64) -> *mut root::JSObject {
+pub unsafe extern "C" fn s904(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut f64) -> *mut root::JSObject {
     crate::missing("JS_GetObjectAsFloat64Array")
 }
 #[unsafe(export_name = "_Z31JS_GetObjectAsUint8ClampedArrayP8JSObjectPmPbPPh")]
-pub unsafe extern "C" fn s925(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut u8) -> *mut root::JSObject {
+pub unsafe extern "C" fn s905(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut u8) -> *mut root::JSObject {
     crate::missing("JS_GetObjectAsUint8ClampedArray")
 }
 #[unsafe(export_name = "_Z27JS_GetObjectAsBigInt64ArrayP8JSObjectPmPbPPl")]
-pub unsafe extern "C" fn s926(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut i64) -> *mut root::JSObject {
+pub unsafe extern "C" fn s906(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut i64) -> *mut root::JSObject {
     crate::missing("JS_GetObjectAsBigInt64Array")
 }
 #[unsafe(export_name = "_Z28JS_GetObjectAsBigUint64ArrayP8JSObjectPmPbPS1_")]
-pub unsafe extern "C" fn s927(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut u64) -> *mut root::JSObject {
+pub unsafe extern "C" fn s907(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut u64) -> *mut root::JSObject {
     crate::missing("JS_GetObjectAsBigUint64Array")
 }
 #[unsafe(export_name = "_Z26JS_GetObjectAsFloat16ArrayP8JSObjectPmPbPPt")]
-pub unsafe extern "C" fn s928(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut u16) -> *mut root::JSObject {
+pub unsafe extern "C" fn s908(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut u16) -> *mut root::JSObject {
     crate::missing("JS_GetObjectAsFloat16Array")
 }
 #[unsafe(export_name = "_Z29JS_GetObjectAsArrayBufferViewP8JSObjectPmPbPPh")]
-pub unsafe extern "C" fn s929(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut u8) -> *mut root::JSObject {
+pub unsafe extern "C" fn s909(_: *mut root::JSObject, _: *mut usize, _: *mut bool, _: *mut *mut u8) -> *mut root::JSObject {
     crate::missing("JS_GetObjectAsArrayBufferView")
 }
 #[unsafe(export_name = "_Z25JS_GetArrayBufferViewTypeP8JSObject")]
-pub unsafe extern "C" fn s930(_: *mut root::JSObject) -> root::JS::Scalar::Type {
+pub unsafe extern "C" fn s910(_: *mut root::JSObject) -> root::JS::Scalar::Type {
     crate::missing("JS_GetArrayBufferViewType")
 }
 #[unsafe(export_name = "_Z22JS_GetTypedArrayLengthP8JSObject")]
-pub unsafe extern "C" fn s931(_: *mut root::JSObject) -> usize {
+pub unsafe extern "C" fn s911(_: *mut root::JSObject) -> usize {
     crate::missing("JS_GetTypedArrayLength")
 }
 #[unsafe(export_name = "_Z26JS_GetTypedArrayByteOffsetP8JSObject")]
-pub unsafe extern "C" fn s932(_: *mut root::JSObject) -> usize {
+pub unsafe extern "C" fn s912(_: *mut root::JSObject) -> usize {
     crate::missing("JS_GetTypedArrayByteOffset")
 }
 #[unsafe(export_name = "_Z26JS_GetTypedArrayByteLengthP8JSObject")]
-pub unsafe extern "C" fn s933(_: *mut root::JSObject) -> usize {
+pub unsafe extern "C" fn s913(_: *mut root::JSObject) -> usize {
     crate::missing("JS_GetTypedArrayByteLength")
 }
 #[unsafe(export_name = "_Z31JS_GetArrayBufferViewByteLengthP8JSObject")]
-pub unsafe extern "C" fn s934(_: *mut root::JSObject) -> usize {
+pub unsafe extern "C" fn s914(_: *mut root::JSObject) -> usize {
     crate::missing("JS_GetArrayBufferViewByteLength")
 }
 #[unsafe(export_name = "_Z31JS_GetArrayBufferViewByteOffsetP8JSObject")]
-pub unsafe extern "C" fn s935(_: *mut root::JSObject) -> usize {
+pub unsafe extern "C" fn s915(_: *mut root::JSObject) -> usize {
     crate::missing("JS_GetArrayBufferViewByteOffset")
 }
 #[unsafe(export_name = "_Z25JS_GetArrayBufferViewDataP8JSObjectPbRKN2JS15AutoRequireNoGCE")]
-pub unsafe extern "C" fn s936(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut ::std::os::raw::c_void {
+pub unsafe extern "C" fn s916(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut ::std::os::raw::c_void {
     crate::missing("JS_GetArrayBufferViewData")
 }
 #[unsafe(export_name = "_Z30JS_GetArrayBufferViewFixedDataP8JSObjectPhm")]
-pub unsafe extern "C" fn s937(_: *mut root::JSObject, _: *mut u8, _: usize) -> *mut u8 {
+pub unsafe extern "C" fn s917(_: *mut root::JSObject, _: *mut u8, _: usize) -> *mut u8 {
     crate::missing("JS_GetArrayBufferViewFixedData")
 }
 #[unsafe(export_name = "_Z27JS_MaxMovableTypedArraySizev")]
-pub unsafe extern "C" fn s938() -> usize {
+pub unsafe extern "C" fn s918() -> usize {
     crate::missing("JS_MaxMovableTypedArraySize")
 }
 #[unsafe(export_name = "_Z27JS_GetArrayBufferViewBufferP9JSContextN2JS6HandleIP8JSObjectEEPb")]
-pub unsafe extern "C" fn s939(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *mut bool) -> *mut root::JSObject {
+pub unsafe extern "C" fn s919(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *mut bool) -> *mut root::JSObject {
     crate::missing("JS_GetArrayBufferViewBuffer")
 }
 #[unsafe(export_name = "_Z14JS_NewDataViewP9JSContextN2JS6HandleIP8JSObjectEEmm")]
-pub unsafe extern "C" fn s940(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: usize) -> *mut root::JSObject {
+pub unsafe extern "C" fn s920(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: usize, _: usize) -> *mut root::JSObject {
     crate::missing("JS_NewDataView")
 }
 #[unsafe(export_name = "_Z19JS_GetInt8ArrayDataP8JSObjectPbRKN2JS15AutoRequireNoGCE")]
-pub unsafe extern "C" fn s941(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut i8 {
+pub unsafe extern "C" fn s921(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut i8 {
     crate::missing("JS_GetInt8ArrayData")
 }
 #[unsafe(export_name = "_Z20JS_GetUint8ArrayDataP8JSObjectPbRKN2JS15AutoRequireNoGCE")]
-pub unsafe extern "C" fn s942(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut u8 {
+pub unsafe extern "C" fn s922(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut u8 {
     crate::missing("JS_GetUint8ArrayData")
 }
 #[unsafe(export_name = "_Z20JS_GetInt16ArrayDataP8JSObjectPbRKN2JS15AutoRequireNoGCE")]
-pub unsafe extern "C" fn s943(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut i16 {
+pub unsafe extern "C" fn s923(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut i16 {
     crate::missing("JS_GetInt16ArrayData")
 }
 #[unsafe(export_name = "_Z21JS_GetUint16ArrayDataP8JSObjectPbRKN2JS15AutoRequireNoGCE")]
-pub unsafe extern "C" fn s944(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut u16 {
+pub unsafe extern "C" fn s924(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut u16 {
     crate::missing("JS_GetUint16ArrayData")
 }
 #[unsafe(export_name = "_Z20JS_GetInt32ArrayDataP8JSObjectPbRKN2JS15AutoRequireNoGCE")]
-pub unsafe extern "C" fn s945(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut i32 {
+pub unsafe extern "C" fn s925(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut i32 {
     crate::missing("JS_GetInt32ArrayData")
 }
 #[unsafe(export_name = "_Z21JS_GetUint32ArrayDataP8JSObjectPbRKN2JS15AutoRequireNoGCE")]
-pub unsafe extern "C" fn s946(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut u32 {
+pub unsafe extern "C" fn s926(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut u32 {
     crate::missing("JS_GetUint32ArrayData")
 }
 #[unsafe(export_name = "_Z22JS_GetFloat32ArrayDataP8JSObjectPbRKN2JS15AutoRequireNoGCE")]
-pub unsafe extern "C" fn s947(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut f32 {
+pub unsafe extern "C" fn s927(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut f32 {
     crate::missing("JS_GetFloat32ArrayData")
 }
 #[unsafe(export_name = "_Z22JS_GetFloat64ArrayDataP8JSObjectPbRKN2JS15AutoRequireNoGCE")]
-pub unsafe extern "C" fn s948(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut f64 {
+pub unsafe extern "C" fn s928(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut f64 {
     crate::missing("JS_GetFloat64ArrayData")
 }
 #[unsafe(export_name = "_Z27JS_GetUint8ClampedArrayDataP8JSObjectPbRKN2JS15AutoRequireNoGCE")]
-pub unsafe extern "C" fn s949(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut u8 {
+pub unsafe extern "C" fn s929(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut u8 {
     crate::missing("JS_GetUint8ClampedArrayData")
 }
 #[unsafe(export_name = "_Z23JS_GetBigInt64ArrayDataP8JSObjectPbRKN2JS15AutoRequireNoGCE")]
-pub unsafe extern "C" fn s950(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut i64 {
+pub unsafe extern "C" fn s930(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut i64 {
     crate::missing("JS_GetBigInt64ArrayData")
 }
 #[unsafe(export_name = "_Z24JS_GetBigUint64ArrayDataP8JSObjectPbRKN2JS15AutoRequireNoGCE")]
-pub unsafe extern "C" fn s951(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut u64 {
+pub unsafe extern "C" fn s931(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut u64 {
     crate::missing("JS_GetBigUint64ArrayData")
 }
 #[unsafe(export_name = "_Z22JS_GetFloat16ArrayDataP8JSObjectPbRKN2JS15AutoRequireNoGCE")]
-pub unsafe extern "C" fn s952(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut u16 {
+pub unsafe extern "C" fn s932(_: *mut root::JSObject, _: *mut bool, _: *const root::JS::AutoRequireNoGC) -> *mut u16 {
     crate::missing("JS_GetFloat16ArrayData")
 }
 #[unsafe(export_name = "_Z23JS_FindCompilationScopeP9JSContextN2JS6HandleIP8JSObjectEE")]
-pub unsafe extern "C" fn s953(_: *mut root::JSContext, _: root::JS::HandleObject) -> *mut root::JSObject {
+pub unsafe extern "C" fn s933(_: *mut root::JSContext, _: root::JS::HandleObject) -> *mut root::JSObject {
     crate::missing("JS_FindCompilationScope")
 }
 #[unsafe(export_name = "_Z20JS_GetObjectFunctionP8JSObject")]
-pub unsafe extern "C" fn s954(_: *mut root::JSObject) -> *mut root::JSFunction {
+pub unsafe extern "C" fn s934(_: *mut root::JSObject) -> *mut root::JSFunction {
     crate::missing("JS_GetObjectFunction")
 }
 #[unsafe(export_name = "_Z33JS_NondeterministicGetWeakMapKeysP9JSContextN2JS6HandleIP8JSObjectEENS1_13MutableHandleIS4_EE")]
-pub unsafe extern "C" fn s955(_: *mut root::JSContext, _: root::JS::HandleObject, _: root::JS::MutableHandleObject) -> bool {
+pub unsafe extern "C" fn s935(_: *mut root::JSContext, _: root::JS::HandleObject, _: root::JS::MutableHandleObject) -> bool {
     crate::missing("JS_NondeterministicGetWeakMapKeys")
 }
 #[unsafe(export_name = "_Z33JS_NondeterministicGetWeakSetKeysP9JSContextN2JS6HandleIP8JSObjectEENS1_13MutableHandleIS4_EE")]
-pub unsafe extern "C" fn s956(_: *mut root::JSContext, _: root::JS::HandleObject, _: root::JS::MutableHandleObject) -> bool {
+pub unsafe extern "C" fn s936(_: *mut root::JSContext, _: root::JS::HandleObject, _: root::JS::MutableHandleObject) -> bool {
     crate::missing("JS_NondeterministicGetWeakSetKeys")
 }
 #[unsafe(export_name = "_Z17JS_NewDeadWrapperP9JSContextP8JSObject")]
-pub unsafe extern "C" fn s957(_: *mut root::JSContext, _: *mut root::JSObject) -> *mut root::JSObject {
+pub unsafe extern "C" fn s937(_: *mut root::JSContext, _: *mut root::JSObject) -> *mut root::JSObject {
     crate::missing("JS_NewDeadWrapper")
 }
 #[unsafe(export_name = "_Z22JS_GetScriptPrincipalsP8JSScript")]
-pub unsafe extern "C" fn s958(_: *mut root::JSScript) -> *mut root::JSPrincipals {
+pub unsafe extern "C" fn s938(_: *mut root::JSScript) -> *mut root::JSPrincipals {
     crate::missing("JS_GetScriptPrincipals")
 }
 #[unsafe(export_name = "_Z23JS_ScriptHasMutedErrorsP8JSScript")]
-pub unsafe extern "C" fn s959(_: *mut root::JSScript) -> bool {
+pub unsafe extern "C" fn s939(_: *mut root::JSScript) -> bool {
     crate::missing("JS_ScriptHasMutedErrors")
 }
 #[unsafe(export_name = "_Z49JS_InitializePropertiesFromCompatibleNativeObjectP9JSContextN2JS6HandleIP8JSObjectEES5_")]
-pub unsafe extern "C" fn s960(_: *mut root::JSContext, _: root::JS::HandleObject, _: root::JS::HandleObject) -> bool {
+pub unsafe extern "C" fn s940(_: *mut root::JSContext, _: root::JS::HandleObject, _: root::JS::HandleObject) -> bool {
     crate::missing("JS_InitializePropertiesFromCompatibleNativeObject")
 }
 #[unsafe(export_name = "_Z25JS_WrapPropertyDescriptorP9JSContextN2JS13MutableHandleINS1_18PropertyDescriptorEEE")]
-pub unsafe extern "C" fn s961(_: *mut root::JSContext, _: root::JS::MutableHandle<root::JS::PropertyDescriptor>) -> bool {
+pub unsafe extern "C" fn s941(_: *mut root::JSContext, _: root::JS::MutableHandle<root::JS::PropertyDescriptor>) -> bool {
     crate::missing("JS_WrapPropertyDescriptor")
 }
 #[unsafe(export_name = "_Z25JS_WrapPropertyDescriptorP9JSContextN2JS13MutableHandleIN7mozilla5MaybeINS1_18PropertyDescriptorEEEEE")]
-pub unsafe extern "C" fn s962(_: *mut root::JSContext, _: u64) -> bool {
+pub unsafe extern "C" fn s942(_: *mut root::JSContext, _: u64) -> bool {
     crate::missing("JS_WrapPropertyDescriptor1")
 }
 #[unsafe(export_name = "_Z26JS_DefineFunctionsWithHelpP9JSContextN2JS6HandleIP8JSObjectEEPK22JSFunctionSpecWithHelp")]
-pub unsafe extern "C" fn s963(_: *mut root::JSContext, _: root::JS::HandleObject, _: *const root::JSFunctionSpecWithHelp) -> bool {
+pub unsafe extern "C" fn s943(_: *mut root::JSContext, _: root::JS::HandleObject, _: *const root::JSFunctionSpecWithHelp) -> bool {
     crate::missing("JS_DefineFunctionsWithHelp")
 }
 #[unsafe(export_name = "_ZN4glue18JS_NewRealmOptionsEv")]
-pub unsafe extern "C" fn s964() -> *mut root::JS::RealmOptions {
+pub unsafe extern "C" fn s944() -> *mut root::JS::RealmOptions {
     crate::missing("JS_NewRealmOptions")
 }
 #[unsafe(export_name = "_ZN4glue18DeleteRealmOptionsEPN2JS12RealmOptionsE")]
-pub unsafe extern "C" fn s965(_: *mut root::JS::RealmOptions)  {
+pub unsafe extern "C" fn s945(_: *mut root::JS::RealmOptions)  {
     crate::missing("DeleteRealmOptions")
 }
 #[unsafe(export_name = "_ZN4glue26JS_NewOwningCompileOptionsEP9JSContext")]
-pub unsafe extern "C" fn s966(_: *mut root::JSContext) -> *mut root::JS::OwningCompileOptions {
+pub unsafe extern "C" fn s946(_: *mut root::JSContext) -> *mut root::JS::OwningCompileOptions {
     crate::missing("JS_NewOwningCompileOptions")
 }
 #[unsafe(export_name = "_ZN4glue15JS_AsShadowZoneEPN2JS4ZoneE")]
-pub unsafe extern "C" fn s967(_: *mut root::JS::Zone) -> *mut root::JS::shadow::Zone {
+pub unsafe extern "C" fn s947(_: *mut root::JS::Zone) -> *mut root::JS::shadow::Zone {
     crate::missing("JS_AsShadowZone")
 }
 #[unsafe(export_name = "_ZN4glue17JS_CallArgsFromVpEjPN2JS5ValueE")]
-pub unsafe extern "C" fn s968(_: ::std::os::raw::c_uint, _: *mut root::JS::Value) -> root::JS::CallArgs {
+pub unsafe extern "C" fn s948(_: ::std::os::raw::c_uint, _: *mut root::JS::Value) -> root::JS::CallArgs {
     crate::missing("JS_CallArgsFromVp")
 }
 #[unsafe(export_name = "_ZN4glue25JS_StackCapture_AllFramesEPN7mozilla7VariantIJN2JS9AllFramesENS2_9MaxFramesENS2_18FirstSubsumedFrameEEEE")]
-pub unsafe extern "C" fn s969(_: *mut root::JS::StackCapture)  {
+pub unsafe extern "C" fn s949(_: *mut root::JS::StackCapture)  {
     crate::missing("JS_StackCapture_AllFrames")
 }
 #[unsafe(export_name = "_ZN4glue25JS_StackCapture_MaxFramesEjPN7mozilla7VariantIJN2JS9AllFramesENS2_9MaxFramesENS2_18FirstSubsumedFrameEEEE")]
-pub unsafe extern "C" fn s970(_: u32, _: *mut root::JS::StackCapture)  {
+pub unsafe extern "C" fn s950(_: u32, _: *mut root::JS::StackCapture)  {
     crate::missing("JS_StackCapture_MaxFrames")
 }
 #[unsafe(export_name = "_ZN4glue34JS_StackCapture_FirstSubsumedFrameEP9JSContextbPN7mozilla7VariantIJN2JS9AllFramesENS4_9MaxFramesENS4_18FirstSubsumedFrameEEEE")]
-pub unsafe extern "C" fn s971(_: *mut root::JSContext, _: bool, _: *mut root::JS::StackCapture)  {
+pub unsafe extern "C" fn s951(_: *mut root::JSContext, _: bool, _: *mut root::JS::StackCapture)  {
     crate::missing("JS_StackCapture_FirstSubsumedFrame")
 }
 #[unsafe(export_name = "_ZN4glue18AtomToLinearStringEP6JSAtom")]
-pub unsafe extern "C" fn s972(_: *mut root::JSAtom) -> *mut root::JSLinearString {
+pub unsafe extern "C" fn s952(_: *mut root::JSAtom) -> *mut root::JSLinearString {
     crate::missing("AtomToLinearString")
 }
 #[unsafe(export_name = "_ZN4glue22NewExternalArrayBufferEP9JSContextmPvPFvS2_S2_ES2_")]
-pub unsafe extern "C" fn s973(_: *mut root::JSContext, _: usize, _: *mut ::std::os::raw::c_void, _: root::JS::BufferContentsFreeFunc, _: *mut ::std::os::raw::c_void) -> *mut root::JSObject {
+pub unsafe extern "C" fn s953(_: *mut root::JSContext, _: usize, _: *mut ::std::os::raw::c_void, _: root::JS::BufferContentsFreeFunc, _: *mut ::std::os::raw::c_void) -> *mut root::JSObject {
     crate::missing("NewExternalArrayBuffer")
 }
 #[unsafe(export_name = "_ZN4glue26NewArrayBufferWithContentsEP9JSContextmPv")]
-pub unsafe extern "C" fn s974(_: *mut root::JSContext, _: usize, _: *mut ::std::os::raw::c_void) -> *mut root::JSObject {
+pub unsafe extern "C" fn s954(_: *mut root::JSContext, _: usize, _: *mut ::std::os::raw::c_void) -> *mut root::JSObject {
     crate::missing("NewArrayBufferWithContents")
 }
 #[unsafe(export_name = "_ZN4glue20JS_ForOfIteratorInitEPN2JS13ForOfIteratorENS0_6HandleINS0_5ValueEEENS1_19NonIterableBehaviorE")]
-pub unsafe extern "C" fn s975(_: *mut root::JS::ForOfIterator, _: root::JS::HandleValue, _: root::JS::ForOfIterator_NonIterableBehavior) -> bool {
+pub unsafe extern "C" fn s955(_: *mut root::JS::ForOfIterator, _: root::JS::HandleValue, _: root::JS::ForOfIterator_NonIterableBehavior) -> bool {
     crate::missing("JS_ForOfIteratorInit")
 }
 #[unsafe(export_name = "_ZN4glue20JS_ForOfIteratorNextEPN2JS13ForOfIteratorENS0_13MutableHandleINS0_5ValueEEEPb")]
-pub unsafe extern "C" fn s976(_: *mut root::JS::ForOfIterator, _: root::JS::MutableHandleValue, _: *mut bool) -> bool {
+pub unsafe extern "C" fn s956(_: *mut root::JS::ForOfIterator, _: root::JS::MutableHandleValue, _: *mut bool) -> bool {
     crate::missing("JS_ForOfIteratorNext")
 }
 #[unsafe(export_name = "_ZN4glue31JS_ForOfIteratorValueIsIterableEPKN2JS13ForOfIteratorE")]
-pub unsafe extern "C" fn s977(_: *const root::JS::ForOfIterator) -> bool {
+pub unsafe extern "C" fn s957(_: *const root::JS::ForOfIterator) -> bool {
     crate::missing("JS_ForOfIteratorValueIsIterable")
 }
 #[unsafe(export_name = "_ZN4glue18JS_ValueSetBooleanEPN2JS5ValueEb")]
-pub unsafe extern "C" fn s978(_: *mut root::JS::Value, _: bool)  {
+pub unsafe extern "C" fn s958(_: *mut root::JS::Value, _: bool)  {
     crate::missing("JS_ValueSetBoolean")
 }
 #[unsafe(export_name = "_ZN4glue17JS_ValueIsBooleanEPKN2JS5ValueE")]
-pub unsafe extern "C" fn s979(_: *const root::JS::Value) -> bool {
+pub unsafe extern "C" fn s959(_: *const root::JS::Value) -> bool {
     crate::missing("JS_ValueIsBoolean")
 }
 #[unsafe(export_name = "_ZN4glue17JS_ValueToBooleanEPKN2JS5ValueE")]
-pub unsafe extern "C" fn s980(_: *const root::JS::Value) -> bool {
+pub unsafe extern "C" fn s960(_: *const root::JS::Value) -> bool {
     crate::missing("JS_ValueToBoolean")
 }
 #[unsafe(export_name = "_ZN4glue17JS_ValueSetDoubleEPN2JS5ValueEd")]
-pub unsafe extern "C" fn s981(_: *mut root::JS::Value, _: f64)  {
+pub unsafe extern "C" fn s961(_: *mut root::JS::Value, _: f64)  {
     crate::missing("JS_ValueSetDouble")
 }
 #[unsafe(export_name = "_ZN4glue16JS_ValueIsDoubleEPKN2JS5ValueE")]
-pub unsafe extern "C" fn s982(_: *const root::JS::Value) -> bool {
+pub unsafe extern "C" fn s962(_: *const root::JS::Value) -> bool {
     crate::missing("JS_ValueIsDouble")
 }
 #[unsafe(export_name = "_ZN4glue16JS_ValueToDoubleEPKN2JS5ValueE")]
-pub unsafe extern "C" fn s983(_: *const root::JS::Value) -> f64 {
+pub unsafe extern "C" fn s963(_: *const root::JS::Value) -> f64 {
     crate::missing("JS_ValueToDouble")
 }
 #[unsafe(export_name = "_ZN4glue16JS_ValueSetInt32EPN2JS5ValueEi")]
-pub unsafe extern "C" fn s984(_: *mut root::JS::Value, _: i32)  {
+pub unsafe extern "C" fn s964(_: *mut root::JS::Value, _: i32)  {
     crate::missing("JS_ValueSetInt32")
 }
 #[unsafe(export_name = "_ZN4glue15JS_ValueIsInt32EPKN2JS5ValueE")]
-pub unsafe extern "C" fn s985(_: *const root::JS::Value) -> bool {
+pub unsafe extern "C" fn s965(_: *const root::JS::Value) -> bool {
     crate::missing("JS_ValueIsInt32")
 }
 #[unsafe(export_name = "_ZN4glue15JS_ValueToInt32EPKN2JS5ValueE")]
-pub unsafe extern "C" fn s986(_: *const root::JS::Value) -> i32 {
+pub unsafe extern "C" fn s966(_: *const root::JS::Value) -> i32 {
     crate::missing("JS_ValueToInt32")
 }
 #[unsafe(export_name = "_ZN4glue16JS_ValueIsNumberEPKN2JS5ValueE")]
-pub unsafe extern "C" fn s987(_: *const root::JS::Value) -> bool {
+pub unsafe extern "C" fn s967(_: *const root::JS::Value) -> bool {
     crate::missing("JS_ValueIsNumber")
 }
 #[unsafe(export_name = "_ZN4glue16JS_ValueToNumberEPKN2JS5ValueE")]
-pub unsafe extern "C" fn s988(_: *const root::JS::Value) -> f64 {
+pub unsafe extern "C" fn s968(_: *const root::JS::Value) -> f64 {
     crate::missing("JS_ValueToNumber")
 }
 #[unsafe(export_name = "_ZN4glue15JS_ValueSetNullEPN2JS5ValueE")]
-pub unsafe extern "C" fn s989(_: *mut root::JS::Value)  {
+pub unsafe extern "C" fn s969(_: *mut root::JS::Value)  {
     crate::missing("JS_ValueSetNull")
 }
 #[unsafe(export_name = "_ZN4glue14JS_ValueIsNullEPKN2JS5ValueE")]
-pub unsafe extern "C" fn s990(_: *const root::JS::Value) -> bool {
+pub unsafe extern "C" fn s970(_: *const root::JS::Value) -> bool {
     crate::missing("JS_ValueIsNull")
 }
 #[unsafe(export_name = "_ZN4glue19JS_ValueIsUndefinedEPKN2JS5ValueE")]
-pub unsafe extern "C" fn s991(_: *const root::JS::Value) -> bool {
+pub unsafe extern "C" fn s971(_: *const root::JS::Value) -> bool {
     crate::missing("JS_ValueIsUndefined")
 }
 #[unsafe(export_name = "_ZN4glue22FromPropertyDescriptorEP9JSContextN2JS6HandleINS2_18PropertyDescriptorEEENS2_13MutableHandleINS2_5ValueEEE")]
-pub unsafe extern "C" fn s992(_: *mut root::JSContext, _: root::JS::Handle<root::JS::PropertyDescriptor>, _: root::JS::MutableHandleValue) -> bool {
+pub unsafe extern "C" fn s972(_: *mut root::JSContext, _: root::JS::Handle<root::JS::PropertyDescriptor>, _: root::JS::MutableHandleValue) -> bool {
     crate::missing("FromPropertyDescriptor")
 }
 #[unsafe(export_name = "_ZN4glue24JS_GetPropertyDescriptorEP9JSContextN2JS6HandleIP8JSObjectEEPKcNS2_13MutableHandleINS2_18PropertyDescriptorEEENS9_IS5_EEPb")]
-pub unsafe extern "C" fn s993(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const ::std::os::raw::c_char, _: root::JS::MutableHandle<root::JS::PropertyDescriptor>, _: root::JS::MutableHandle<*mut root::JSObject>, _: *mut bool) -> bool {
+pub unsafe extern "C" fn s973(_: *mut root::JSContext, _: root::JS::Handle<*mut root::JSObject>, _: *const ::std::os::raw::c_char, _: root::JS::MutableHandle<root::JS::PropertyDescriptor>, _: root::JS::MutableHandle<*mut root::JSObject>, _: *mut bool) -> bool {
     crate::missing("JS_GetPropertyDescriptor")
 }
 #[unsafe(export_name = "_ZN4glue27JS_GetOwnPropertyDescriptorEP9JSContextN2JS6HandleIP8JSObjectEEPKcNS2_13MutableHandleINS2_18PropertyDescriptorEEEPb")]
-pub unsafe extern "C" fn s994(_: *mut root::JSContext, _: root::JS::HandleObject, _: *const ::std::os::raw::c_char, _: root::JS::MutableHandle<root::JS::PropertyDescriptor>, _: *mut bool) -> bool {
+pub unsafe extern "C" fn s974(_: *mut root::JSContext, _: root::JS::HandleObject, _: *const ::std::os::raw::c_char, _: root::JS::MutableHandle<root::JS::PropertyDescriptor>, _: *mut bool) -> bool {
     crate::missing("JS_GetOwnPropertyDescriptor")
 }
 #[unsafe(export_name = "_ZN4glue29JS_GetOwnUCPropertyDescriptorEP9JSContextN2JS6HandleIP8JSObjectEEPKDsmNS2_13MutableHandleINS2_18PropertyDescriptorEEEPb")]
-pub unsafe extern "C" fn s995(_: *mut root::JSContext, _: root::JS::HandleObject, _: *const u16, _: usize, _: root::JS::MutableHandle<root::JS::PropertyDescriptor>, _: *mut bool) -> bool {
+pub unsafe extern "C" fn s975(_: *mut root::JSContext, _: root::JS::HandleObject, _: *const u16, _: usize, _: root::JS::MutableHandle<root::JS::PropertyDescriptor>, _: *mut bool) -> bool {
     crate::missing("JS_GetOwnUCPropertyDescriptor")
 }
 #[unsafe(export_name = "_ZN4glue26JS_GetUCPropertyDescriptorEP9JSContextN2JS6HandleIP8JSObjectEEPKDsmNS2_13MutableHandleINS2_18PropertyDescriptorEEENS9_IS5_EEPb")]
-pub unsafe extern "C" fn s996(_: *mut root::JSContext, _: root::JS::HandleObject, _: *const u16, _: usize, _: root::JS::MutableHandle<root::JS::PropertyDescriptor>, _: root::JS::MutableHandleObject, _: *mut bool) -> bool {
+pub unsafe extern "C" fn s976(_: *mut root::JSContext, _: root::JS::HandleObject, _: *const u16, _: usize, _: root::JS::MutableHandle<root::JS::PropertyDescriptor>, _: root::JS::MutableHandleObject, _: *mut bool) -> bool {
     crate::missing("JS_GetUCPropertyDescriptor")
 }
 #[unsafe(export_name = "_ZN4glue30SetPropertyIgnoringNamedGetterEP9JSContextN2JS6HandleIP8JSObjectEENS3_INS2_11PropertyKeyEEENS3_INS2_5ValueEEESA_PKNS3_INS2_18PropertyDescriptorEEERNS2_14ObjectOpResultE")]
-pub unsafe extern "C" fn s997(_: *mut root::JSContext, _: root::JS::HandleObject, _: root::JS::HandleId, _: root::JS::HandleValue, _: root::JS::HandleValue, _: *const root::JS::Handle<root::JS::PropertyDescriptor>, _: *mut root::JS::ObjectOpResult) -> bool {
+pub unsafe extern "C" fn s977(_: *mut root::JSContext, _: root::JS::HandleObject, _: root::JS::HandleId, _: root::JS::HandleValue, _: root::JS::HandleValue, _: *const root::JS::Handle<root::JS::PropertyDescriptor>, _: *mut root::JS::ObjectOpResult) -> bool {
     crate::missing("SetPropertyIgnoringNamedGetter")
 }
 #[unsafe(export_name = "_ZN4glue11CreateErrorEP9JSContext9JSExnTypeN2JS6HandleIP8JSObjectEENS4_IP8JSStringEEjjP13JSErrorReportSA_NS4_INS3_5ValueEEENS3_13MutableHandleISD_EE")]
-pub unsafe extern "C" fn s998(_: *mut root::JSContext, _: root::JSExnType, _: root::JS::HandleObject, _: root::JS::HandleString, _: u32, _: u32, _: *mut root::JSErrorReport, _: root::JS::HandleString, _: root::JS::HandleValue, _: root::JS::MutableHandleValue) -> bool {
+pub unsafe extern "C" fn s978(_: *mut root::JSContext, _: root::JSExnType, _: root::JS::HandleObject, _: root::JS::HandleString, _: u32, _: u32, _: *mut root::JSErrorReport, _: root::JS::HandleString, _: root::JS::HandleValue, _: root::JS::MutableHandleValue) -> bool {
     crate::missing("CreateError")
 }
 #[unsafe(export_name = "_ZN4glue12GetErrorTypeERKN2JS5ValueE")]
-pub unsafe extern "C" fn s999(_: *const root::JS::Value) -> root::JSExnType {
+pub unsafe extern "C" fn s979(_: *const root::JS::Value) -> root::JSExnType {
     crate::missing("GetErrorType")
 }
 #[unsafe(export_name = "_ZN4glue17GetExceptionCauseEP8JSObjectN2JS13MutableHandleINS2_5ValueEEE")]
-pub unsafe extern "C" fn s1000(_: *mut root::JSObject, _: root::JS::MutableHandleValue)  {
+pub unsafe extern "C" fn s980(_: *mut root::JSObject, _: root::JS::MutableHandleValue)  {
     crate::missing("GetExceptionCause")
 }
 #[unsafe(export_name = "_ZN4glue19NewEnvironmentChainEP9JSContextN2JS18SupportUnscopablesE")]
-pub unsafe extern "C" fn s1001(_: *mut root::JSContext, _: root::JS::SupportUnscopables) -> *mut root::JS::EnvironmentChain {
+pub unsafe extern "C" fn s981(_: *mut root::JSContext, _: root::JS::SupportUnscopables) -> *mut root::JS::EnvironmentChain {
     crate::missing("NewEnvironmentChain")
 }
 #[unsafe(export_name = "_ZN4glue22DeleteEnvironmentChainEPN2JS16EnvironmentChainE")]
-pub unsafe extern "C" fn s1002(_: *mut root::JS::EnvironmentChain)  {
+pub unsafe extern "C" fn s982(_: *mut root::JS::EnvironmentChain)  {
     crate::missing("DeleteEnvironmentChain")
 }
 #[unsafe(export_name = "_ZN4glue24AppendToEnvironmentChainEPN2JS16EnvironmentChainEP8JSObject")]
-pub unsafe extern "C" fn s1003(_: *mut root::JS::EnvironmentChain, _: *mut root::JSObject) -> bool {
+pub unsafe extern "C" fn s983(_: *mut root::JS::EnvironmentChain, _: *mut root::JSObject) -> bool {
     crate::missing("AppendToEnvironmentChain")
 }

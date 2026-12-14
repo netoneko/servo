@@ -25,8 +25,24 @@ use crate::rt::cx;
 use crate::val::to_raw;
 
 pub struct ScriptCell {
-    pub script: Script,
+    /// The classic script, or `None` for a module's script.
+    pub script: Option<Script>,
+    /// The module record object, for a module's script.
+    pub module: *mut root::JSObject,
     pub private: root::JS::Value,
+    pub realm: *mut root::JS::Realm,
+}
+
+impl ScriptCell {
+    pub fn new(script: Option<Script>, module: *mut root::JSObject) -> *mut root::JSScript {
+        Box::into_raw(Box::new(Self {
+            script,
+            module,
+            private: UndefinedValue(),
+            realm: crate::realm::current_raw(),
+        }))
+        .cast()
+    }
 }
 
 struct StencilCell {
@@ -60,11 +76,7 @@ fn parse(source: &[u8], filename: &str) -> *mut root::JSScript {
     let realm = context.realm().clone();
     let src = Source::from_bytes(source).with_path(Path::new(filename));
     match ok(Script::parse(src, Some(realm), context)) {
-        Some(script) => Box::into_raw(Box::new(ScriptCell {
-            script,
-            private: UndefinedValue(),
-        }))
-        .cast(),
+        Some(script) => ScriptCell::new(Some(script), std::ptr::null_mut()),
         None => std::ptr::null_mut(),
     }
 }
@@ -73,7 +85,9 @@ fn run(script: *mut root::JSScript, rval: Option<root::JS::MutableHandle<root::J
     if script.is_null() {
         return false;
     }
-    let script = unsafe { &(*script.cast::<ScriptCell>()).script }.clone();
+    let Some(script) = unsafe { &(*script.cast::<ScriptCell>()).script }.clone() else {
+        return false;
+    };
     match ok(script.evaluate(&mut cx().boa)) {
         Some(v) => {
             if let Some(rval) = rval {
@@ -240,3 +254,9 @@ pub unsafe extern "C" fn StencilAddRef(_stencil: *mut root::JS::Stencil) {}
 /// Stencils are small and few; they are not counted, and leak.
 #[unsafe(export_name = "_ZN2JS14StencilReleaseEPN2js8frontend32InitialStencilAndDelazificationsE")]
 pub unsafe extern "C" fn StencilRelease(_stencil: *mut root::JS::Stencil) {}
+
+#[unsafe(export_name = "_Z22JS_GetGlobalFromScriptP8JSScript")]
+pub unsafe extern "C" fn JS_GetGlobalFromScript(script: *mut root::JSScript) -> *mut root::JSObject {
+    let realm = unsafe { (*script.cast::<ScriptCell>()).realm };
+    if realm.is_null() { std::ptr::null_mut() } else { unsafe { crate::realm::cell(realm) }.global }
+}

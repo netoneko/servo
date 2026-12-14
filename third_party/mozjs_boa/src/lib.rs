@@ -17,6 +17,7 @@ pub mod conv;
 pub mod exc;
 pub mod func;
 pub mod jobs;
+pub mod modules;
 pub mod obj;
 pub mod prop;
 pub mod proxy;

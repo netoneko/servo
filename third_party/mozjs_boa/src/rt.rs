@@ -78,6 +78,7 @@ pub unsafe extern "C" fn JS_NewContext(
     let boa = match Context::builder()
         .host_hooks(Rc::new(Hooks))
         .job_executor(Rc::new(crate::jobs::Executor))
+        .module_loader(Rc::new(crate::modules::Loader))
         .build() {
         Ok(c) => c,
         Err(_) => return std::ptr::null_mut(),
